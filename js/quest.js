@@ -1161,19 +1161,40 @@ function handleCorrect(q, firstTry) {
 
 function handleWrong(q) {
   recordMistake(q);
-  saveState();
   if (active.attempts === 0) {
     active.attempts = 1;
     active.combo = 0;
     updateComboBadge();
+    let damageNote = '';
+    if (active.mode === 'quest') {
+      const damage = 2;
+      active.teamHp = Math.max(0, active.teamHp - damage);
+      damageNote = ' 相手の攻撃！ チームパワー -' + damage + '。';
+      drawTeamPower();
+      flashStage('fx-hurt');
+      spawnFloater($('#teamPower'), '-' + damage, '');
+      const teamPowerEl = $('#teamPower');
+      if (teamPowerEl) {
+        teamPowerEl.classList.remove('hit-shake');
+        void teamPowerEl.offsetWidth;
+        teamPowerEl.classList.add('hit-shake');
+      }
+    }
+    saveState();
     playSe('softFail');
-    feedback('おしい！ ヒントを見よう', hintText(q), [
+    if (active.mode === 'quest' && active.teamHp <= 0) {
+      active.teamDown = true;
+      finishRun();
+      return;
+    }
+    feedback('おしい！ ヒントを見よう', hintText(q) + damageNote, [
       { name: 'retry-question', label: 'もう一度こたえる', className: 'primary' },
       { name: 'show-answer', label: '答えを見て次へ', className: 'secondary' }
     ], true);
   } else {
     active.combo = 0;
     updateComboBadge();
+    saveState();
     feedback('答えを確認しよう', '正解：' + String(q.answer) + '\n' + explanationText(q), [
       { name: 'next-question', label: '次の問題へ →', className: 'primary' }
     ], true);
