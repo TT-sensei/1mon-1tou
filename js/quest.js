@@ -22,7 +22,11 @@ const WORLDS = [
 ];
 const STARTER_CARDS = ['purun-little-magic-slime', 'komorin-little-night-bat', 'kinoko-apple-mushroom'];
 const SUBJECT_ICON = { '国語': '📖', '算数': '＋', '理科': '✦', '社会': '⌖', '英語': 'A', '生活': '❀' };
-const RANK_NAME = { zako: 'ナビアン', evolved: 'エボナビ', boss: 'ボスナビ' };
+const RANK_NAME = { zako: 'ナビアン', evolved: 'エボナビ', lastevo: 'ラスエボ', boss: 'ボスナビ' };
+const STAGE_NAME = ['ナビアン', 'エボナビ', 'ラスエボ'];
+const EVOLVE_XP = [30, 100];
+const CARD_DAMAGE = { zako: 2, evolved: 3, lastevo: 4, boss: 4 };
+const LAST_EVOLUTION_MAP = (typeof window !== 'undefined' && window.LAST_EVOLUTION_MAP) || {};
 const MAX_TEAM = 5;
 // カードのスキルはモンスターごとに固定。IDから決まるので、図鑑でもバトルでも同じスキルになる。
 const SKILLS = {
@@ -33,7 +37,7 @@ const SKILLS = {
   cheer: { name: 'おうえん', icon: '♪', short: '次のカードを2倍に', role: 'サポート型' }
 };
 const SKILL_POOL = ['attack', 'attack', 'attack', 'attack', 'heal', 'guard', 'wise', 'cheer'];
-const CHARGE_COST = { zako: 4, evolved: 5, boss: 6 };
+const CHARGE_COST = { zako: 4, evolved: 5, lastevo: 3, boss: 6 };
 function skillFor(monster) {
   const text = String((monster && monster.id) || '');
   let hash = 0;
@@ -42,11 +46,60 @@ function skillFor(monster) {
 }
 const monsterCatalog = Array.isArray(window.BATTLE_MONSTERS) ? window.BATTLE_MONSTERS : [];
 const monsterById = new Map(monsterCatalog.map((monster) => [monster.id, monster]));
+// 図鑑に並ぶのは「系統（ザコ）」と「ボス」。エボル・ラスエボは系統の進化形として扱う。
+const collectionLines = monsterCatalog.filter((monster) => monster.rank === 'zako' || monster.rank === 'boss');
+const COLLECTIBLE_TOTAL = collectionLines.length;
+function baseIdOf(id) {
+  if (!id) return id;
+  if (id.endsWith('-evolved')) {
+    const base = id.slice(0, -'-evolved'.length);
+    if (monsterById.has(base)) return base;
+  }
+  if (id.endsWith('-lastevo')) {
+    const base = Object.keys(LAST_EVOLUTION_MAP).find((key) => LAST_EVOLUTION_MAP[key] === id);
+    if (base) return base;
+  }
+  return id;
+}
+function stageOf(id) {
+  const monster = monsterById.get(id);
+  if (!monster || monster.rank !== 'zako') return 0;
+  const stage = Number(state && state.stage ? state.stage[id] : 0) || 0;
+  return Math.max(0, Math.min(2, stage));
+}
+function formMonsterFor(id, stage) {
+  const base = monsterById.get(id);
+  if (!base || base.rank !== 'zako') return base || null;
+  if (stage >= 2) {
+    const lastId = LAST_EVOLUTION_MAP[id];
+    const last = lastId && monsterById.get(lastId);
+    if (last) return last;
+  }
+  if (stage >= 1) {
+    const evolved = monsterById.get(id + '-evolved');
+    if (evolved) return evolved;
+  }
+  return base;
+}
+function evolveNeedXp(id) {
+  const stage = stageOf(id);
+  if (stage >= 2) return null;
+  return EVOLVE_XP[stage];
+}
+function canEvolve(id) {
+  const monster = monsterById.get(id);
+  if (!monster || monster.rank !== 'zako') return false;
+  if (!state.owned.includes(id)) return false;
+  const need = evolveNeedXp(id);
+  if (need === null) return false;
+  return (Number(state.xp[id]) || 0) >= need;
+}
 const defaults = {
   points: 0,
   owned: STARTER_CARDS.slice(),
   team: STARTER_CARDS.slice(),
   xp: {},
+  stage: {},
   world: 'forest',
   favorites: [],
   review: {},
@@ -110,21 +163,55 @@ let setupRenderId = 0;
 function readState() {
   const saved = store.load('progress', null) || {};
   const validIds = new Set(monsterCatalog.map((monster) => monster.id));
-  const ownedSaved = Array.isArray(saved.owned) ? saved.owned.filter((id) => validIds.has(id)) : [];
+  // 進化形（エボル・ラスエボ）を単独カードとして所持していた旧データは、系統（ベース）＋進化段階へ移行する。
+  const stage = {};
+  if (saved.stage && typeof saved.stage === 'object') {
+    Object.entries(saved.stage).forEach(([id, value]) => {
+      const monster = monsterById.get(id);
+      if (monster && monster.rank === 'zako') stage[id] = Math.max(0, Math.min(2, Number(value) || 0));
+    });
+  }
+  const lineIdOf = (id) => {
+    if (!validIds.has(id)) return null;
+    const monster = monsterById.get(id);
+    if (monster && (monster.rank === 'evolved' || monster.rank === 'lastevo')) {
+      const base = baseIdOf(id);
+      return monsterById.has(base) ? base : null;
+    }
+    return id;
+  };
+  const noteFormStage = (id) => {
+    const monster = monsterById.get(id);
+    if (!monster || (monster.rank !== 'evolved' && monster.rank !== 'lastevo')) return;
+    const base = lineIdOf(id);
+    if (base) stage[base] = Math.max(stage[base] || 0, monster.rank === 'lastevo' ? 2 : 1);
+  };
+  const ownedSaved = Array.isArray(saved.owned) ? saved.owned.filter((id) => validIds.has(id)).map((id) => { noteFormStage(id); return lineIdOf(id); }).filter(Boolean) : [];
   const owned = Array.from(new Set(ownedSaved.length ? ownedSaved : STARTER_CARDS)).filter((id) => validIds.has(id)).slice(0, 180);
-  const teamSaved = Array.isArray(saved.team) ? saved.team.filter((id) => owned.includes(id)) : [];
+  const teamSaved = Array.isArray(saved.team) ? saved.team.map(lineIdOf).filter((id) => id && owned.includes(id)) : [];
   const team = Array.from(new Set(teamSaved)).slice(0, MAX_TEAM);
+  const xp = {};
+  if (saved.xp && typeof saved.xp === 'object') {
+    Object.entries(saved.xp).forEach(([id, value]) => {
+      const line = lineIdOf(id);
+      if (!line) return;
+      const amount = Math.max(0, Number(value) || 0);
+      xp[line] = Math.max(xp[line] || 0, amount);
+    });
+  }
+  const favorites = Array.isArray(saved.favorites) ? Array.from(new Set(saved.favorites.map(lineIdOf).filter(Boolean))) : [];
   return {
     ...defaults,
     ...saved,
     points: Math.max(0, Number(saved.points) || 0),
     owned: owned.length ? owned : STARTER_CARDS.filter((id) => validIds.has(id)),
     team: team.length ? team : owned.slice(0, MAX_TEAM),
-    xp: saved.xp && typeof saved.xp === 'object' ? saved.xp : {},
+    xp,
+    stage,
     review: saved.review && typeof saved.review === 'object' ? saved.review : {},
     dailyRewards: saved.dailyRewards && typeof saved.dailyRewards === 'object' ? saved.dailyRewards : {},
     world: WORLDS.some((w) => w.id === saved.world) ? saved.world : 'forest',
-    favorites: Array.isArray(saved.favorites) ? saved.favorites.filter((id) => validIds.has(id)) : [],
+    favorites,
     stats: { ...defaults.stats, ...(saved.stats || {}) }
   };
 }
@@ -141,16 +228,41 @@ function levelFor(xp) {
 function cardFor(id) {
   const monster = monsterById.get(id);
   if (!monster) return null;
+  const stage = stageOf(id);
+  const form = formMonsterFor(id, stage) || monster;
   const questLevel = levelFor(state.xp[monster.id] || 0);
+  const skill = skillFor(monster);
+  return {
+    ...form,
+    id: monster.id,
+    monsterId: form.id,
+    formId: form.id,
+    stage,
+    subject: monster.subject,
+    rarity: form.rank === 'boss' ? 'boss' : (form.rank === 'evolved' || form.rank === 'lastevo') ? 'rare' : 'normal',
+    skill,
+    questLevel,
+    skillName: (questLevel >= 5 ? '真・' : '') + (SKILLS[skill] || SKILLS.attack).name,
+    skillIcon: (SKILLS[skill] || SKILLS.attack).icon,
+    effect: form.rank === 'boss' ? 'rainbow' : form.rank === 'lastevo' ? 'rainbow' : form.rank === 'evolved' ? 'holo' : 'normal',
+    background: form.rank === 'boss' ? 'palace' : (form.rank === 'evolved' || form.rank === 'lastevo') ? 'hill' : 'forest'
+  };
+}
+
+function rawCardFor(id) {
+  const monster = monsterById.get(id);
+  if (!monster) return null;
   const skill = skillFor(monster);
   return {
     ...monster,
     id: monster.id,
     monsterId: monster.id,
+    formId: monster.id,
+    stage: 0,
     rarity: monster.rank === 'boss' ? 'boss' : monster.rank === 'evolved' ? 'rare' : 'normal',
     skill,
-    questLevel,
-    skillName: (questLevel >= 5 ? '真・' : '') + (SKILLS[skill] || SKILLS.attack).name,
+    questLevel: 0,
+    skillName: (SKILLS[skill] || SKILLS.attack).name,
     skillIcon: (SKILLS[skill] || SKILLS.attack).icon,
     effect: monster.rank === 'boss' ? 'rainbow' : monster.rank === 'evolved' ? 'holo' : 'normal',
     background: monster.rank === 'boss' ? 'palace' : monster.rank === 'evolved' ? 'hill' : 'forest'
@@ -166,10 +278,10 @@ function updateHeader() {
   const points = String(state.points);
   const ownedCount = state.owned.length;
   if ($('#topPoints')) $('#topPoints').textContent = points;
-  if ($('#topOwned')) $('#topOwned').innerHTML = ownedCount + '<small> / ' + monsterCatalog.length + '</small>';
+  if ($('#topOwned')) $('#topOwned').innerHTML = ownedCount + '<small> / ' + COLLECTIBLE_TOTAL + '</small>';
   if ($('#statCorrect')) $('#statCorrect').textContent = String(state.stats.totalCorrect || 0);
   if ($('#statClears')) $('#statClears').textContent = String(state.stats.questsCleared || 0);
-  if ($('#statCollection')) $('#statCollection').textContent = ownedCount + ' / ' + monsterCatalog.length;
+  if ($('#statCollection')) $('#statCollection').textContent = ownedCount + ' / ' + COLLECTIBLE_TOTAL;
   if ($('#statMistakes')) $('#statMistakes').textContent = String(Object.keys(state.review).length);
   if ($('#collectionPoints')) $('#collectionPoints').textContent = points;
   fillHomeExtras();
@@ -184,7 +296,7 @@ function fillHomeExtras() {
   const tNote = $('#todayWorldNote');
   if (tNote) tNote.textContent = today.hpBonus ? '敵が少し強いワールド。育ったカードで挑戦！' : '敵の強さはふつう。はじめての冒険にもぴったり。';
   const ownedCount = state.owned.length;
-  const total = monsterCatalog.length || 241;
+  const total = COLLECTIBLE_TOTAL;
   const bar = $('#collectionProgressBar');
   if (bar) bar.style.width = Math.round(ownedCount / total * 100) + '%';
   const pText = $('#collectionProgressText');
@@ -396,8 +508,8 @@ function waveRoleFor(index, worldId) {
 function enemyMaxHpFor(rank, worldId) {
   return (ENEMY_HP[rank] || 8) + (worldId ? (worldFor(worldId).hpBonus || 0) : 0);
 }
-const ENEMY_HP = { zako: 7, evolved: 12, boss: 18 };
-const ENEMY_STARS = { zako: '⭐', evolved: '⭐⭐', boss: '⭐⭐⭐' };
+const ENEMY_HP = { zako: 7, evolved: 12, lastevo: 15, boss: 18 };
+const ENEMY_STARS = { zako: '⭐', evolved: '⭐⭐', lastevo: '🌟🌟🌟', boss: '⭐⭐⭐' };
 
 function pickEnemyOfRank(rank, subject, excluded) {
   let pool = monsterCatalog.filter((m) => m.rank === rank && !excluded.includes(m.id));
@@ -410,9 +522,10 @@ function pickEnemyOfRank(rank, subject, excluded) {
 }
 
 function waveRanksFor(grade) {
-  if (grade <= 2) return ['zako', 'zako', 'evolved'];
-  if (grade <= 4) return ['zako', 'evolved', 'boss'];
-  return ['evolved', 'evolved', 'boss'];
+  // 敵の姿は学年で決まる：1・2年=ナビアン、3・4年=エボナビ、5・6年=ラスエボ。
+  // ボスナビは学年に関係なく、各戦10%の確率でランダムに差し替わる。
+  const band = grade <= 2 ? 'zako' : grade <= 4 ? 'evolved' : 'lastevo';
+  return [band, band, band].map((rank) => (Math.random() < 0.10 ? 'boss' : rank));
 }
 
 function enemyPatternFor(monster) {
@@ -437,7 +550,7 @@ function buildWaves(grade, subject) {
 
 function enemyNextAction() {
   if (!active || !active.enemy) return { type: 'attack', damage: 1 };
-  const rankDamage = { zako: 1, evolved: 2, boss: 3 }[active.enemy.rank] || 1;
+  const rankDamage = { zako: 1, evolved: 2, lastevo: 2, boss: 3 }[active.enemy.rank] || 1;
   const boost = Number(active.enemyBoost) || 0;
   if (active.enemyPattern === 'charger') {
     if (active.enemyCharged) return { type: 'big', damage: rankDamage * 2 + boost };
@@ -576,6 +689,7 @@ function drawHand() {
       '<span class="hand-card-art">' + renderCard(card, { showInfo: false, mini: true }) + '</span>' +
       '<span class="hand-card-info"><strong>' + card.name + '</strong><small>得意：' + card.subject + ' ・ Lv.' + level + ' ・ ' + skill.role + '</small>' +
       '<span class="skill-chip">' + skill.icon + ' ' + card.skillName + '：' + skill.short + '</span>' +
+      (card.rank === 'lastevo' ? '<span class="lastevo-note">⚡ チャージが はやい（ひっさつが たまりやすい）</span>' : '') +
       '<span class="charge-pips' + (charged ? ' full' : '') + '">' + (charged ? (level >= 5 ? '真ひっさつOK！ ' : 'ひっさつOK！ ') : 'ひっさつ ') + pips + '</span>' +
       (used ? '<span class="used-label">休憩中</span>' : '') + '</span></button>';
   }).join('');
@@ -584,7 +698,7 @@ function drawHand() {
 function drawEnemy() {
   if (!active || !active.enemy) return;
   const enemy = active.enemy;
-  const card = cardFor(enemy.id);
+  const card = rawCardFor(enemy.id);
   $('#enemyName').textContent = enemy.name;
   $('#enemyRank').textContent = (RANK_NAME[enemy.rank] || 'ナビアン') + ' ' + (ENEMY_STARS[enemy.rank] || '');
   const waveEl = $('#enemyWave');
@@ -938,7 +1052,7 @@ function handleCorrect(q, firstTry) {
     const trueSpecial = special && level >= 5;
     let damage = 0;
     if (skill === 'attack') {
-      damage = ({ zako: 2, evolved: 3, boss: 4 }[card.rank] || 2) + (level >= 3 ? 1 : 0) + (level >= 5 ? 1 : 0);
+      damage = (CARD_DAMAGE[card.rank] || 2) + (level >= 3 ? 1 : 0) + (level >= 5 ? 1 : 0);
     } else if (skill === 'wise') {
       damage = 3;
     } else {
@@ -1313,9 +1427,22 @@ function renderTeam() {
     const meta = document.createElement('small');
     meta.textContent = card.subject + '　・　Lv.' + levelFor(state.xp[id] || 0);
     info.append(name, meta);
+    const baseMonster = monsterById.get(id);
+    if (baseMonster && baseMonster.rank === 'zako') {
+      const grow = document.createElement('small');
+      grow.className = 'grow-line';
+      grow.textContent = card.rank === 'lastevo'
+        ? 'ラスエボ到達！ ⚡チャージが はやい'
+        : '進化まで 経験値 ' + (Number(state.xp[id]) || 0) + ' / ' + evolveNeedXp(id);
+      info.append(grow);
+    }
     const button = createButton(selected ? 'チームからはずす' : 'チームに入れる', selected ? 'button secondary' : 'button', { 'data-action': 'toggle-team', 'data-id': id });
     button.setAttribute('aria-pressed', String(selected));
     item.append(art, info, button);
+    if (canEvolve(id)) {
+      const evoButton = createButton('✨ 進化できる！', 'button evolve-button', { 'data-action': 'evolve', 'data-id': id });
+      item.append(evoButton);
+    }
     grid.appendChild(item);
   });
 }
@@ -1325,7 +1452,7 @@ function renderCollection() {
   const packButton = $('#packButton');
   if (packButton) packButton.disabled = state.points < PACK_COST;
   const search = collectionSearch.trim().toLocaleLowerCase('ja');
-  let list = monsterCatalog.filter((monster) => {
+  let list = collectionLines.filter((monster) => {
     const owned = state.owned.includes(monster.id);
     if (collectionFilter === 'owned' && !owned) return false;
     if (collectionFilter === 'unowned' && owned) return false;
@@ -1336,7 +1463,7 @@ function renderCollection() {
   list = list.slice().sort((a, b) => {
     const ownedDiff = Number(state.owned.includes(b.id)) - Number(state.owned.includes(a.id));
     if (ownedDiff) return ownedDiff;
-    const rankOrder = { zako: 1, evolved: 2, boss: 3 };
+    const rankOrder = { zako: 1, evolved: 2, lastevo: 3, boss: 4 };
     return (rankOrder[a.rank] || 9) - (rankOrder[b.rank] || 9) || a.name.localeCompare(b.name, 'ja');
   });
   $('#collectionCount').textContent = list.length + '体を表示　・　仲間 ' + state.owned.length + '体';
@@ -1346,14 +1473,18 @@ function renderCollection() {
     const selected = state.team.includes(monster.id);
     const card = cardFor(monster.id);
     const level = levelFor(state.xp[monster.id] || 0);
+    const xpNow = Number(state.xp[monster.id]) || 0;
     const fav = state.favorites.includes(monster.id);
     const favButton = owned ? '<button class="fav-toggle' + (fav ? ' is-fav' : '') + '" data-favorite="' + monster.id + '" aria-pressed="' + String(fav) + '" aria-label="お気に入り">' + (fav ? '⭐' : '☆') + '</button>' : '';
+    const isLine = monster.rank === 'zako';
+    const chainHtml = isLine ? '<span class="evo-chain">' + [0, 1, 2].map((s) => '<span class="evo-step' + (card.stage >= s ? ' reached' : '') + (card.stage === s ? ' current' : '') + '">' + STAGE_NAME[s] + '</span>').join('<span class="evo-arrow">→</span>') + '</span>' : '';
+    const growText = !isLine ? '' : (card.stage >= 2 ? '・ラスエボ到達！ ⚡チャージが はやい' : '・経験値 ' + xpNow + ' / ' + evolveNeedXp(monster.id));
     const action = owned
-      ? '<button class="button ' + (selected ? 'secondary' : '') + '" data-action="toggle-team" data-id="' + monster.id + '">' + (selected ? 'チームからはずす' : 'チームに入れる') + '</button>'
+      ? (canEvolve(monster.id) ? '<button class="button evolve-button" data-action="evolve" data-id="' + monster.id + '">✨ 進化できる！</button>' : '') + '<button class="button ' + (selected ? 'secondary' : '') + '" data-action="toggle-team" data-id="' + monster.id + '">' + (selected ? 'チームからはずす' : 'チームに入れる') + '</button>'
       : '<span class="pack-hint">🎁 ランダムパックで出会えるよ</span>';
     return '<article class="collection-item' + (owned ? ' owned' : '') + '">' +
       '<div class="collection-art">' + renderCard(card, { showInfo: true }) + '</div>' +
-      '<div class="collection-meta"><strong>' + monster.name + '</strong><small>' + (monster.subject || 'とくになし') + '・' + (RANK_NAME[monster.rank] || 'ナビアン') + '・スキル：' + ((SKILLS[card.skill] || SKILLS.attack).name) + '（' + ((SKILLS[card.skill] || SKILLS.attack).role || '') + '）' + (owned ? '・Lv.' + level : '') + '</small></div>' +
+      '<div class="collection-meta"><strong>' + card.name + '</strong><small>' + (monster.subject || 'とくになし') + '・' + (RANK_NAME[card.rank] || 'ナビアン') + '・スキル：' + ((SKILLS[card.skill] || SKILLS.attack).name) + '（' + ((SKILLS[card.skill] || SKILLS.attack).role || '') + '）' + (owned ? '・Lv.' + level + growText : '') + '</small>' + chainHtml + '</div>' +
       '<div class="collection-actions">' + favButton + action + '</div></article>';
   }).join('');
   if (!displayList.length) {
@@ -1396,6 +1527,19 @@ function toggleTeam(id) {
   renderHome();
 }
 
+function evolveCard(id) {
+  if (!canEvolve(id)) return;
+  const before = cardFor(id);
+  state.stage[id] = stageOf(id) + 1;
+  saveState();
+  const after = cardFor(id);
+  playSe('finale');
+  notify('✨ ' + (before ? before.name : 'ナビアン') + ' が ' + (after ? after.name : '進化形') + ' に進化した！');
+  renderTeam();
+  renderCollection();
+  renderHome();
+}
+
 const PACK_COST = 100;
 const PACK_SIZE = 3;
 const PACK_BONUS_POINTS = 10;
@@ -1403,11 +1547,13 @@ const CARD_BACK_URL = 'https://tt-sensei.github.io/1mon-1tou/assets/cards/backs/
 let packSlots = [];
 
 function drawPackMonster(excluded) {
-  const unowned = monsterCatalog.filter((m) => !state.owned.includes(m.id) && !excluded.includes(m.id));
+  // 新しい仲間は系統（通常の姿）で出会う。エボル・ラスエボは育てて進化させる形に一本化。
+  // ボスナビは従来どおり低確率（6%）で出会える。
+  const unowned = collectionLines.filter((m) => !state.owned.includes(m.id) && !excluded.includes(m.id));
   if (!unowned.length) return null;
   const roll = Math.random();
-  const rank = roll < 0.06 ? 'boss' : roll < 0.30 ? 'evolved' : 'zako';
-  const order = [rank, 'zako', 'evolved', 'boss'];
+  const rank = roll < 0.06 ? 'boss' : 'zako';
+  const order = [rank, 'zako', 'boss'];
   for (const r of order) {
     const pool = unowned.filter((m) => m.rank === r);
     if (pool.length) return pool[Math.floor(Math.random() * pool.length)];
@@ -1521,6 +1667,7 @@ function handleAction(action, button) {
     return;
   }
   if (action === 'toggle-team') { toggleTeam(button.dataset.id); return; }
+  if (action === 'evolve') { evolveCard(button.dataset.id); return; }
   if (action === 'more-cards') { collectionLimit += 24; renderCollection(); return; }
   if (action === 'buy-pack') { playSe('chest'); buyPack(); return; }
   if (action === 'flip-pack') { playSe('pageTurn');

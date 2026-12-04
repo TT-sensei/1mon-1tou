@@ -330,3 +330,14 @@ ruby rt{font-size:.52em;color:#7a6a3a;font-weight:700}
 .shortcut-card{box-shadow:0 5px 0 rgba(31,29,74,.10)}
 .shortcut-card:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(31,29,74,.10)}
 @media(max-width:820px){.hero-card{width:92px;margin-left:-24px}}
+
+/* --- カード内進化（2026-12） --- */
+.evolve-button{background:linear-gradient(135deg,#ffb340,#ff7847);color:#fff;border:none;box-shadow:0 4px 14px rgba(255,140,60,.35);animation:evolvePulse 1.6s ease-in-out infinite}
+@keyframes evolvePulse{0%,100%{box-shadow:0 4px 14px rgba(255,140,60,.35)}50%{box-shadow:0 6px 24px rgba(255,140,60,.7)}}
+.grow-line{color:#b96a1b !important;font-weight:700}
+.lastevo-note{display:inline-block;margin-top:4px;padding:2px 8px;border-radius:99px;background:#fff3d6;color:#a86e00;font-size:10px;font-weight:900}
+.evo-chain{display:flex;align-items:center;justify-content:center;gap:4px;margin-top:6px;font-size:9px;font-weight:900}
+.evo-step{padding:2px 7px;border-radius:99px;background:#eef1ee;color:#9aa7a0}
+.evo-step.reached{background:#ffe1a8;color:#8a5a00}
+.evo-step.current{background:#ffb340;color:#fff}
+.evo-arrow{color:#b9c4bc}
