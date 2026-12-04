@@ -10,7 +10,7 @@
 - `grade3/science.js`
 - `grade6/social.js`
 
-各問題は次の形を基本にします。
+各問題は次の形を基本にします。選択肢式は `type: 'choice'`、自分で答えを入力する問題は `type: 'numeric'` を使います。入力式では `choices` を省略し、数値の `answer` を設定します。
 
 ```js
 {
@@ -39,4 +39,4 @@
 
 分野は3問以上あるものだけがボタンに出ます（少ない分野の問題は「おまかせ」に含まれます）。
 
-3〜6年生の問題は `all-grades.js` にまとめて入っています。`js/app.js` の `loadQuestions` が、学年別ファイルが無いときに `all-grades.js` を読み込んで補います。
+3〜6年生の基本問題は `all-grades.js` にまとめています。学年別の1・2年生問題は各学年のファイルに置いています。`additional-math.js` には全学年の入力式算数問題を追加し、`js/quest.js` の `loadQuestions` が基本問題と合わせて読み込みます。

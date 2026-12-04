@@ -1,6 +1,7 @@
 import { StorageManager, AnswerChecker } from 'https://tt-sensei.github.io/edu-components/index.js';
 import { renderCard } from './card-render.js';
 import '../data/questions/all-grades.js';
+import '../data/questions/additional-math.js';
 
 const $ = (selector) => document.querySelector(selector);
 const store = new StorageManager('1mon-1tou-quest');
@@ -187,7 +188,7 @@ function readState() {
     if (base) stage[base] = Math.max(stage[base] || 0, monster.rank === 'lastevo' ? 2 : 1);
   };
   const ownedSaved = Array.isArray(saved.owned) ? saved.owned.filter((id) => validIds.has(id)).map((id) => { noteFormStage(id); return lineIdOf(id); }).filter(Boolean) : [];
-  const owned = Array.from(new Set(ownedSaved.length ? ownedSaved : STARTER_CARDS)).filter((id) => validIds.has(id)).slice(0, 180);
+  const owned = Array.from(new Set(ownedSaved.length ? ownedSaved : STARTER_CARDS)).filter((id) => validIds.has(id)).slice(0, COLLECTIBLE_TOTAL);
   const teamSaved = Array.isArray(saved.team) ? saved.team.map(lineIdOf).filter((id) => id && owned.includes(id)) : [];
   const team = Array.from(new Set(teamSaved)).slice(0, MAX_TEAM);
   const xp = {};
@@ -362,16 +363,23 @@ async function loadQuestions(grade, subjectName) {
   const subject = window.GAME_SUBJECTS && window.GAME_SUBJECTS[subjectName];
   if (!subject) return [];
   const key = String(grade) + '-' + subject.id;
+  const normalize = (bank) => {
+    const extra = window.QUESTION_BANK_EXTRA && Array.isArray(window.QUESTION_BANK_EXTRA[key])
+      ? window.QUESTION_BANK_EXTRA[key]
+      : [];
+    return (Array.isArray(bank) ? bank : []).concat(extra)
+      .map((q) => ({ ...q, grade: q.grade || grade, subject: q.subject || subjectName }));
+  };
   if (window.QUESTION_BANK && Array.isArray(window.QUESTION_BANK[key])) {
-    return window.QUESTION_BANK[key].map((q) => ({ ...q, grade: q.grade || grade, subject: q.subject || subjectName }));
+    return normalize(window.QUESTION_BANK[key]);
   }
   try {
     await import('../data/questions/grade' + grade + '/' + subject.id + '.js');
   } catch (_) {
-    return [];
+    return normalize([]);
   }
   const bank = window.QUESTION_BANK && window.QUESTION_BANK[key];
-  return Array.isArray(bank) ? bank.map((q) => ({ ...q, grade: q.grade || grade, subject: q.subject || subjectName })) : [];
+  return normalize(bank);
 }
 
 function createButton(label, className, attrs) {
@@ -597,8 +605,7 @@ function startRun(mode, questions, grade, subject) {
     charges: {},
     panel: null,
     enemyBoost: 0,
-    questionShownAt: 0,
-    teamMaxHp: 24,
+        teamMaxHp: 24,
     teamHp: 24,
     teamDown: false,
     waves,
@@ -609,7 +616,7 @@ function startRun(mode, questions, grade, subject) {
     enemyTurn: 0,
     questCleared: false,
     enemyMaxHp: enemy ? enemyMaxHpFor(enemy.rank, mode === 'quest' ? selectedWorld : null) : 0,
-    enemyHp: enemy ? (ENEMY_HP[enemy.rank] || 8) : 0,
+    enemyHp: enemy ? enemyMaxHpFor(enemy.rank, mode === 'quest' ? selectedWorld : null) : 0,
     pointsEarned: 0,
     rewardKey: ['quest', 'practice'].includes(mode) ? (new Date().toLocaleDateString('sv-SE') + '-grade-' + grade) : null,
     rewardEligible: ['quest', 'practice'].includes(mode) && !state.dailyRewards[new Date().toLocaleDateString('sv-SE') + '-grade-' + grade],
@@ -756,7 +763,6 @@ function drawQuestion() {
   active.locked = false;
   if (active.mode === 'quest') {
     active.panel = { colors: randomPanelColors() };
-    active.questionShownAt = Date.now();
   }
   $('#battleQuestionCount').textContent = active.mode === 'quest'
     ? '第' + (active.waveIndex + 1) + '戦 ・ ' + (active.index + 1) + '問目'
@@ -795,7 +801,14 @@ function drawQuestion() {
     input.type = 'text';
     input.autocomplete = 'off';
     input.setAttribute('aria-label', '答えを入力');
-    input.placeholder = '答えを入力しよう';
+    input.inputMode = typeof q.answer === 'number' ? 'decimal' : 'text';
+    input.placeholder = typeof q.answer === 'number' ? '数字を入力しよう' : '答えを入力しよう';
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        handleAnswer(input.value);
+      }
+    });
     const submit = createButton('答える →', 'button primary', { 'data-action': 'submit-typed' });
     row.append(input, submit);
     choices.appendChild(row);
@@ -1062,8 +1075,7 @@ function handleCorrect(q, firstTry) {
     const chainBonus = active.combo >= 6 ? 2 : active.combo >= 3 ? 1 : 0;
     damage += chainBonus;
     if (active.weaknessOpen) damage += 1;
-    const speedBonus = firstTry && active.questionShownAt && (Date.now() - active.questionShownAt <= 7000) ? 1 : 0;
-    damage += speedBonus;
+    // 回答の速さではなく、ヒントなしの正解と連続正解を評価する。
     if (!firstTry) damage = Math.max(1, Math.ceil(damage / 2));
     let crit = false;
     if (active.panel && firstTry) {
@@ -1084,7 +1096,7 @@ function handleCorrect(q, firstTry) {
     }
     active.enemyHp = Math.max(0, active.enemyHp - damage);
     trackCardStat(cardId, 'damage', damage);
-    notes.push(card.name + 'の「' + skillInfo.name + '」！ ' + damage + 'ダメージ。' + (subjectMatch ? '（得意教科 +1）' : '') + (chainBonus ? '（チェイン +' + chainBonus + '）' : '') + (active.weaknessOpen ? '（弱点 +1）' : '') + (speedBonus ? '（はやい +1）' : '') + effectNote);
+    notes.push(card.name + 'の「' + skillInfo.name + '」！ ' + damage + 'ダメージ。' + (subjectMatch ? '（得意教科 +1）' : '') + (chainBonus ? '（チェイン +' + chainBonus + '）' : '') + (active.weaknessOpen ? '（弱点 +1）' : '')+ effectNote);
     if (active.enemyHp <= 0) {
       if (active.waveIndex >= active.waves.length - 1) {
         active.questCleared = true;
@@ -1143,22 +1155,9 @@ function handleCorrect(q, firstTry) {
     active.firedIndex = null;
   }
   updateComboBadge();
-  if (isQuest) {
-    $('#feedbackPanel').hidden = true;
-    const logEl = $('#battleLog');
-    if (logEl) {
-      logEl.textContent = '✓ 正解！ ' + notes.join(' ');
-      logEl.hidden = false;
-      if (battleLogTimer) window.clearTimeout(battleLogTimer);
-      battleLogTimer = window.setTimeout(() => { logEl.hidden = true; }, 2600);
-    }
-    const runRef = active;
-    window.setTimeout(() => { if (active === runRef) advanceQuestion(); }, 1150);
-  } else {
-    feedback(firstTry ? '正解！' : 'よく考えたね！', notes.join('\n') + '\n' + explanationText(q), [
-      { name: 'next-question', label: '次の問題へ →', className: 'primary' }
-    ], false);
-  }
+  feedback(firstTry ? '正解！' : 'よく考えたね！', notes.join(' ') + ' ' + explanationText(q), [
+    { name: 'next-question', label: '次の問題へ →', className: 'primary' }
+  ], false);
 }
 
 function handleWrong(q) {
@@ -1450,7 +1449,17 @@ function renderTeam() {
 function renderCollection() {
   updateHeader();
   const packButton = $('#packButton');
-  if (packButton) packButton.disabled = state.points < PACK_COST;
+  const allCollected = state.owned.length >= COLLECTIBLE_TOTAL;
+  if (packButton) {
+    packButton.disabled = state.points < PACK_COST || allCollected;
+    packButton.textContent = allCollected ? '図鑑コンプリート！' : '100Pでパックを開く';
+  }
+  const packDescription = $('#packDescription');
+  if (packDescription) {
+    packDescription.textContent = allCollected
+      ? 'すべての仲間と出会えたよ。クエストでカードPを集めて、カードを育てよう。'
+      : 'まだ出会っていない仲間が出てきます。レアなボスナビが出ることも。かぶりは出ません。';
+  }
   const search = collectionSearch.trim().toLocaleLowerCase('ja');
   let list = collectionLines.filter((monster) => {
     const owned = state.owned.includes(monster.id);
@@ -1562,6 +1571,10 @@ function drawPackMonster(excluded) {
 }
 
 function buyPack() {
+  if (state.owned.length >= COLLECTIBLE_TOTAL) {
+    notify('図鑑コンプリート！ すべての仲間と出会えたよ。');
+    return;
+  }
   if (state.points < PACK_COST) {
     notify('カードPが足りないよ。クエストで集めよう。');
     return;
