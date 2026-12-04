@@ -605,7 +605,7 @@ function startRun(mode, questions, grade, subject) {
     charges: {},
     panel: null,
     enemyBoost: 0,
-        teamMaxHp: 24,
+    teamMaxHp: 24,
     teamHp: 24,
     teamDown: false,
     waves,
@@ -939,7 +939,6 @@ const CHAIN_TIERS = [
   { at: 2, name: 'コンボ！', cls: 'tier-1' }
 ];
 let chainBannerTimer = null;
-let battleLogTimer = null;
 function chainTierFor(combo) {
   return CHAIN_TIERS.find((tier) => combo >= tier.at) || null;
 }
@@ -1096,7 +1095,7 @@ function handleCorrect(q, firstTry) {
     }
     active.enemyHp = Math.max(0, active.enemyHp - damage);
     trackCardStat(cardId, 'damage', damage);
-    notes.push(card.name + 'の「' + skillInfo.name + '」！ ' + damage + 'ダメージ。' + (subjectMatch ? '（得意教科 +1）' : '') + (chainBonus ? '（チェイン +' + chainBonus + '）' : '') + (active.weaknessOpen ? '（弱点 +1）' : '')+ effectNote);
+    notes.push(card.name + 'の「' + skillInfo.name + '」！ ' + damage + 'ダメージ。' + (subjectMatch ? '（得意教科 +1）' : '') + (chainBonus ? '（チェイン +' + chainBonus + '）' : '') + (active.weaknessOpen ? '（弱点 +1）' : '') + effectNote);
     if (active.enemyHp <= 0) {
       if (active.waveIndex >= active.waves.length - 1) {
         active.questCleared = true;
