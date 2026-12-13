@@ -88,9 +88,9 @@ const ROUND7_QUESTIONS = [
     "subject": "社会",
     "cat": "地図",
     "type": "text",
-    "question": "地図で土地の高さを色や線で表したものを何という？",
-    "answer": "等高線",
-    "explanation": "答えは「等高線」。等高線は、同じ高さの場所を結んだ線だよ。"
+    "question": "地図で、神社の場所を表す地図記号は何をもとにした形？",
+    "answer": "鳥居",
+    "explanation": "答えは「鳥居」。神社の地図記号は、鳥居の形をもとにしているよ。"
   },
   {
     "id": "g3-round7-social-010",
