@@ -43,16 +43,6 @@ const ROUND6_QUESTIONS = [
     "explanation": "答えは「8」。18は10と8に分けられるよ。"
   },
   {
-    "id": "g1-round6-math-005",
-    "grade": 1,
-    "subject": "算数",
-    "cat": "かたち",
-    "type": "text",
-    "question": "四つの辺の長さがみんな同じで、四つの角が直角の四角形は？",
-    "answer": "正方形",
-    "explanation": "答えは「正方形」。正方形は四つの辺の長さが同じで、角もみんな直角だよ。"
-  },
-  {
     "id": "g1-round6-math-006",
     "grade": 1,
     "subject": "算数",
