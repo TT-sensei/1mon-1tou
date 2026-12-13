@@ -15532,21 +15532,7 @@ window.QUESTION_BANK['6-math'] = [
     "answer": "1200m",
     "hint": "72kmを分に直し、1000mをかけて考えよう。"
   },
-  {
-    "id": "g6-math-030", "cat": "図形",
-    "grade": 6,
-    "subject": "算数",
-    "type": "choice",
-    "question": "拡大図で対応する辺の長さが2倍になると、面積はもとの何倍？",
-    "choices": [
-      "4倍",
-      "2倍",
-      "6倍",
-      "8倍"
-    ],
-    "answer": "4倍",
-    "hint": "縦も横も2倍になるので、面積は2×2倍になるよ。"
-  },
+  
   {
     "id": "g6-math-n01", "cat": "単位・量",
     "grade": 6,
@@ -15697,21 +15683,7 @@ window.QUESTION_BANK['6-math'] = [
     "answer": "750mL",
     "hint": "1L=1000mLだよ。"
   },
-  {
-    "id": "g6-math-n11", "cat": "単位・量",
-    "grade": 6,
-    "subject": "算数",
-    "type": "choice",
-    "question": "体積200cm³の水の重さに近いのは？（水1cm³=1gとして）",
-    "choices": [
-      "約2kg",
-      "約2000g",
-      "約20g",
-      "約200g"
-    ],
-    "answer": "約200g",
-    "hint": "水は1cm³で約1gだよ。"
-  },
+  
   {
     "id": "g6-math-n12", "cat": "図形",
     "grade": 6,
@@ -15802,21 +15774,7 @@ window.QUESTION_BANK['6-math'] = [
     "answer": "180度回すと元の形と重なる",
     "hint": "点対称は回転で確かめるよ。"
   },
-  {
-    "id": "g6-math-n18", "cat": "図形",
-    "grade": 6,
-    "subject": "算数",
-    "type": "choice",
-    "question": "拡大図で辺の長さが3倍になると、面積は何倍？",
-    "choices": [
-      "9倍",
-      "27倍",
-      "6倍",
-      "3倍"
-    ],
-    "answer": "9倍",
-    "hint": "面積は倍率の2乗だよ。"
-  },
+  
   {
     "id": "g6-math-n19", "cat": "図形",
     "grade": 6,
@@ -16027,21 +15985,7 @@ window.QUESTION_BANK['6-math'] = [
     "answer": "8分",
     "hint": "時間＝道のり÷速さだよ。"
   },
-  {
-    "id": "g6-math-n33", "cat": "単位・量",
-    "grade": 6,
-    "subject": "算数",
-    "type": "choice",
-    "question": "1m³の水の重さは？",
-    "choices": [
-      "1000kg（1t）",
-      "100kg",
-      "1000g",
-      "10kg"
-    ],
-    "answer": "1000kg（1t）",
-    "hint": "大きな体積の水だよ。"
-  },
+  
   {
     "id": "g6-math-n34", "cat": "単位・量",
     "grade": 6,
@@ -16178,21 +16122,7 @@ window.QUESTION_BANK['6-math'] = [
     "answer": "75.36cm³",
     "hint": "底面積×高さだよ。"
   },
-  {
-    "id": "g6-math-n44", "cat": "図形",
-    "grade": 6,
-    "subject": "算数",
-    "type": "choice",
-    "question": "一辺が10cmの正方形を2倍に拡大すると、面積は何倍？",
-    "choices": [
-      "100倍",
-      "10倍",
-      "4倍",
-      "2倍"
-    ],
-    "answer": "4倍",
-    "hint": "面積は倍率の2乗だよ。"
-  },
+  
   {
     "id": "g6-math-n45", "cat": "図形",
     "grade": 6,
@@ -16208,21 +16138,7 @@ window.QUESTION_BANK['6-math'] = [
     "answer": "平行四辺形",
     "hint": "平行四辺形は点対称だよ。"
   },
-  {
-    "id": "g6-math-n46", "cat": "図形",
-    "grade": 6,
-    "subject": "算数",
-    "type": "choice",
-    "question": "円の中心角が90度の扇形は、円全体のどれだけ？",
-    "choices": [
-      "1/8",
-      "1/2",
-      "1/3",
-      "1/4"
-    ],
-    "answer": "1/4",
-    "hint": "360度の中の90度だよ。"
-  },
+  
   {
     "id": "g6-math-n47", "cat": "図形",
     "grade": 6,
@@ -16394,21 +16310,7 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "太陽の光を反射しているから",
     "hint": "月は太陽の光を反射して見えているよ。"
   },
-  {
-    "id": "g6-science-013", "cat": "電気・てこ・土地の変化",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "土砂などが積み重なり地層ができる主なしくみは？",
-    "choices": [
-      "土砂などが積み重なり固まる",
-      "岩石が必ず燃える",
-      "雲が地面になる",
-      "植物が一日で石になる"
-    ],
-    "answer": "土砂などが積み重なり固まる",
-    "hint": "水などに運ばれた土砂が積もることがあるよ。"
-  },
+  
   {
     "id": "g6-science-014", "cat": "電気・てこ・土地の変化",
     "grade": 6,
@@ -16544,21 +16446,7 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "ヨウ素液",
     "hint": "でんぷんがあると青むらさき色に変化するよ。"
   },
-  {
-    "id": "g6-science-023", "cat": "月と太陽・環境",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "月が光って見える主な理由は？",
-    "choices": [
-      "太陽の光を反射しているから",
-      "月がいつも燃えているから",
-      "地球の光だけで光るから",
-      "月が電球だから"
-    ],
-    "answer": "太陽の光を反射しているから",
-    "hint": "月は太陽の光を反射して見えているよ。"
-  },
+  
   {
     "id": "g6-science-024", "cat": "電気・てこ・土地の変化",
     "grade": 6,
@@ -16814,36 +16702,8 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "激しく燃える",
     "hint": "酸素が多いと激しく燃えるよ。"
   },
-  {
-    "id": "g6-science-n10", "cat": "月と太陽・環境",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "三日月の見える方角は、夕方ではどちら？",
-    "choices": [
-      "東の空",
-      "北の空",
-      "西の空",
-      "真上"
-    ],
-    "answer": "西の空",
-    "hint": "夕方の月は西に見えるよ。"
-  },
-  {
-    "id": "g6-science-n11", "cat": "月と太陽・環境",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "太陽の南中高度が最も高くなる季節は？",
-    "choices": [
-      "夏",
-      "秋",
-      "春",
-      "冬"
-    ],
-    "answer": "夏",
-    "hint": "夏は太陽が高いよ。"
-  },
+  
+  
   {
     "id": "g6-science-n12", "cat": "月と太陽・環境",
     "grade": 6,
@@ -16874,21 +16734,7 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "微生物に分解され土に返る",
     "hint": "分解者が自然を循環させるよ。"
   },
-  {
-    "id": "g6-science-n14", "cat": "月と太陽・環境",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "月が満ち欠けして見える理由は？",
-    "choices": [
-      "雲が隠すから",
-      "地球の影だけが原因",
-      "月自体の形が変わるから",
-      "太陽の光を受ける部分の見え方が変わるから"
-    ],
-    "answer": "太陽の光を受ける部分の見え方が変わるから",
-    "hint": "月の形そのものは変わらないよ。"
-  },
+  
   {
     "id": "g6-science-n15", "cat": "月と太陽・環境",
     "grade": 6,
@@ -16949,21 +16795,7 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "火山岩",
     "hint": "溶岩が固まると岩石になるよ。"
   },
-  {
-    "id": "g6-science-n19", "cat": "電気・てこ・土地の変化",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "発電所で電気を作るとき、タービンを回す力として使われないのは？",
-    "choices": [
-      "火力の蒸気",
-      "風の力",
-      "月の光",
-      "水の力"
-    ],
-    "answer": "月の光",
-    "hint": "発電は回転の力を使うよ。"
-  },
+  
   {
     "id": "g6-science-n20", "cat": "電気・てこ・土地の変化",
     "grade": 6,
@@ -17208,21 +17040,7 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "小さい力で動かせる",
     "hint": "距離が長いほど有利だよ。"
   },
-  {
-    "id": "g6-science-n40", "cat": "電気・てこ・土地の変化",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "化石が見つかる地層から分かることは？",
-    "choices": [
-      "今の人口",
-      "未来の天気",
-      "山の高さだけ",
-      "昔の環境や生き物"
-    ],
-    "answer": "昔の環境や生き物",
-    "hint": "化石は過去の証拠だよ。"
-  },
+  
   {
     "id": "g6-science-n41", "cat": "電気・てこ・土地の変化",
     "grade": 6,
@@ -17399,22 +17217,7 @@ window.QUESTION_BANK['6-social'] = [
   
   
   
-  {
-    "id": "g6-social-012", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "選挙で選ばれた国会議員が集まって仕事をする場所は？",
-    "choices": [
-      "国会議事堂",
-      "最高裁判所",
-      "都道府県庁",
-      "市役所"
-    ],
-    "answer": "国会議事堂",
-    "hint": "国会が開かれる建物の名前を考えよう。",
-    "explanation": "国会議事堂は、国会の会議が行われる建物だよ。"
-  },
+  
   {
     "id": "g6-social-013", "cat": "政治と憲法",
     "grade": 6,
@@ -17764,36 +17567,8 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "考えを発表する自由",
     "hint": "自由には公共の福祉の制限もあるよ。"
   },
-  {
-    "id": "g6-social-n24", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "選挙で議員を選ぶときに大切なのは？",
-    "choices": [
-      "くじで決める",
-      "候補者の考えを比べて選ぶ",
-      "年齢だけで決める",
-      "名前だけで決める"
-    ],
-    "answer": "候補者の考えを比べて選ぶ",
-    "hint": "公約や考えを比べよう。"
-  },
-  {
-    "id": "g6-social-n25", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "日本国憲法の基本原則に含まれないのは？",
-    "choices": [
-      "平和主義",
-      "君主主権",
-      "国民主権",
-      "基本的人権の尊重"
-    ],
-    "answer": "君主主権",
-    "hint": "主権は国民にあるよ。"
-  },
+  
+  
   
   {
     "id": "g6-social-n27", "cat": "政治と憲法",
@@ -19471,21 +19246,7 @@ window.QUESTION_BANK['6-english'] = [
     "answer": "テニスをして楽しみました",
     "hint": "enjoyedは「楽しんだ」という意味だよ。"
   },
-  {
-    "id": "g6-english-009", "cat": "その他",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「How long does it take?」の意味は？",
-    "choices": [
-      "どのくらい時間がかかりますか",
-      "どのくらい重いですか",
-      "何歳ですか",
-      "何人いますか"
-    ],
-    "answer": "どのくらい時間がかかりますか",
-    "hint": "How longは長さや時間をたずねることがあるよ。"
-  },
+  
   
   {
     "id": "g6-english-011", "cat": "その他",
@@ -19503,21 +19264,7 @@ window.QUESTION_BANK['6-english'] = [
     "hint": "same（同じ）と反対に近い意味だよ。"
   },
   
-  {
-    "id": "g6-english-013", "cat": "その他",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「Could you tell me the way?」の意味は？",
-    "choices": [
-      "道を教えてもらえますか",
-      "名前を教えてください",
-      "手紙を書いてください",
-      "写真を見せてください"
-    ],
-    "answer": "道を教えてもらえますか",
-    "hint": "道順をたずねるていねいな表現だよ。"
-  },
+  
   {
     "id": "g6-english-014", "cat": "その他",
     "grade": 6,
@@ -19612,21 +19359,7 @@ window.QUESTION_BANK['6-english'] = [
     "answer": "AとBではどちらが大きいか",
     "hint": "biggerはbigの比較級で「より大きい」だよ。"
   },
-  {
-    "id": "g6-english-024", "cat": "好きなこと・できること",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「I helped my mother cook dinner.」の意味は？",
-    "choices": [
-      "母が夕食を作るのを手伝いました",
-      "母と朝ごはんを食べます",
-      "母に本を読みました",
-      "夕食を買いませんでした"
-    ],
-    "answer": "母が夕食を作るのを手伝いました",
-    "hint": "helpedはhelpの過去形だよ。"
-  },
+  
   
   
   {
@@ -19658,21 +19391,6 @@ window.QUESTION_BANK['6-english'] = [
     ],
     "answer": "It was exciting.",
     "hint": "映画の感想を聞かれたら、内容や感じを答えよう。"
-  },
-  {
-    "id": "g6-english-029", "cat": "あいさつと自己紹介",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「Take care.」の意味に近いものは？",
-    "choices": [
-      "気をつけてね",
-      "おなかがすいた",
-      "右に曲がって",
-      "名前を書いて"
-    ],
-    "answer": "気をつけてね",
-    "hint": "別れ際などに相手を気づかう表現だよ。"
   }];
 
 // 追加問題（2026-11-01 点検での拡充）
@@ -20728,36 +20446,8 @@ window.QUESTION_BANK['6-math'] = window.QUESTION_BANK['6-math'].concat([
   }
 ]);
 window.QUESTION_BANK['6-science'] = window.QUESTION_BANK['6-science'].concat([
-  {
-    "id": "g6-science-a01", "cat": "月と太陽・環境",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "月の形が変わって見えるのはなぜ？",
-    "choices": [
-      "太陽の光の当たり方が変わるから",
-      "月が回転して形を変えるから",
-      "地球が小さくなるから",
-      "雲が隠すから"
-    ],
-    "answer": "太陽の光の当たり方が変わるから",
-    "hint": "月自体の形は変わっていないよ。"
-  },
-  {
-    "id": "g6-science-a02", "cat": "電気・てこ・土地の変化",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "てこで、支点から力点までの距離を長くすると？",
-    "choices": [
-      "小さい力で動かせる",
-      "大きな力が必要になる",
-      "動かなくなる",
-      "重さが増える"
-    ],
-    "answer": "小さい力で動かせる",
-    "hint": "てこのはたらきは距離で変わるよ。"
-  },
+  
+  
   {
     "id": "g6-science-a03", "cat": "月と太陽・環境",
     "grade": 6,
