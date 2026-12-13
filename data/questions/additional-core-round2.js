@@ -46,11 +46,11 @@ const ROUND2_QUESTIONS = [
     "id": "g1-round2-math-005",
     "grade": 1,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "数のしくみ",
     "type": "text",
-    "question": "7＋8は？",
-    "answer": "15",
-    "explanation": "答えは「15」。計算の基礎として、くり返し確かめよう。"
+    "question": "13と17では、どちらが大きい？",
+    "answer": "17",
+    "explanation": "答えは「17」。数のしくみの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g1-round2-math-006",
@@ -68,9 +68,9 @@ const ROUND2_QUESTIONS = [
     "subject": "算数",
     "cat": "計算",
     "type": "text",
-    "question": "9＋6は？",
-    "answer": "15",
-    "explanation": "答えは「15」。計算の基礎として、くり返し確かめよう。"
+    "question": "15－6は？",
+    "answer": "9",
+    "explanation": "答えは「9」。計算の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g1-round2-math-008",
@@ -158,9 +158,9 @@ const ROUND2_QUESTIONS = [
     "subject": "国語",
     "cat": "文のきまり",
     "type": "text",
-    "question": "文の途中で言葉を区切る「、」を何という？",
-    "answer": "読点",
-    "explanation": "答えは「読点」。文のきまりの基礎として、くり返し確かめよう。"
+    "question": "「は」「を」「へ」のように、言葉と言葉の関係を表す言葉を何という？",
+    "answer": "助詞",
+    "explanation": "答えは「助詞」。文のきまりの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g2-round2-japanese-003",
@@ -438,9 +438,9 @@ const ROUND2_QUESTIONS = [
     "subject": "理科",
     "cat": "磁石",
     "type": "text",
-    "question": "磁石の同じ極どうしを近づけると、どうなる？",
-    "answer": "しりぞけ合う",
-    "explanation": "答えは「しりぞけ合う」。磁石の基礎として、くり返し確かめよう。"
+    "question": "磁石につく金属の一つは？",
+    "answer": "鉄",
+    "explanation": "答えは「鉄」。磁石の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g3-round2-science-003",
@@ -448,9 +448,9 @@ const ROUND2_QUESTIONS = [
     "subject": "理科",
     "cat": "磁石",
     "type": "text",
-    "question": "磁石のちがう極どうしを近づけると、どうなる？",
-    "answer": "引き合う",
-    "explanation": "答えは「引き合う」。磁石の基礎として、くり返し確かめよう。"
+    "question": "磁石の二つの極を何という？",
+    "answer": "N極とS極",
+    "explanation": "答えは「N極とS極」。磁石の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g3-round2-science-004",
@@ -488,9 +488,9 @@ const ROUND2_QUESTIONS = [
     "subject": "社会",
     "cat": "地図",
     "type": "text",
-    "question": "地図で、東西南北を表すものを何という？",
-    "answer": "方位",
-    "explanation": "答えは「方位」。地図の基礎として、くり返し確かめよう。"
+    "question": "地図で、北を上にしたとき、右の方位は？",
+    "answer": "東",
+    "explanation": "答えは「東」。地図の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g3-round2-social-002",
@@ -518,9 +518,9 @@ const ROUND2_QUESTIONS = [
     "subject": "社会",
     "cat": "地域の安全",
     "type": "text",
-    "question": "事件や事故を防ぎ、地域の安全を守るところは？",
-    "answer": "警察署",
-    "explanation": "答えは「警察署」。地域の安全の基礎として、くり返し確かめよう。"
+    "question": "火事のとき、消防署から出動する車は？",
+    "answer": "消防車",
+    "explanation": "答えは「消防車」。地域の安全の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g3-round2-social-005",
@@ -576,11 +576,11 @@ const ROUND2_QUESTIONS = [
     "id": "g3-round2-english-004",
     "grade": 3,
     "subject": "英語",
-    "cat": "数",
+    "cat": "あいさつ",
     "type": "text",
-    "question": "英語で「5」は？",
-    "answer": "five",
-    "explanation": "答えは「five」。数の基礎として、くり返し確かめよう。"
+    "question": "別れるときに使う「さようなら」を英語で言うと？",
+    "answer": "Goodbye.",
+    "explanation": "答えは「Goodbye.」。あいさつの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g4-round2-japanese-001",
@@ -658,9 +658,9 @@ const ROUND2_QUESTIONS = [
     "subject": "算数",
     "cat": "面積",
     "type": "text",
-    "question": "1m²は何cm²？",
-    "answer": "10000",
-    "explanation": "答えは「10000」。面積の基礎として、くり返し確かめよう。"
+    "question": "一辺が1cmの正方形の面積は何cm²？",
+    "answer": "1cm²",
+    "explanation": "答えは「1cm²」。面積の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g4-round2-math-006",
@@ -726,31 +726,31 @@ const ROUND2_QUESTIONS = [
     "id": "g4-round2-social-001",
     "grade": 4,
     "subject": "社会",
-    "cat": "都道府県",
+    "cat": "水のゆくえ",
     "type": "text",
-    "question": "日本の都道府県は全部でいくつ？",
-    "answer": "47",
-    "explanation": "答えは「47」。都道府県の基礎として、くり返し確かめよう。"
+    "question": "川などから水を取り入れて、浄水場へ送ることを何という？",
+    "answer": "取水",
+    "explanation": "答えは「取水」。水のゆくえの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g4-round2-social-002",
     "grade": 4,
     "subject": "社会",
-    "cat": "都道府県",
+    "cat": "水のゆくえ",
     "type": "text",
-    "question": "日本で最も北にある都道府県は？",
-    "answer": "北海道",
-    "explanation": "答えは「北海道」。都道府県の基礎として、くり返し確かめよう。"
+    "question": "家庭や学校で使った水を集めて処理場へ送るしくみは？",
+    "answer": "下水道",
+    "explanation": "答えは「下水道」。水のゆくえの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g4-round2-social-003",
     "grade": 4,
     "subject": "社会",
-    "cat": "都道府県",
+    "cat": "ごみの処理",
     "type": "text",
-    "question": "日本で最も南にある都道府県は？",
-    "answer": "沖縄県",
-    "explanation": "答えは「沖縄県」。都道府県の基礎として、くり返し確かめよう。"
+    "question": "ごみを燃やして量を減らす施設は？",
+    "answer": "清掃工場",
+    "explanation": "答えは「清掃工場」。ごみの処理の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g4-round2-social-004",
@@ -768,9 +768,9 @@ const ROUND2_QUESTIONS = [
     "subject": "社会",
     "cat": "ごみの処理",
     "type": "text",
-    "question": "ごみを種類ごとに分けて出すことを何という？",
-    "answer": "分別",
-    "explanation": "答えは「分別」。ごみの処理の基礎として、くり返し確かめよう。"
+    "question": "使い終わったものを資源としてもう一度使うことを何という？",
+    "answer": "再利用",
+    "explanation": "答えは「再利用」。ごみの処理の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g4-round2-english-001",
@@ -796,11 +796,11 @@ const ROUND2_QUESTIONS = [
     "id": "g4-round2-english-003",
     "grade": 4,
     "subject": "英語",
-    "cat": "曜日",
+    "cat": "あいさつ",
     "type": "text",
-    "question": "英語で「月曜日」は？",
-    "answer": "Monday",
-    "explanation": "答えは「Monday」。曜日の基礎として、くり返し確かめよう。"
+    "question": "「ありがとう。」を英語で言うと？",
+    "answer": "Thank you.",
+    "explanation": "答えは「Thank you.」。あいさつの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g5-round2-japanese-001",
@@ -960,7 +960,7 @@ const ROUND2_QUESTIONS = [
     "type": "text",
     "question": "コイルに流れる電流の向きを反対にすると、電磁石の極はどうなる？",
     "answer": "N極とS極が入れかわる",
-    "explanation": "答えは「N極とS極が入れかわる」。電磁石の極は電流の向きによって決まるよ。"
+    "explanation": "答えは「N極とS極が入れかわる」。電磁石の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g5-round2-social-001",
@@ -986,11 +986,11 @@ const ROUND2_QUESTIONS = [
     "id": "g5-round2-social-003",
     "grade": 5,
     "subject": "社会",
-    "cat": "工業",
+    "cat": "水産業",
     "type": "text",
-    "question": "原料を加工して製品をつくる産業は？",
-    "answer": "工業",
-    "explanation": "答えは「工業」。工業の基礎として、くり返し確かめよう。"
+    "question": "魚や貝をとるために使う船を何という？",
+    "answer": "漁船",
+    "explanation": "答えは「漁船」。水産業の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g5-round2-social-004",
@@ -1046,11 +1046,11 @@ const ROUND2_QUESTIONS = [
     "id": "g5-round2-english-003",
     "grade": 5,
     "subject": "英語",
-    "cat": "教科",
+    "cat": "できること",
     "type": "text",
-    "question": "英語で「理科」は？",
-    "answer": "science",
-    "explanation": "答えは「science」。教科の基礎として、くり返し確かめよう。"
+    "question": "「私は泳ぐことができます。」を英語で言うと？",
+    "answer": "I can swim.",
+    "explanation": "答えは「I can swim.」。できることの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g5-round2-english-004",
@@ -1138,9 +1138,9 @@ const ROUND2_QUESTIONS = [
     "subject": "国語",
     "cat": "書く",
     "type": "text",
-    "question": "文章を読み返し、表現や内容をよりよく直すことを何という？",
-    "answer": "推敲",
-    "explanation": "答えは「推敲」。書くの基礎として、くり返し確かめよう。"
+    "question": "引用した文章と自分の文章を区別するために付ける記号は？",
+    "answer": "かぎかっこ",
+    "explanation": "答えは「かぎかっこ」。書くの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-japanese-004",
@@ -1178,9 +1178,9 @@ const ROUND2_QUESTIONS = [
     "subject": "算数",
     "cat": "比",
     "type": "text",
-    "question": "比4:6を、最も簡単な整数の比にすると？",
-    "answer": "2:3",
-    "explanation": "答えは「2:3」。比の基礎として、くり返し確かめよう。"
+    "question": "比2:3の前の数が10になるように表すと？",
+    "answer": "10:15",
+    "explanation": "答えは「10:15」。比の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-math-004",
@@ -1188,9 +1188,9 @@ const ROUND2_QUESTIONS = [
     "subject": "算数",
     "cat": "比例",
     "type": "text",
-    "question": "比例の関係で、xが3倍になるとyは何倍になる？",
-    "answer": "3倍",
-    "explanation": "答えは「3倍」。比例の基礎として、くり返し確かめよう。"
+    "question": "比例の式 y＝5x で、x＝4 のとき y はいくつ？",
+    "answer": "20",
+    "explanation": "答えは「20」。比例の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-math-005",
@@ -1198,9 +1198,9 @@ const ROUND2_QUESTIONS = [
     "subject": "算数",
     "cat": "対称",
     "type": "text",
-    "question": "線対称な図形を対称の軸で折ると、二つの部分はどうなる？",
-    "answer": "ぴったり重なる",
-    "explanation": "答えは「ぴったり重なる」。対称の基礎として、くり返し確かめよう。"
+    "question": "線対称な図形で、対称の軸は対応する2点を結ぶ線分をどのように分ける？",
+    "answer": "垂直に二等分する",
+    "explanation": "答えは「垂直に二等分する」。対称の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-math-006",
@@ -1208,29 +1208,9 @@ const ROUND2_QUESTIONS = [
     "subject": "算数",
     "cat": "データ",
     "type": "text",
-    "question": "データの最大値と最小値の差を何という？",
-    "answer": "範囲",
-    "explanation": "答えは「範囲」。データの基礎として、くり返し確かめよう。"
-  },
-  {
-    "id": "g6-round2-science-001",
-    "grade": 6,
-    "subject": "理科",
-    "cat": "燃焼",
-    "type": "text",
-    "question": "ものが燃えるために必要な気体は？",
-    "answer": "酸素",
-    "explanation": "答えは「酸素」。燃焼の基礎として、くり返し確かめよう。"
-  },
-  {
-    "id": "g6-round2-science-002",
-    "grade": 6,
-    "subject": "理科",
-    "cat": "水溶液",
-    "type": "text",
-    "question": "青色リトマス紙を赤色に変える水溶液の性質は？",
-    "answer": "酸性",
-    "explanation": "答えは「酸性」。水溶液の基礎として、くり返し確かめよう。"
+    "question": "度数分布表の各階級の度数をすべて足すと、何と等しくなる？",
+    "answer": "データの個数",
+    "explanation": "答えは「データの個数」。データの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-science-003",
@@ -1243,94 +1223,64 @@ const ROUND2_QUESTIONS = [
     "explanation": "答えは「アルカリ性」。水溶液の基礎として、くり返し確かめよう。"
   },
   {
-    "id": "g6-round2-science-004",
-    "grade": 6,
-    "subject": "理科",
-    "cat": "てこ",
-    "type": "text",
-    "question": "てこで、小さな力で重いものを動かせるかどうかに関係するものは？",
-    "answer": "支点・力点・作用点の位置",
-    "explanation": "答えは「支点・力点・作用点の位置」。てこの基礎として、くり返し確かめよう。"
-  },
-  {
-    "id": "g6-round2-science-005",
-    "grade": 6,
-    "subject": "理科",
-    "cat": "電気",
-    "type": "text",
-    "question": "発電機は、何エネルギーを電気エネルギーに変える？",
-    "answer": "運動エネルギー",
-    "explanation": "答えは「運動エネルギー」。電気の基礎として、くり返し確かめよう。"
-  },
-  {
-    "id": "g6-round2-science-006",
-    "grade": 6,
-    "subject": "理科",
-    "cat": "生物と環境",
-    "type": "text",
-    "question": "植物が光合成をするときに必要なエネルギーは？",
-    "answer": "日光",
-    "explanation": "答えは「日光」。生物と環境の基礎として、くり返し確かめよう。"
-  },
-  {
     "id": "g6-round2-social-001",
     "grade": 6,
     "subject": "社会",
-    "cat": "日本国憲法",
+    "cat": "歴史",
     "type": "text",
-    "question": "日本国憲法の三つの原則の一つで、国の政治のあり方を最終的に決めるのはだれかという原則は？",
-    "answer": "国民主権",
-    "explanation": "答えは「国民主権」。日本国憲法の基礎として、くり返し確かめよう。"
+    "question": "奈良時代に聖武天皇が建立を命じた大仏がある寺は？",
+    "answer": "東大寺",
+    "explanation": "答えは「東大寺」。歴史の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-social-002",
     "grade": 6,
     "subject": "社会",
-    "cat": "日本国憲法",
+    "cat": "歴史",
     "type": "text",
-    "question": "日本国憲法の三つの原則の一つで、人間らしく生きる権利を大切にする原則は？",
-    "answer": "基本的人権の尊重",
-    "explanation": "答えは「基本的人権の尊重」。日本国憲法の基礎として、くり返し確かめよう。"
+    "question": "平安時代に『源氏物語』を書いた人物は？",
+    "answer": "紫式部",
+    "explanation": "答えは「紫式部」。歴史の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-social-003",
     "grade": 6,
     "subject": "社会",
-    "cat": "政治",
+    "cat": "歴史",
     "type": "text",
-    "question": "国会は、国の政治のしくみの中で何を行う機関？",
-    "answer": "法律をつくる",
-    "explanation": "答えは「法律をつくる」。政治の基礎として、くり返し確かめよう。"
+    "question": "平安時代に『枕草子』を書いた人物は？",
+    "answer": "清少納言",
+    "explanation": "答えは「清少納言」。歴史の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-social-004",
     "grade": 6,
     "subject": "社会",
-    "cat": "政治",
+    "cat": "歴史",
     "type": "text",
-    "question": "内閣は、国の政治のしくみの中で何を行う機関？",
-    "answer": "行政を行う",
-    "explanation": "答えは「行政を行う」。政治の基礎として、くり返し確かめよう。"
+    "question": "鎌倉幕府で、御成敗式目を定めた人物は？",
+    "answer": "北条泰時",
+    "explanation": "答えは「北条泰時」。歴史の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-social-005",
     "grade": 6,
     "subject": "社会",
-    "cat": "政治",
+    "cat": "歴史",
     "type": "text",
-    "question": "裁判所は、法律や憲法に基づいて何を行う機関？",
-    "answer": "裁判を行う",
-    "explanation": "答えは「裁判を行う」。政治の基礎として、くり返し確かめよう。"
+    "question": "室町時代に金閣を建てた将軍は？",
+    "answer": "足利義満",
+    "explanation": "答えは「足利義満」。歴史の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-social-006",
     "grade": 6,
     "subject": "社会",
-    "cat": "政治",
+    "cat": "歴史",
     "type": "text",
-    "question": "国や地方公共団体が公共の仕事をするために集めるお金は？",
-    "answer": "税金",
-    "explanation": "答えは「税金」。政治の基礎として、くり返し確かめよう。"
+    "question": "明治政府が全国に学校を広めるために出した制度は？",
+    "answer": "学制",
+    "explanation": "答えは「学制」。歴史の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-social-007",
@@ -1338,9 +1288,9 @@ const ROUND2_QUESTIONS = [
     "subject": "社会",
     "cat": "歴史",
     "type": "text",
-    "question": "江戸幕府を開いた人物は？",
-    "answer": "徳川家康",
-    "explanation": "答えは「徳川家康」。歴史の基礎として、くり返し確かめよう。"
+    "question": "明治政府が土地にかかる税を現金で納めるようにした改革は？",
+    "answer": "地租改正",
+    "explanation": "答えは「地租改正」。歴史の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-english-001",
@@ -1368,9 +1318,9 @@ const ROUND2_QUESTIONS = [
     "subject": "英語",
     "cat": "思い出",
     "type": "text",
-    "question": "「私の一番の思い出」を英語で言うと？",
-    "answer": "My best memory",
-    "explanation": "答えは「My best memory」。思い出の基礎として、くり返し確かめよう。"
+    "question": "「私の一番の思い出は修学旅行でした。」を英語で言うと？",
+    "answer": "My best memory was the school trip.",
+    "explanation": "答えは「My best memory was the school trip.」。思い出の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round2-english-004",
