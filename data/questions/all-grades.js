@@ -2425,15 +2425,15 @@ window.QUESTION_BANK['3-science'] = [
     "grade": 3,
     "subject": "理科",
     "type": "choice",
-    "question": "太陽が東からのぼるように見えるのは？",
+    "question": "太陽は、どの方角からのぼる？",
     "choices": [
-      "月が動くから",
-      "雲が流れるから",
-      "地球が自転しているから",
-      "太陽が地球の周りを毎日回るから"
+      "北",
+      "南",
+      "東",
+      "西"
     ],
-    "answer": "地球が自転しているから",
-    "hint": "地球は西から東へ回転しているよ。"
+    "answer": "東",
+    "hint": "太陽は東からのぼり、西へしずむように見えるよ。"
   },
   {
     "id": "g3-science-005", "cat": "風とゴムのはたらき",
@@ -7669,15 +7669,15 @@ window.QUESTION_BANK['4-science'] = [
     "grade": 4,
     "subject": "理科",
     "type": "choice",
-    "question": "月が東から西へ動いて見えるのはなぜ？",
+    "question": "月は、時間がたつと見える位置がどうなる？",
     "choices": [
-      "地球が自転しているから",
-      "雲が押すから",
-      "月が地球を追いかけるから",
-      "風で動くから"
+      "変わらない",
+      "変わって見える",
+      "消えてしまう",
+      "地面に近づく"
     ],
-    "answer": "地球が自転しているから",
-    "hint": "見かけの動きは地球の自転によるよ。"
+    "answer": "変わって見える",
+    "hint": "月は時間がたつと、見える位置が変わっていくよ。"
   },
   {
     "id": "g4-science-n09", "cat": "月と星・空気と水",
@@ -11910,8 +11910,8 @@ window.QUESTION_BANK['5-science'] = [
     "hint": "空気が冷えると水滴ができるよ。"
   },
   {
-    "id": "g5-science-007", "cat": "植物と動物・人のたんじょう",
-    "grade": 5,
+    "id": "g6-science-core-007", "cat": "人の体",
+    "grade": 6,
     "subject": "理科",
     "type": "choice",
     "question": "人の呼吸で体に取り入れる気体は？",
@@ -11925,8 +11925,8 @@ window.QUESTION_BANK['5-science'] = [
     "hint": "空気中の酸素を取り入れるよ。"
   },
   {
-    "id": "g5-science-008", "cat": "植物と動物・人のたんじょう",
-    "grade": 5,
+    "id": "g6-science-core-008", "cat": "人の体",
+    "grade": 6,
     "subject": "理科",
     "type": "choice",
     "question": "食べ物の養分を体に取り入れるはたらきに関係する器官は？",
