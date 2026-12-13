@@ -468,3 +468,14 @@ const kanjiQuestions = GRADE1_KANJI.map((row, index) => ({
   explanation: '「' + row[2] + '」の読み方は「' + row[1] + '」。1年生で学ぶ漢字の読みを、文の中で確かめよう。'
 }));
 window.QUESTION_BANK_EXTRA['1-japanese'] = (window.QUESTION_BANK_EXTRA['1-japanese'] || []).concat(kanjiQuestions);
+
+window.QUESTION_BANK_EXTRA['1-japanese'].push({
+  id: 'g1-core-kanji-066',
+  grade: 1,
+  subject: '国語',
+  cat: '漢字',
+  type: 'text',
+  question: '「入る」の読み方は？',
+  answer: 'はいる',
+  explanation: '「入る」は「はいる」と読むよ。1年生で学ぶ漢字の読みを、文の中で確かめよう。'
+});
