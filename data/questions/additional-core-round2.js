@@ -158,9 +158,9 @@ const ROUND2_QUESTIONS = [
     "subject": "国語",
     "cat": "文のきまり",
     "type": "text",
-    "question": "「は」「を」「へ」のように、言葉と言葉の関係を表す言葉を何という？",
-    "answer": "助詞",
-    "explanation": "答えは「助詞」。文のきまりの基礎として、くり返し確かめよう。"
+    "question": "「大きな犬が走る。」で、犬の様子を表している言葉は？",
+    "answer": "大きな",
+    "explanation": "答えは「大きな」。文のきまりの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g2-round2-japanese-003",
@@ -348,9 +348,9 @@ const ROUND2_QUESTIONS = [
     "subject": "国語",
     "cat": "書く",
     "type": "text",
-    "question": "文章のまとまりごとに、行の初めを一字下げることを何という？",
-    "answer": "段落の書き始め",
-    "explanation": "答えは「段落の書き始め」。書くの基礎として、くり返し確かめよう。"
+    "question": "段落のはじめは、行の最初をどうして書き始める？",
+    "answer": "一字下げる",
+    "explanation": "答えは「一字下げる」。書くの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g3-round2-math-001",
@@ -409,8 +409,8 @@ const ROUND2_QUESTIONS = [
     "cat": "計算",
     "type": "text",
     "question": "あまりのあるわり算で、わる数が6のとき、あまりとしてありえる数は？",
-    "answer": "0、1、2、3、4、5",
-    "explanation": "答えは「0、1、2、3、4、5」。計算の基礎として、くり返し確かめよう。"
+    "answer": "1、2、3、4、5",
+    "explanation": "答えは「1、2、3、4、5」。計算の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g3-round2-math-007",
@@ -708,9 +708,9 @@ const ROUND2_QUESTIONS = [
     "subject": "理科",
     "cat": "水のすがた",
     "type": "text",
-    "question": "水蒸気が冷えて水のつぶに変わることを何という？",
-    "answer": "結露",
-    "explanation": "答えは「結露」。水のすがたの基礎として、くり返し確かめよう。"
+    "question": "水蒸気が冷やされると、何に戻る？",
+    "answer": "水",
+    "explanation": "答えは「水」。水のすがたの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g4-round2-science-005",
