@@ -388,8 +388,8 @@ const ROUND4_QUESTIONS = [
     "subject": "理科",
     "cat": "天気",
     "type": "text",
-    "question": "水蒸気が冷えて水に変わることを何という？",
-    "answer": "凝結",
+    "question": "冷たいコップの外側につく水滴は、空気中の何が冷えてできた？",
+    "answer": "水蒸気",
     "explanation": "答えは「凝結」。天気の基礎として、くり返し確かめよう。"
   },
   {
@@ -488,8 +488,8 @@ const ROUND4_QUESTIONS = [
     "subject": "算数",
     "cat": "図形",
     "type": "text",
-    "question": "平行四辺形の面積を求める式は？",
-    "answer": "底辺×高さ",
+    "question": "平行四辺形の高さは、底辺に対してどのようになっている？",
+    "answer": "垂直",
     "explanation": "答えは「底辺×高さ」。図形の基礎として、くり返し確かめよう。"
   },
   {
@@ -678,8 +678,8 @@ const ROUND4_QUESTIONS = [
     "subject": "家庭",
     "cat": "食生活",
     "type": "text",
-    "question": "栄養のバランスを考えて食事を組み合わせるときの基本となる食品の分類は？",
-    "answer": "食品群",
+    "question": "たんぱく質・脂質・炭水化物・無機質・ビタミンをまとめて何という？",
+    "answer": "五大栄養素",
     "explanation": "答えは「食品群」。食生活の基礎として、くり返し確かめよう。"
   }
 ];
