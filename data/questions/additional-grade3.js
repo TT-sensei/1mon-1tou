@@ -53,6 +53,29 @@ const grade3KanjiQuestions = GRADE3_KANJI.map(([kanji, word, reading], index) =>
   explanation: '「' + word + '」は「' + reading + '」と読むよ。言葉の中で正しく読めるようにしよう。'
 }));
 
+
+const grade3JapaneseRows = [
+['漢字の組み立て','漢字の左側にある部分を何という？','へん'],
+['漢字の組み立て','漢字の右側にある部分を何という？','つくり'],
+['辞書','国語辞典の言葉は、何の順に並んでいる？','五十音順'],
+['ローマ字','ローマ字で「あ」を表すつづりは？','a'],
+['ローマ字','ローマ字で「い」を表すつづりは？','i'],
+['ローマ字','ローマ字で「う」を表すつづりは？','u'],
+['ローマ字','ローマ字で「え」を表すつづりは？','e'],
+['ローマ字','ローマ字で「お」を表すつづりは？','o'],
+['ローマ字','ローマ字で「か」を表すつづりは？','ka'],
+['ローマ字','ローマ字で「き」を表すつづりは？','ki'],
+['ローマ字','ローマ字で「く」を表すつづりは？','ku'],
+['ローマ字','ローマ字で「け」を表すつづりは？','ke'],
+['ローマ字','ローマ字で「こ」を表すつづりは？','ko'],
+['ローマ字','ローマ字で「さ」を表すつづりは？','sa']
+];
+const grade3JapaneseExtraQuestions = grade3JapaneseRows.map(([cat, question, answer], index) => ({
+  id: 'g3-core-japanese-' + String(index + 1).padStart(3, '0'),
+  grade: 3, subject: '国語', cat, type: 'text', question, answer,
+  explanation: '答えは「' + answer + '」。国語の基礎として、くり返し確かめよう。'
+}));
+
 const grade3MathRows = [
 ['数のしくみ','1000を10こ集めた数は？','10000'],
 ['数のしくみ','10000は100が何こ集まった数？','100'],
@@ -268,7 +291,7 @@ window.QUESTION_BANK_EXTRA['3-science'] = (window.QUESTION_BANK_EXTRA['3-science
   (q) => !['core-3-science-002','core-3-science-004'].includes(q.id)
 );
 
-window.QUESTION_BANK_EXTRA['3-japanese'] = (window.QUESTION_BANK_EXTRA['3-japanese'] || []).concat(grade3KanjiQuestions);
+window.QUESTION_BANK_EXTRA['3-japanese'] = (window.QUESTION_BANK_EXTRA['3-japanese'] || []).concat(grade3KanjiQuestions, grade3JapaneseExtraQuestions);
 window.QUESTION_BANK_EXTRA['3-math'] = (window.QUESTION_BANK_EXTRA['3-math'] || []).concat(grade3MathQuestions);
 window.QUESTION_BANK_EXTRA['3-science'] = (window.QUESTION_BANK_EXTRA['3-science'] || []).concat(grade3ScienceQuestions);
 window.QUESTION_BANK_EXTRA['3-social'] = (window.QUESTION_BANK_EXTRA['3-social'] || []).concat(grade3SocialQuestions);
