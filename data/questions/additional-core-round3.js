@@ -28,8 +28,8 @@ const ROUND3_QUESTIONS = [
     "subject": "算数",
     "cat": "かたち",
     "type": "text",
-    "question": "三角形の辺は何本？",
-    "answer": "3本",
+    "question": "円の形をした図形を何という？",
+    "answer": "円",
     "explanation": "答えは「3本」。かたちの基礎として、くり返し確かめよう。"
   },
   {
@@ -48,8 +48,8 @@ const ROUND3_QUESTIONS = [
     "subject": "算数",
     "cat": "かず",
     "type": "text",
-    "question": "20は10がいくつと、1がいくつ？",
-    "answer": "10が2つ",
+    "question": "20は10がいくつ集まった数？",
+    "answer": "2",
     "explanation": "答えは「10が2つ」。かずの基礎として、くり返し確かめよう。"
   },
   {
@@ -108,7 +108,7 @@ const ROUND3_QUESTIONS = [
     "subject": "国語",
     "cat": "文のきまり",
     "type": "text",
-    "question": "文のはじめを表す「、」を何という？",
+    "question": "文の途中で意味の切れ目を表す「、」を何という？",
     "answer": "読点",
     "explanation": "答えは「読点」。文のきまりの基礎として、くり返し確かめよう。"
   },
@@ -158,8 +158,8 @@ const ROUND3_QUESTIONS = [
     "subject": "算数",
     "cat": "図形",
     "type": "text",
-    "question": "長方形の向かい合う辺の長さはどうなっている？",
-    "answer": "等しい",
+    "question": "2本の直線が交わってできる角を何という？",
+    "answer": "角",
     "explanation": "答えは「等しい」。図形の基礎として、くり返し確かめよう。"
   },
   {
@@ -168,8 +168,8 @@ const ROUND3_QUESTIONS = [
     "subject": "生活",
     "cat": "町たんけん",
     "type": "text",
-    "question": "町の様子を調べるとき、見つけたことを記録するために使うものは？",
-    "answer": "地図やメモ",
+    "question": "町の様子を調べるとき、見つけたことを絵や言葉で記録するものは？",
+    "answer": "メモ",
     "explanation": "答えは「地図やメモ」。町たんけんの基礎として、くり返し確かめよう。"
   },
   {
@@ -368,8 +368,8 @@ const ROUND3_QUESTIONS = [
     "subject": "算数",
     "cat": "角度",
     "type": "text",
-    "question": "直角は何度？",
-    "answer": "90度",
+    "question": "一回転した角は何度？",
+    "answer": "360度",
     "explanation": "答えは「90度」。角度の基礎として、くり返し確かめよう。"
   },
   {
@@ -378,8 +378,8 @@ const ROUND3_QUESTIONS = [
     "subject": "算数",
     "cat": "面積",
     "type": "text",
-    "question": "長方形の面積を求める式は？",
-    "answer": "たて×横",
+    "question": "1平方メートルは何平方センチメートル？",
+    "answer": "10000cm²",
     "explanation": "答えは「たて×横」。面積の基礎として、くり返し確かめよう。"
   },
   {
@@ -408,8 +408,8 @@ const ROUND3_QUESTIONS = [
     "subject": "社会",
     "cat": "都道府県",
     "type": "text",
-    "question": "日本の都道府県の数は？",
-    "answer": "47",
+    "question": "日本のいちばん北にある都道府県は？",
+    "answer": "北海道",
     "explanation": "答えは「47」。都道府県の基礎として、くり返し確かめよう。"
   },
   {
@@ -478,8 +478,8 @@ const ROUND3_QUESTIONS = [
     "subject": "算数",
     "cat": "体積",
     "type": "text",
-    "question": "直方体の体積を求める式は？",
-    "answer": "たて×横×高さ",
+    "question": "1立方センチメートルは、一辺が何cmの立方体の体積？",
+    "answer": "1cm",
     "explanation": "答えは「たて×横×高さ」。体積の基礎として、くり返し確かめよう。"
   },
   {
@@ -588,8 +588,8 @@ const ROUND3_QUESTIONS = [
     "subject": "算数",
     "cat": "円の面積",
     "type": "text",
-    "question": "円の面積を求める式は？",
-    "answer": "半径×半径×円周率",
+    "question": "角柱の体積を求める式は？",
+    "answer": "底面積×高さ",
     "explanation": "答えは「半径×半径×円周率」。円の面積の基礎として、くり返し確かめよう。"
   },
   {
@@ -638,8 +638,8 @@ const ROUND3_QUESTIONS = [
     "subject": "社会",
     "cat": "歴史",
     "type": "text",
-    "question": "明治時代に、江戸を東京と改めて都としたのはどの時代？",
-    "answer": "明治時代",
+    "question": "江戸を改めた新しい都の名前は？",
+    "answer": "東京",
     "explanation": "答えは「明治時代」。歴史の基礎として、くり返し確かめよう。"
   },
   {
