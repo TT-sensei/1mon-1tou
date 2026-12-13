@@ -30,7 +30,7 @@ const ROUND3_QUESTIONS = [
     "type": "text",
     "question": "円の形をした図形を何という？",
     "answer": "円",
-    "explanation": "答えは「3本」。かたちの基礎として、くり返し確かめよう。"
+    "explanation": "答えは「円」。かたちの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g1-round3-math-004",
@@ -160,7 +160,7 @@ const ROUND3_QUESTIONS = [
     "type": "text",
     "question": "2本の直線が交わってできる角を何という？",
     "answer": "角",
-    "explanation": "答えは「等しい」。図形の基礎として、くり返し確かめよう。"
+    "explanation": "答えは「角」。図形の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g2-round3-life-017",
@@ -170,7 +170,7 @@ const ROUND3_QUESTIONS = [
     "type": "text",
     "question": "町の様子を調べるとき、見つけたことを絵や言葉で記録するものは？",
     "answer": "メモ",
-    "explanation": "答えは「地図やメモ」。町たんけんの基礎として、くり返し確かめよう。"
+    "explanation": "答えは「メモ」。町たんけんの基礎として、くり返し確かめよう。"
   },
   {
     "id": "g2-round3-life-018",
@@ -370,7 +370,7 @@ const ROUND3_QUESTIONS = [
     "type": "text",
     "question": "一回転した角は何度？",
     "answer": "360度",
-    "explanation": "答えは「90度」。角度の基礎として、くり返し確かめよう。"
+    "explanation": "答えは「360度」。角度の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g4-round3-math-038",
@@ -380,7 +380,7 @@ const ROUND3_QUESTIONS = [
     "type": "text",
     "question": "1平方メートルは何平方センチメートル？",
     "answer": "10000cm²",
-    "explanation": "答えは「たて×横」。面積の基礎として、くり返し確かめよう。"
+    "explanation": "答えは「10000cm²」。面積の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g4-round3-science-039",
@@ -410,7 +410,7 @@ const ROUND3_QUESTIONS = [
     "type": "text",
     "question": "日本のいちばん北にある都道府県は？",
     "answer": "北海道",
-    "explanation": "答えは「47」。都道府県の基礎として、くり返し確かめよう。"
+    "explanation": "答えは「北海道」。都道府県の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g4-round3-social-042",
@@ -480,7 +480,7 @@ const ROUND3_QUESTIONS = [
     "type": "text",
     "question": "1立方センチメートルは、一辺が何cmの立方体の体積？",
     "answer": "1cm",
-    "explanation": "答えは「たて×横×高さ」。体積の基礎として、くり返し確かめよう。"
+    "explanation": "答えは「1cm」。体積の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g5-round3-math-049",
@@ -586,11 +586,11 @@ const ROUND3_QUESTIONS = [
     "id": "g6-round3-math-059",
     "grade": 6,
     "subject": "算数",
-    "cat": "円の面積",
+    "cat": "立体",
     "type": "text",
     "question": "底面が三角形の角柱を何という？",
     "answer": "三角柱",
-    "explanation": "答えは「半径×半径×円周率」。円の面積の基礎として、くり返し確かめよう。"
+    "explanation": "答えは「三角柱」。立体の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round3-math-060",
@@ -640,7 +640,7 @@ const ROUND3_QUESTIONS = [
     "type": "text",
     "question": "江戸を改めた新しい都の名前は？",
     "answer": "東京",
-    "explanation": "答えは「明治時代」。歴史の基礎として、くり返し確かめよう。"
+    "explanation": "答えは「東京」。歴史の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round3-social-065",
