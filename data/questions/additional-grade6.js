@@ -10,3 +10,5 @@ window.QUESTION_BANK_EXTRA['6-science']=(window.QUESTION_BANK_EXTRA['6-science']
 window.QUESTION_BANK_EXTRA['6-social']=(window.QUESTION_BANK_EXTRA['6-social']||[]).concat(g6Rows(G6_DATA.social,'社会','g6-core-social'));
 window.QUESTION_BANK_EXTRA['6-english']=(window.QUESTION_BANK_EXTRA['6-english']||[]).concat(g6Rows(G6_DATA.english,'英語','g6-core-english'));
 window.QUESTION_BANK_EXTRA['6-home']=(window.QUESTION_BANK_EXTRA['6-home']||[]).concat(g6Rows(G6_DATA.home,'家庭','g6-core-home'));
+// 2026-12-13：小学校の範囲外のため次の問題は出題しない（アミラーゼ g6-core-science-002、柔毛 g6-core-science-004、道管 g6-core-science-010、師管 g6-core-science-018）。id は行の順番から作られるため行を消すと後の id がずれてしまうので、行は残してここで除く。
+window.QUESTION_BANK_EXTRA['6-science']=(window.QUESTION_BANK_EXTRA['6-science']||[]).filter(q=>!['g6-core-science-002','g6-core-science-004','g6-core-science-010','g6-core-science-018'].includes(q.id));
