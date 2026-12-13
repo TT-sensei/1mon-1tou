@@ -6280,21 +6280,7 @@ window.QUESTION_BANK['4-math'] = [
     "answer": "10000cm²",
     "hint": "1mは100cm。面積は縦と横の両方をかけるよ。"
   },
-  {
-    "id": "g4-math-025", "cat": "図形",
-    "grade": 4,
-    "subject": "算数",
-    "type": "choice",
-    "question": "三角形の内角の和は何度？",
-    "choices": [
-      "180度",
-      "90度",
-      "270度",
-      "360度"
-    ],
-    "answer": "180度",
-    "hint": "どんな三角形も3つの角を合わせると180度だよ。"
-  },
+  
   {
     "id": "g4-math-026", "cat": "計算",
     "grade": 4,
@@ -11724,21 +11710,7 @@ window.QUESTION_BANK['5-math'] = [
     "answer": "半径×半径×円周率",
     "hint": "面積は半径を使うよ。"
   },
-  {
-    "id": "g5-math-n41", "cat": "図形",
-    "grade": 5,
-    "subject": "算数",
-    "type": "choice",
-    "question": "多角形の内角の和の求め方で、五角形は？",
-    "choices": [
-      "540度",
-      "360度",
-      "720度",
-      "180度"
-    ],
-    "answer": "540度",
-    "hint": "(5-2)×180だよ。"
-  },
+  
   {
     "id": "g5-math-n42", "cat": "図形",
     "grade": 5,
@@ -13532,21 +13504,7 @@ window.QUESTION_BANK['5-social'] = [
     "answer": "優れた自然を守り、利用も考えて管理する",
     "hint": "保護と利用の両立だよ。"
   },
-  {
-    "id": "g5-social-n05", "cat": "環境と森林",
-    "grade": 5,
-    "subject": "社会",
-    "type": "choice",
-    "question": "酸性雨の原因になるのは？",
-    "choices": [
-      "海の水",
-      "植物の呼吸",
-      "雲の水だけ",
-      "工場や車の排気ガス"
-    ],
-    "answer": "工場や車の排気ガス",
-    "hint": "排気ガス中の物質が原因だよ。"
-  },
+  
   {
     "id": "g5-social-n06", "cat": "環境と森林",
     "grade": 5,
@@ -14370,36 +14328,8 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "言葉の選び方やくり返し、音の響き",
     "hint": "表現の工夫が読み手に与える印象を考えよう。"
   },
-  {
-    "id": "g6-japanese-013", "cat": "ことば",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "「温故知新」の意味は？",
-    "choices": [
-      "昔のことを学び新しい知識を得る",
-      "古いものをすべて捨てる",
-      "新しいことだけ覚える",
-      "何も学ばない"
-    ],
-    "answer": "昔のことを学び新しい知識を得る",
-    "hint": "過去から学んで新しい発見につなげることだよ。"
-  },
-  {
-    "id": "g6-japanese-014", "cat": "ことば",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "資料を引用して意見文を書くとき、必要なのは？",
-    "choices": [
-      "出典を示し自分の意見と区別する",
-      "出典を消す",
-      "資料の意味を変える",
-      "引用を自分の発見とする"
-    ],
-    "answer": "出典を示し自分の意見と区別する",
-    "hint": "情報の出どころを確かめられるようにしよう。"
-  },
+  
+  
   {
     "id": "g6-japanese-015", "cat": "よみとり",
     "grade": 6,
@@ -14475,21 +14405,7 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "中心となる内容を短くまとめる",
     "hint": "大切な内容を選んでまとめよう。"
   },
-  {
-    "id": "g6-japanese-020", "cat": "その他",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "意見が分かれたときの話し合いで大切なのは？",
-    "choices": [
-      "理由を聞き、共通点や違いを整理する",
-      "相手の話を聞かない",
-      "声の大きさで決める",
-      "すぐにやめる"
-    ],
-    "answer": "理由を聞き、共通点や違いを整理する",
-    "hint": "互いの根拠を比べながら考えよう。"
-  },
+  
   {
     "id": "g6-japanese-021", "cat": "漢字",
     "grade": 6,
@@ -14590,21 +14506,7 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "理由や根拠を示して説明する",
     "hint": "人ではなく意見の内容について話そう。"
   },
-  {
-    "id": "g6-japanese-028", "cat": "よみとり",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "比喩表現を使う主な効果は？",
-    "choices": [
-      "様子や感じを想像しやすくする",
-      "文章を必ず長くする",
-      "事実をすべて数字にする",
-      "人物を消す"
-    ],
-    "answer": "様子や感じを想像しやすくする",
-    "hint": "たとえを使うと、読み手が場面を思い浮かべやすいよ。"
-  },
+  
   {
     "id": "g6-japanese-029", "cat": "ことば",
     "grade": 6,
@@ -14800,21 +14702,7 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "はち（八）",
     "hint": "「具」の部首は八の部だよ。"
   },
-  {
-    "id": "g6-japanese-n11", "cat": "よみとり",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "論説文で筆者の主張に対する「反論」を読む目的は？",
-    "choices": [
-      "主張の弱点や別の見方を知るため",
-      "感想を書くため",
-      "筆者を批判するため",
-      "速く読むため"
-    ],
-    "answer": "主張の弱点や別の見方を知るため",
-    "hint": "反論と比べると主張がはっきりするよ。"
-  },
+  
   {
     "id": "g6-japanese-n12", "cat": "よみとり",
     "grade": 6,
@@ -14890,36 +14778,8 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "主張の根拠の示し方",
     "hint": "根拠の説得力を比べよう。"
   },
-  {
-    "id": "g6-japanese-n17", "cat": "よみとり",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "物語の語り手が「私」である場合の特徴は？",
-    "choices": [
-      "一人称の視点で内面が分かりやすい",
-      "作者と必ず同じ人物",
-      "全員の気持ちが全部分かる",
-      "結末が先に分かる"
-    ],
-    "answer": "一人称の視点で内面が分かりやすい",
-    "hint": "一人称は主人公の目線だよ。"
-  },
-  {
-    "id": "g6-japanese-n18", "cat": "よみとり",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "推敲で見直すポイントは？",
-    "choices": [
-      "題名の色",
-      "伝わりやすい表現や構成かどうか",
-      "文字の大きさ",
-      "ページの余白"
-    ],
-    "answer": "伝わりやすい表現や構成かどうか",
-    "hint": "推敲は文章を磨くことだよ。"
-  },
+  
+  
   {
     "id": "g6-japanese-n19", "cat": "よみとり",
     "grade": 6,
@@ -14995,21 +14855,7 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "自分の動作をへりくだって言うとき",
     "hint": "謙譲語は自分を低くするよ。"
   },
-  {
-    "id": "g6-japanese-n24", "cat": "ことば",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "「適切」の類義語として近いのは？",
-    "choices": [
-      "大きい",
-      "早い",
-      "正確なだけ",
-      "ふさわしい"
-    ],
-    "answer": "ふさわしい",
-    "hint": "場面に合っているという意味だよ。"
-  },
+  
   {
     "id": "g6-japanese-n25", "cat": "漢字",
     "grade": 6,
@@ -15160,36 +15006,8 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "情報を結びつけて全体像をつかむこと",
     "hint": "統合は組み合わせる読みだよ。"
   },
-  {
-    "id": "g6-japanese-n35", "cat": "よみとり",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "筆者と話者の立場が違う文章を比べるとき大切なのは？",
-    "choices": [
-      "誰の視点で書かれているか確かめる",
-      "段落数",
-      "文字数",
-      "題名"
-    ],
-    "answer": "誰の視点で書かれているか確かめる",
-    "hint": "立場で内容が変わるよ。"
-  },
-  {
-    "id": "g6-japanese-n36", "cat": "よみとり",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "物語の結末が「開かれた結末」の場合、読み手は？",
-    "choices": [
-      "読み直せない",
-      "何も分からない",
-      "作者に聞くしかない",
-      "その後を想像する余地がある"
-    ],
-    "answer": "その後を想像する余地がある",
-    "hint": "解釈が開かれているよ。"
-  },
+  
+  
   {
     "id": "g6-japanese-n37", "cat": "よみとり",
     "grade": 6,
@@ -15205,21 +15023,7 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "要約は本文の中心内容、感想は自分の受け止め",
     "hint": "要約に自分の意見は入れないよ。"
   },
-  {
-    "id": "g6-japanese-n38", "cat": "よみとり",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "論の展開で「具体→抽象」の流れとは？",
-    "choices": [
-      "質問から始める",
-      "例から一般的な考えへ進む",
-      "感想から始める",
-      "結論から始める"
-    ],
-    "answer": "例から一般的な考えへ進む",
-    "hint": "帰納的な進め方だよ。"
-  },
+  
   {
     "id": "g6-japanese-n39", "cat": "よみとり",
     "grade": 6,
@@ -15235,36 +15039,8 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "情報の確かさを確かめられるようにするため",
     "hint": "出典明示は信頼性だよ。"
   },
-  {
-    "id": "g6-japanese-n40", "cat": "よみとり",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "広告の表現で注意して読むべき点は？",
-    "choices": [
-      "文字の色",
-      "価格だけ",
-      "誇張や都合のよい部分だけの強調",
-      "写真の大きさ"
-    ],
-    "answer": "誇張や都合のよい部分だけの強調",
-    "hint": "広告は売るための表現だよ。"
-  },
-  {
-    "id": "g6-japanese-n41", "cat": "よみとり",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "中心人物と対比される人物の役割は？",
-    "choices": [
-      "中心人物の特徴を引き立てる",
-      "人数を増やす",
-      "話を終わらせる",
-      "場面を変える"
-    ],
-    "answer": "中心人物の特徴を引き立てる",
-    "hint": "対比で人物像が際立つよ。"
-  },
+  
+  
   {
     "id": "g6-japanese-n42", "cat": "よみとり",
     "grade": 6,
@@ -15280,51 +15056,9 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "記録は事実中心、感想は気持ち中心",
     "hint": "目的が違う文章だよ。"
   },
-  {
-    "id": "g6-japanese-n43", "cat": "ことば",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "「曖昧」の意味は？",
-    "choices": [
-      "正確な様子",
-      "はっきりしない様子",
-      "速い様子",
-      "明るい様子"
-    ],
-    "answer": "はっきりしない様子",
-    "hint": "「曖昧な返事」のように使うよ。"
-  },
-  {
-    "id": "g6-japanese-n44", "cat": "ことば",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "「貢献」の意味は？",
-    "choices": [
-      "約束を破ること",
-      "物を集めること",
-      "競争に勝つこと",
-      "社会や人のために力を尽くすこと"
-    ],
-    "answer": "社会や人のために力を尽くすこと",
-    "hint": "「社会に貢献する」だよ。"
-  },
-  {
-    "id": "g6-japanese-n45", "cat": "ことば",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "「台頭」の意味に近いのは？",
-    "choices": [
-      "頭を下げること",
-      "勢力を伸ばして目立ってくること",
-      "後退すること",
-      "台の上に立つこと"
-    ],
-    "answer": "勢力を伸ばして目立ってくること",
-    "hint": "新しい力が伸びることだよ。"
-  },
+  
+  
+  
   {
     "id": "g6-japanese-n46", "cat": "ことば",
     "grade": 6,
@@ -15340,21 +15074,7 @@ window.QUESTION_BANK['6-japanese'] = [
     "answer": "食べる・飲む",
     "hint": "目上の人の食事に使うよ。"
   },
-  {
-    "id": "g6-japanese-n47", "cat": "ことば",
-    "grade": 6,
-    "subject": "国語",
-    "type": "choice",
-    "question": "「ひいては」の意味は？",
-    "choices": [
-      "すぐに",
-      "例えば",
-      "その結果として、さらに進んで",
-      "ところが"
-    ],
-    "answer": "その結果として、さらに進んで",
-    "hint": "結果を広げるときに使うよ。"
-  },
+  
   {
     "id": "g6-japanese-n48", "cat": "ことば",
     "grade": 6,
@@ -16442,21 +16162,7 @@ window.QUESTION_BANK['6-math'] = [
     "answer": "最も多く現れる値",
     "hint": "データの代表値だよ。"
   },
-  {
-    "id": "g6-math-n42", "cat": "計算",
-    "grade": 6,
-    "subject": "算数",
-    "type": "choice",
-    "question": "反比例の関係で、xが2倍になるとyは？",
-    "choices": [
-      "半分になる",
-      "2増える",
-      "変わらない",
-      "2倍になる"
-    ],
-    "answer": "半分になる",
-    "hint": "反比例は、xとyの積が一定だよ。"
-  },
+  
   {
     "id": "g6-math-n43", "cat": "図形",
     "grade": 6,
@@ -16670,51 +16376,9 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "資源を分別して再利用する",
     "hint": "資源を大切に使おう。"
   },
-  {
-    "id": "g6-science-009", "cat": "体のつくりと植物のはたらき",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "植物が日光を受けて養分をつくるはたらきは？",
-    "choices": [
-      "光合成",
-      "呼吸だけ",
-      "蒸発",
-      "受粉"
-    ],
-    "answer": "光合成",
-    "hint": "葉に日光が当たると養分をつくるよ。"
-  },
-  {
-    "id": "g6-science-010", "cat": "体のつくりと植物のはたらき",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "人の体で血液を全身に送り出す器官は？",
-    "choices": [
-      "心臓",
-      "肺",
-      "胃",
-      "腎臓"
-    ],
-    "answer": "心臓",
-    "hint": "心臓のポンプのようなはたらきで血液が流れるよ。"
-  },
-  {
-    "id": "g6-science-011", "cat": "体のつくりと植物のはたらき",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "食べ物の養分を吸収する主な器官は？",
-    "choices": [
-      "小腸",
-      "食道",
-      "気管",
-      "心臓"
-    ],
-    "answer": "小腸",
-    "hint": "小腸で養分が吸収されるよ。"
-  },
+  
+  
+  
   {
     "id": "g6-science-012", "cat": "月と太陽・環境",
     "grade": 6,
@@ -17375,21 +17039,7 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "口→胃→小腸",
     "hint": "食べ物は胃から小腸へ進むよ。"
   },
-  {
-    "id": "g6-science-n25", "cat": "燃え方と水溶液",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "二酸化炭素を集める方法として適しているのは？",
-    "choices": [
-      "上方置換だけ",
-      "下方置換や水上置換",
-      "手であおぐ",
-      "放置"
-    ],
-    "answer": "下方置換や水上置換",
-    "hint": "二酸化炭素は空気より重いよ。"
-  },
+  
   {
     "id": "g6-science-n26", "cat": "燃え方と水溶液",
     "grade": 6,
@@ -17405,21 +17055,7 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "蒸発させる",
     "hint": "蒸発で水を飛ばすよ。"
   },
-  {
-    "id": "g6-science-n27", "cat": "燃え方と水溶液",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "酸性の雨が建物や森林に与える影響は？",
-    "choices": [
-      "何もない",
-      "建物を強くする",
-      "植物を育てる",
-      "腐食や枯死の原因になる"
-    ],
-    "answer": "腐食や枯死の原因になる",
-    "hint": "酸性雨は環境問題だよ。"
-  },
+  
   {
     "id": "g6-science-n28", "cat": "燃え方と水溶液",
     "grade": 6,
@@ -17465,36 +17101,8 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "約2割",
     "hint": "空気の約78%はちっ素だよ。"
   },
-  {
-    "id": "g6-science-n31", "cat": "燃え方と水溶液",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "ろうそくの炎で一番温度が高い部分は？",
-    "choices": [
-      "下部",
-      "炎の中心",
-      "炎の外側（外炎）",
-      "芯の近く"
-    ],
-    "answer": "炎の外側（外炎）",
-    "hint": "外側が最も熱いよ。"
-  },
-  {
-    "id": "g6-science-n32", "cat": "燃え方と水溶液",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "金属を燃やすと、重さはどうなることが多い？",
-    "choices": [
-      "変わらない",
-      "なくなる",
-      "酸素と結びついて重くなる",
-      "軽くなる"
-    ],
-    "answer": "酸素と結びついて重くなる",
-    "hint": "燃焼で酸化するよ。"
-  },
+  
+  
   {
     "id": "g6-science-n33", "cat": "燃え方と水溶液",
     "grade": 6,
@@ -17630,66 +17238,10 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "水の落下する力",
     "hint": "ダムの水を使うよ。"
   },
-  {
-    "id": "g6-science-n42", "cat": "電気・てこ・土地の変化",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "地震のときに津波が起こるのは、震源がどこにあるとき？",
-    "choices": [
-      "内陸だけ",
-      "海底",
-      "山の上",
-      "空"
-    ],
-    "answer": "海底",
-    "hint": "海底の地震で海水が動くよ。"
-  },
-  {
-    "id": "g6-science-n43", "cat": "電気・てこ・土地の変化",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "活断層が動くと起こることは？",
-    "choices": [
-      "津波だけ",
-      "台風",
-      "地震",
-      "火山の噴火だけ"
-    ],
-    "answer": "地震",
-    "hint": "断層のずれが地震だよ。"
-  },
-  {
-    "id": "g6-science-n44", "cat": "月と太陽・環境",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "月の満ち欠けの周期はおよそ？",
-    "choices": [
-      "約1週間",
-      "約1年",
-      "約1か月（29.5日）",
-      "約1日"
-    ],
-    "answer": "約1か月（29.5日）",
-    "hint": "新月から次の新月までだよ。"
-  },
-  {
-    "id": "g6-science-n45", "cat": "月と太陽・環境",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "太陽系で地球の内側を回る惑星は？",
-    "choices": [
-      "土星",
-      "木星",
-      "海王星",
-      "金星や水星"
-    ],
-    "answer": "金星や水星",
-    "hint": "内惑星だよ。"
-  },
+  
+  
+  
+  
   {
     "id": "g6-science-n46", "cat": "月と太陽・環境",
     "grade": 6,
@@ -17705,21 +17257,7 @@ window.QUESTION_BANK['6-science'] = [
     "answer": "栄養分を土に返し、循環させる",
     "hint": "分解者が循環を支えるよ。"
   },
-  {
-    "id": "g6-science-n47", "cat": "月と太陽・環境",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "水の循環で、海の水が雨になって陸に降るまでの流れに含まれるのは？",
-    "choices": [
-      "消化",
-      "燃焼",
-      "蒸発と凝結（雲の生成）",
-      "発酵"
-    ],
-    "answer": "蒸発と凝結（雲の生成）",
-    "hint": "水は循環しているよ。"
-  },
+  
   {
     "id": "g6-science-n48", "cat": "月と太陽・環境",
     "grade": 6,
@@ -17858,51 +17396,9 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "明治維新",
     "hint": "政治や社会の仕組みが大きく変わったよ。"
   },
-  {
-    "id": "g6-social-009", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "日本国憲法で、主権があるとされるのはだれ？",
-    "choices": [
-      "国民",
-      "天皇だけ",
-      "裁判官だけ",
-      "地方自治体だけ"
-    ],
-    "answer": "国民",
-    "hint": "国民主権は憲法の三つの基本原則の一つだよ。"
-  },
-  {
-    "id": "g6-social-010", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "国会の主な役割は？",
-    "choices": [
-      "法律を制定する",
-      "法律に基づいて裁判する",
-      "行政をすべて直接行う",
-      "選挙をなくす"
-    ],
-    "answer": "法律を制定する",
-    "hint": "国会は唯一の立法機関だよ。"
-  },
-  {
-    "id": "g6-social-011", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "内閣の主な役割は？",
-    "choices": [
-      "法律や予算に基づいて政治を進める",
-      "裁判だけをする",
-      "法律を制定するだけ",
-      "選挙をなくす"
-    ],
-    "answer": "法律や予算に基づいて政治を進める",
-    "hint": "内閣は行政を担当するよ。"
-  },
+  
+  
+  
   {
     "id": "g6-social-012", "cat": "政治と憲法",
     "grade": 6,
@@ -17949,21 +17445,7 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "源頼朝",
     "hint": "源頼朝は鎌倉に武士の政権を開いたよ。"
   },
-  {
-    "id": "g6-social-015", "cat": "歴史",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "江戸幕府を開いた人物は？",
-    "choices": [
-      "徳川家康",
-      "豊臣秀吉",
-      "足利義満",
-      "西郷隆盛"
-    ],
-    "answer": "徳川家康",
-    "hint": "1603年に征夷大将軍になった人物だよ。"
-  },
+  
   {
     "id": "g6-social-016", "cat": "政治と憲法",
     "grade": 6,
@@ -18009,36 +17491,8 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "国際平和と安全を守ること",
     "hint": "国際連合は平和や国際協力を進める組織だよ。"
   },
-  {
-    "id": "g6-social-019", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "国民が政治に参加する大切な方法の一つは？",
-    "choices": [
-      "選挙で代表を選ぶ",
-      "投票箱を壊す",
-      "情報を隠す",
-      "話し合いを禁止する"
-    ],
-    "answer": "選挙で代表を選ぶ",
-    "hint": "選挙は国民が政治に参加する大切な方法だよ。"
-  },
-  {
-    "id": "g6-social-020", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "世界の国々が協力して取り組む課題は？",
-    "choices": [
-      "地球温暖化など地球規模の課題",
-      "一校の時間割だけ",
-      "個人の持ち物だけ",
-      "一つの町の掲示板だけ"
-    ],
-    "answer": "地球温暖化など地球規模の課題",
-    "hint": "国境をこえる課題には国際協力が必要だよ。"
-  },
+  
+  
   {
     "id": "g6-social-021", "cat": "歴史",
     "grade": 6,
@@ -18144,36 +17598,8 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "廃藩置県",
     "hint": "地方のしくみを改め、府県を置いたよ。"
   },
-  {
-    "id": "g6-social-028", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "日本国憲法で、戦争を放棄し平和を大切にする考えに関係するのは？",
-    "choices": [
-      "平和主義",
-      "封建制度",
-      "身分制度",
-      "鎖国"
-    ],
-    "answer": "平和主義",
-    "hint": "日本国憲法の三つの基本原則の一つだよ。"
-  },
-  {
-    "id": "g6-social-029", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "国際連合が設立された主な目的は？",
-    "choices": [
-      "国際平和と安全を守ること",
-      "世界の国を一つにすること",
-      "すべての国の言語を同じにすること",
-      "貿易をなくすこと"
-    ],
-    "answer": "国際平和と安全を守ること",
-    "hint": "国どうしが協力して平和を守ることを目指すよ。"
-  },
+  
+  
   {
     "id": "g6-social-030", "cat": "歴史",
     "grade": 6,
@@ -18189,51 +17615,9 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "794年",
     "hint": "「鳴くよ（794）うぐいす平安京」と覚えることがあるよ。"
   },
-  {
-    "id": "g6-social-n01", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "国際連合の本部がある国は？",
-    "choices": [
-      "フランス",
-      "アメリカ",
-      "日本",
-      "中国"
-    ],
-    "answer": "アメリカ",
-    "hint": "ニューヨークに本部があるよ。"
-  },
-  {
-    "id": "g6-social-n02", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "ユニセフ（UNICEF）の活動は主に何のため？",
-    "choices": [
-      "軍隊の支援",
-      "世界の子どもの支援",
-      "宇宙開発",
-      "貿易の拡大"
-    ],
-    "answer": "世界の子どもの支援",
-    "hint": "子どもの命と健康を守る活動だよ。"
-  },
-  {
-    "id": "g6-social-n03", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "オリンピックが開かれる間隔は通常何年？",
-    "choices": [
-      "2年",
-      "5年",
-      "1年",
-      "4年"
-    ],
-    "answer": "4年",
-    "hint": "夏季大会は4年に1度だよ。"
-  },
+  
+  
+  
   {
     "id": "g6-social-n04", "cat": "世界と国際",
     "grade": 6,
@@ -18249,126 +17633,14 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "国際連合",
     "hint": "日本は国連の加盟国だよ。"
   },
-  {
-    "id": "g6-social-n05", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "世界人権宣言が採択された機関は？",
-    "choices": [
-      "市議会",
-      "国際連合",
-      "日本国会",
-      "裁判所"
-    ],
-    "answer": "国際連合",
-    "hint": "1948年に国連で採択されたよ。"
-  },
-  {
-    "id": "g6-social-n06", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "難民支援を行う国際機関は？",
-    "choices": [
-      "WHO",
-      "WTOだけ",
-      "UNHCR（国連難民高等弁務官事務所）",
-      " IMFだけ"
-    ],
-    "answer": "UNHCR（国連難民高等弁務官事務所）",
-    "hint": "難民の保護が仕事だよ。"
-  },
-  {
-    "id": "g6-social-n07", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "国際協力で、技術や資金を開発途上国へ援助することを何という？",
-    "choices": [
-      "PKO",
-      "ODA（政府開発援助）",
-      "GDP",
-      "FTA"
-    ],
-    "answer": "ODA（政府開発援助）",
-    "hint": "日本の国際協力の一つだよ。"
-  },
-  {
-    "id": "g6-social-n08", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "国連平和維持活動の略称は？",
-    "choices": [
-      "GDP",
-      "NGO",
-      "ODA",
-      "PKO"
-    ],
-    "answer": "PKO",
-    "hint": "PKOは平和維持活動だよ。"
-  },
-  {
-    "id": "g6-social-n09", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "SDGsの目標の数は？",
-    "choices": [
-      "193",
-      "5",
-      "10",
-      "17"
-    ],
-    "answer": "17",
-    "hint": "持続可能な開発目標は17だよ。"
-  },
-  {
-    "id": "g6-social-n10", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "日本と外国を結ぶ貿易で、日本の主な輸出品は？",
-    "choices": [
-      "木材だけ",
-      "米だけ",
-      "魚だけ",
-      "自動車や機械"
-    ],
-    "answer": "自動車や機械",
-    "hint": "工業製品が輸出の中心だよ。"
-  },
-  {
-    "id": "g6-social-n11", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "国際連合の安全保障理事会の常任理事国に含まれないのは？",
-    "choices": [
-      "ロシア",
-      "日本",
-      "中国",
-      "アメリカ"
-    ],
-    "answer": "日本",
-    "hint": "日本は常任理事国ではないよ。"
-  },
-  {
-    "id": "g6-social-n12", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "世界遺産を登録する国際機関は？",
-    "choices": [
-      "WHO",
-      "ユネスコ",
-      "WTO",
-      "ユニセフ"
-    ],
-    "answer": "ユネスコ",
-    "hint": "文化遺産はユネスコが扱うよ。"
-  },
+  
+  
+  
+  
+  
+  
+  
+  
   {
     "id": "g6-social-n13", "cat": "世界と国際",
     "grade": 6,
@@ -18384,21 +17656,7 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "国境を越えて影響するから",
     "hint": "環境は世界共通の課題だよ。"
   },
-  {
-    "id": "g6-social-n14", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "JICA（国際協力機構）の仕事は？",
-    "choices": [
-      "税金の徴収",
-      "国内の道路工事",
-      "選挙の管理",
-      "開発途上国への協力"
-    ],
-    "answer": "開発途上国への協力",
-    "hint": "国際協力の実施機関だよ。"
-  },
+  
   {
     "id": "g6-social-n15", "cat": "歴史",
     "grade": 6,
@@ -18429,21 +17687,7 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "桓武天皇",
     "hint": "794年に平安京へ移したよ。"
   },
-  {
-    "id": "g6-social-n17", "cat": "歴史",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "江戸時代に将軍に仕えた武士の身分制度で、一番上の身分は？",
-    "choices": [
-      "商人",
-      "職人",
-      "武士",
-      "農民"
-    ],
-    "answer": "武士",
-    "hint": "士農工商の順だよ。"
-  },
+  
   {
     "id": "g6-social-n18", "cat": "歴史",
     "grade": 6,
@@ -18489,21 +17733,7 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "豊臣秀吉",
     "hint": "信長の後を受けて秀吉が統一を進めたよ。"
   },
-  {
-    "id": "g6-social-n21", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "地方自治で、住民が直接請求できる制度は？",
-    "choices": [
-      "リコールや条例の制定請求",
-      "裁判の判決",
-      "国会の解散",
-      "内閣の指名"
-    ],
-    "answer": "リコールや条例の制定請求",
-    "hint": "直接請求権があるよ。"
-  },
+  
   {
     "id": "g6-social-n22", "cat": "政治と憲法",
     "grade": 6,
@@ -18564,21 +17794,7 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "君主主権",
     "hint": "主権は国民にあるよ。"
   },
-  {
-    "id": "g6-social-n26", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "裁判員制度で、裁判に参加するのは？",
-    "choices": [
-      "議員",
-      "国民から選ばれた人",
-      "警察官",
-      "大臣"
-    ],
-    "answer": "国民から選ばれた人",
-    "hint": "国民が司法に参加するよ。"
-  },
+  
   {
     "id": "g6-social-n27", "cat": "政治と憲法",
     "grade": 6,
@@ -18624,21 +17840,7 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "子どもに教育を受けさせる義務",
     "hint": "三大義務の一つだよ。"
   },
-  {
-    "id": "g6-social-n30", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "地方議会の議員を選ぶ選挙は、誰が投票する？",
-    "choices": [
-      "国会議員",
-      "裁判官",
-      "その地域の住民（有権者）",
-      "市長"
-    ],
-    "answer": "その地域の住民（有権者）",
-    "hint": "地方自治は住民が支えるよ。"
-  },
+  
   {
     "id": "g6-social-n31", "cat": "政治と憲法",
     "grade": 6,
@@ -18654,21 +17856,7 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "内閣",
     "hint": "立法・行政・司法の分担だよ。"
   },
-  {
-    "id": "g6-social-n32", "cat": "政治と憲法",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "条約を結ぶ権限を持つのは？",
-    "choices": [
-      "国民投票だけ",
-      "地方議会",
-      "裁判所",
-      "内閣（国会の承認を得る）"
-    ],
-    "answer": "内閣（国会の承認を得る）",
-    "hint": "外交は内閣の仕事だよ。"
-  },
+  
   {
     "id": "g6-social-n33", "cat": "政治と憲法",
     "grade": 6,
@@ -18684,111 +17872,13 @@ window.QUESTION_BANK['6-social'] = [
     "answer": "納税の義務",
     "hint": "憲法の三大義務だよ。"
   },
-  {
-    "id": "g6-social-n34", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "WHOの活動分野は？",
-    "choices": [
-      "軍事",
-      "貿易",
-      "宇宙",
-      "世界の保健・医療"
-    ],
-    "answer": "世界の保健・医療",
-    "hint": "WHOは保健機関だよ。"
-  },
-  {
-    "id": "g6-social-n35", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "オリンピックの理念に含まれるのは？",
-    "choices": [
-      "記録だけ",
-      "スポーツを通じた平和と友好",
-      "利益の追求",
-      "国の競争だけ"
-    ],
-    "answer": "スポーツを通じた平和と友好",
-    "hint": "平和の祭典と言われるよ。"
-  },
-  {
-    "id": "g6-social-n36", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "日本が輸入に頼るエネルギー資源は？",
-    "choices": [
-      "太陽光だけ",
-      "石油や天然ガス",
-      "地熱だけ",
-      "水力だけ"
-    ],
-    "answer": "石油や天然ガス",
-    "hint": "化石燃料は輸入が多いよ。"
-  },
-  {
-    "id": "g6-social-n37", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "国連の公用語に含まれるのは？",
-    "choices": [
-      "ドイツ語だけ",
-      "日本語だけ",
-      "英語や中国語など",
-      "イタリア語だけ"
-    ],
-    "answer": "英語や中国語など",
-    "hint": "6つの公用語があるよ。"
-  },
-  {
-    "id": "g6-social-n38", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "難民とは、どんな人たち？",
-    "choices": [
-      "出稼ぎ労働者だけ",
-      "旅行者",
-      "留学生",
-      "戦争や迫害から逃れた人たち"
-    ],
-    "answer": "戦争や迫害から逃れた人たち",
-    "hint": "保護が必要な人たちだよ。"
-  },
-  {
-    "id": "g6-social-n39", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "フェアトレードの考え方は？",
-    "choices": [
-      "安く買い叩く",
-      "適正な価格で取引し、生産者を支える",
-      "国内だけで売る",
-      "輸入を止める"
-    ],
-    "answer": "適正な価格で取引し、生産者を支える",
-    "hint": "公正な貿易だよ。"
-  },
-  {
-    "id": "g6-social-n40", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "日本の在留外国人が増えている理由の一つは？",
-    "choices": [
-      "観光だけ",
-      "気候のため",
-      "言語が同じだから",
-      "働く場や学ぶ場を求めて来日する人が多いから"
-    ],
-    "answer": "働く場や学ぶ場を求めて来日する人が多いから",
-    "hint": "国際化が進んでいるよ。"
-  },
+  
+  
+  
+  
+  
+  
+  
   {
     "id": "g6-social-n41", "cat": "世界と国際",
     "grade": 6,
@@ -20396,21 +19486,7 @@ window.QUESTION_BANK['6-english'] = [
     "answer": "どのくらい時間がかかりますか",
     "hint": "How longは長さや時間をたずねることがあるよ。"
   },
-  {
-    "id": "g6-english-010", "cat": "その他",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「You should get some rest.」の意味は？",
-    "choices": [
-      "少し休んだほうがいいよ",
-      "走り続けて",
-      "ここに来ないで",
-      "本を貸して"
-    ],
-    "answer": "少し休んだほうがいいよ",
-    "hint": "shouldは助言をするときに使えるよ。"
-  },
+  
   {
     "id": "g6-english-011", "cat": "その他",
     "grade": 6,
@@ -20426,21 +19502,7 @@ window.QUESTION_BANK['6-english'] = [
     "answer": "ちがった",
     "hint": "same（同じ）と反対に近い意味だよ。"
   },
-  {
-    "id": "g6-english-012", "cat": "その他",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「I have never been to Okinawa.」の意味は？",
-    "choices": [
-      "沖縄へ行ったことがありません",
-      "沖縄に住んでいます",
-      "沖縄へ毎年行きます",
-      "沖縄から帰りました"
-    ],
-    "answer": "沖縄へ行ったことがありません",
-    "hint": "have never been to ～で「～へ行ったことがない」と表せるよ。"
-  },
+  
   {
     "id": "g6-english-013", "cat": "その他",
     "grade": 6,
@@ -20486,21 +19548,7 @@ window.QUESTION_BANK['6-english'] = [
     "answer": "私の好きな教科は理科です",
     "hint": "favoriteは「いちばん好きな」という意味だよ。"
   },
-  {
-    "id": "g6-english-016", "cat": "好きなこと・できること",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「If it is sunny tomorrow, I will play soccer.」の意味は？",
-    "choices": [
-      "明日晴れたらサッカーをします",
-      "昨日晴れたのでサッカーをしました",
-      "今日は雨です",
-      "サッカーは好きではありません"
-    ],
-    "answer": "明日晴れたらサッカーをします",
-    "hint": "Ifは「もし～なら」という条件を表すよ。"
-  },
+  
   {
     "id": "g6-english-017", "cat": "その他",
     "grade": 6,
@@ -20516,51 +19564,9 @@ window.QUESTION_BANK['6-english'] = [
     "answer": "この考えについてどう思いますか",
     "hint": "think aboutで「～について考える」という意味だよ。"
   },
-  {
-    "id": "g6-english-018", "cat": "その他",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「We must protect nature.」の意味は？",
-    "choices": [
-      "私たちは自然を守らなければなりません",
-      "私たちは自然を売ります",
-      "自然はありません",
-      "自然を忘れましょう"
-    ],
-    "answer": "私たちは自然を守らなければなりません",
-    "hint": "mustは「～しなければならない」という意味だよ。"
-  },
-  {
-    "id": "g6-english-019", "cat": "その他",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「I am looking forward to the school trip.」の意味は？",
-    "choices": [
-      "修学旅行を楽しみにしています",
-      "修学旅行から帰りました",
-      "修学旅行に行けません",
-      "修学旅行は昨日でした"
-    ],
-    "answer": "修学旅行を楽しみにしています",
-    "hint": "look forward to ～で「～を楽しみにする」と言えるよ。"
-  },
-  {
-    "id": "g6-english-020", "cat": "その他",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「Which is the best way to save water?」の意味は？",
-    "choices": [
-      "水を節約する最もよい方法はどれですか",
-      "水は何色ですか",
-      "水はどこで買いますか",
-      "水を何時に飲みますか"
-    ],
-    "answer": "水を節約する最もよい方法はどれですか",
-    "hint": "save waterは「水を節約する」という意味だよ。"
-  },
+  
+  
+  
   {
     "id": "g6-english-021", "cat": "その他",
     "grade": 6,
@@ -20621,36 +19627,8 @@ window.QUESTION_BANK['6-english'] = [
     "answer": "母が夕食を作るのを手伝いました",
     "hint": "helpedはhelpの過去形だよ。"
   },
-  {
-    "id": "g6-english-025", "cat": "その他",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「How often do you read books?」の意味は？",
-    "choices": [
-      "どのくらいの頻度で本を読みますか",
-      "本は何冊ありますか",
-      "本はどこですか",
-      "本は何色ですか"
-    ],
-    "answer": "どのくらいの頻度で本を読みますか",
-    "hint": "How oftenは行動の頻度をたずねる表現だよ。"
-  },
-  {
-    "id": "g6-english-026", "cat": "その他",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「You must wear a helmet.」の意味は？",
-    "choices": [
-      "ヘルメットをかぶらなければなりません",
-      "ヘルメットを売ります",
-      "ヘルメットはいりません",
-      "ヘルメットは何色ですか"
-    ],
-    "answer": "ヘルメットをかぶらなければなりません",
-    "hint": "mustは「～しなければならない」という意味だよ。"
-  },
+  
+  
   {
     "id": "g6-english-027", "cat": "その他",
     "grade": 6,
@@ -20695,23 +19673,7 @@ window.QUESTION_BANK['6-english'] = [
     ],
     "answer": "気をつけてね",
     "hint": "別れ際などに相手を気づかう表現だよ。"
-  },
-  {
-    "id": "g6-english-030", "cat": "その他",
-    "grade": 6,
-    "subject": "英語",
-    "type": "choice",
-    "question": "「We should reuse paper.」の意味は？",
-    "choices": [
-      "紙を再利用したほうがよい",
-      "紙を全部捨てるべきだ",
-      "紙を食べる必要がある",
-      "紙は水です"
-    ],
-    "answer": "紙を再利用したほうがよい",
-    "hint": "shouldは助言や「～したほうがよい」を表せるよ。"
-  }
-];
+  }];
 
 // 追加問題（2026-11-01 点検での拡充）
 window.QUESTION_BANK['3-japanese'] = window.QUESTION_BANK['3-japanese'].concat([
@@ -21810,23 +20772,7 @@ window.QUESTION_BANK['6-science'] = window.QUESTION_BANK['6-science'].concat([
     ],
     "answer": "バッタ",
     "hint": "つながりの向きを確かめよう。"
-  },
-  {
-    "id": "g6-science-a04", "cat": "電気・てこ・土地の変化",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "地層は、どうやってできる？",
-    "choices": [
-      "土や砂が積み重なってできる",
-      "火山だけでできる",
-      "地震だけでできる",
-      "月の引力でできる"
-    ],
-    "answer": "土や砂が積み重なってできる",
-    "hint": "流水のはたらきで運ばれて積もるよ。"
-  }
-]);
+  }]);
 window.QUESTION_BANK['6-social'] = window.QUESTION_BANK['6-social'].concat([
   {
     "id": "g6-social-a01", "cat": "政治と憲法",
@@ -21858,21 +20804,7 @@ window.QUESTION_BANK['6-social'] = window.QUESTION_BANK['6-social'].concat([
     "answer": "狩りや採集で得たもの",
     "hint": "まだ米づくりが始まっていない時代だよ。"
   },
-  {
-    "id": "g6-social-a03", "cat": "世界と国際",
-    "grade": 6,
-    "subject": "社会",
-    "type": "choice",
-    "question": "国際連合の本部がある都市は？",
-    "choices": [
-      "ニューヨーク",
-      "ロンドン",
-      "パリ",
-      "東京"
-    ],
-    "answer": "ニューヨーク",
-    "hint": "アメリカの都市だよ。"
-  },
+  
   {
     "id": "g6-social-a04", "cat": "政治と憲法",
     "grade": 6,
