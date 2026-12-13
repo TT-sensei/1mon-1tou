@@ -18,7 +18,7 @@ const makeGrade5=(rows,subject,prefix)=>rows.map(([cat,question,answer],i)=>({
 }));
 const GRADE5_OUT_OF_SCOPE={
  '5-math':['g5-math-n17','g5-math-n20','g5-math-n34','g5-math-n40','g5-math-n41','g5-math-n42','g5-math-n46'],
- '5-science':['g5-science-005','g5-science-014','g5-science-015','g5-science-026','g5-science-n01','g5-science-n02','g5-science-n03','g5-science-n04','g5-science-n05','g5-science-n06','g5-science-n07','g5-science-n25','g5-science-n26','g5-science-n27','g5-science-n28','g5-science-n29','g5-science-n30','g5-science-n31','g5-science-n32','g5-science-n33']
+ '5-science':['g5-science-008','g5-science-017']
 };
 Object.entries(GRADE5_OUT_OF_SCOPE).forEach(([key,ids])=>{
  const excluded=new Set(ids);
