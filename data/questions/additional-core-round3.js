@@ -588,8 +588,8 @@ const ROUND3_QUESTIONS = [
     "subject": "算数",
     "cat": "円の面積",
     "type": "text",
-    "question": "角柱の体積を求める式は？",
-    "answer": "底面積×高さ",
+    "question": "底面が三角形の角柱を何という？",
+    "answer": "三角柱",
     "explanation": "答えは「半径×半径×円周率」。円の面積の基礎として、くり返し確かめよう。"
   },
   {
