@@ -48,7 +48,7 @@ const ROUND6_QUESTIONS = [
     "subject": "算数",
     "cat": "かたち",
     "type": "text",
-    "question": "四つの辺の長さがみんな同じ四角形は？",
+    "question": "四つの辺の長さがみんな同じで、四つの角が直角の四角形は？",
     "answer": "正方形",
     "explanation": "答えは「正方形」。正方形は四つの辺の長さが同じで、角もみんな直角だよ。"
   },
@@ -68,9 +68,9 @@ const ROUND6_QUESTIONS = [
     "subject": "生活",
     "cat": "季節",
     "type": "text",
-    "question": "秋に木の葉の色が変わって落ちることがある木を何という？",
-    "answer": "落葉樹",
-    "explanation": "答えは「落葉樹」。秋から冬に葉を落とす木を落葉樹というよ。"
+    "question": "春にサクラの木にさくものは？",
+    "answer": "花",
+    "explanation": "答えは「花」。春にはサクラの木に花がさくよ。"
   },
   {
     "id": "g1-round6-life-008",
@@ -178,9 +178,9 @@ const ROUND6_QUESTIONS = [
     "subject": "生活",
     "cat": "季節",
     "type": "text",
-    "question": "冬に葉を落とさず、緑の葉をつけている木を何という？",
-    "answer": "常緑樹",
-    "explanation": "答えは「常緑樹」。一年中、緑の葉をつけている木を常緑樹というよ。"
+    "question": "アサガオの花がさいたあとにできるものは？",
+    "answer": "種",
+    "explanation": "答えは「種」。花がしぼんだあとに実ができ、その中に種ができるよ。"
   },
   {
     "id": "g2-round6-life-019",
