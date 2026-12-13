@@ -48,7 +48,7 @@ const ROUND8_QUESTIONS = [
     "subject": "理科",
     "cat": "電気",
     "type": "text",
-    "question": "豆電球のガラスの部分をさわっても、電気は流れる？",
+    "question": "豆電球のガラスの部分は、電気を通す？",
     "answer": "流れない",
     "explanation": "電気を通す金属部分を回路につなぐ必要があるよ。"
   },
@@ -109,7 +109,7 @@ const ROUND8_QUESTIONS = [
     "cat": "空気と水",
     "type": "text",
     "question": "空気を冷やすと、体積はどうなる？",
-    "answer": "大きくなる",
+    "answer": "小さくなる",
     "explanation": "空気は冷やすと体積が小さくなるよ。"
   },
   {
@@ -338,9 +338,9 @@ const ROUND8_QUESTIONS = [
     "subject": "理科",
     "cat": "大地のつくり",
     "type": "text",
-    "question": "地層は、れき・砂・どろなどが積み重なって何ができたもの？",
-    "answer": "しま模様",
-    "explanation": "れきや砂、どろなどが積み重なって、しま模様の地層ができるよ。"
+    "question": "れき・砂・どろなどが積み重なってできたものを何という？",
+    "answer": "地層",
+    "explanation": "れきや砂、どろなどが積み重なって地層ができるよ。"
   },
   {
     "id": "g6-round8-science-035",
@@ -398,9 +398,9 @@ const ROUND8_QUESTIONS = [
     "subject": "社会",
     "cat": "政治",
     "type": "text",
-    "question": "内閣が行う仕事の一つで、法律や予算案を国会に提出することを何という？",
-    "answer": "議案の提出",
-    "explanation": "内閣は、国会に法律案や予算案などの議案を提出するよ。"
+    "question": "内閣は、法律案や予算案をどこに提出する？",
+    "answer": "国会",
+    "explanation": "内閣は、法律案や予算案を国会に提出するよ。"
   }
 ];
 const ROUND8_SUBJECT_KEYS = {"国語":"japanese","算数":"math","生活":"life","理科":"science","社会":"social","英語":"english","家庭":"home"};
