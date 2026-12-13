@@ -798,9 +798,9 @@ const ROUND2_QUESTIONS = [
     "subject": "英語",
     "cat": "あいさつ",
     "type": "text",
-    "question": "「ありがとう。」を英語で言うと？",
-    "answer": "Thank you.",
-    "explanation": "答えは「Thank you.」。あいさつの基礎として、くり返し確かめよう。"
+    "question": "「どういたしまして。」を英語で言うと？",
+    "answer": "You’re welcome.",
+    "explanation": "答えは「You’re welcome.」。お礼を言われたときの返事として使うよ。"
   },
   {
     "id": "g5-round2-japanese-001",
