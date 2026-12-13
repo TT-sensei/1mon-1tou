@@ -387,8 +387,14 @@ const ROUND11_QUESTIONS = [
     "grade": 6,
     "subject": "理科",
     "cat": "実験器具",
-    "type": "text",
+    "type": "choice",
     "question": "試験管を温めるとき、試験管の口をどちらに向ける？",
+    "choices": [
+      "人のいない方",
+      "人のいる方",
+      "自分の方",
+      "下の方"
+    ],
     "answer": "人のいない方",
     "explanation": "液体がとび出すことがあるので、口は人のいない方に向けるよ。"
   },
