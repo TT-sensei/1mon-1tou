@@ -2,6 +2,7 @@ import { StorageManager, AnswerChecker } from 'https://tt-sensei.github.io/edu-c
 import { renderCard } from './card-render.js';
 import '../data/questions/all-grades.js';
 import '../data/questions/additional-math.js';
+import '../data/questions/additional-core.js';
 
 const $ = (selector) => document.querySelector(selector);
 const store = new StorageManager('1mon-1tou-quest');
