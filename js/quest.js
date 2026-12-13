@@ -8,6 +8,7 @@ import '../data/questions/additional-grade2.js';
 import '../data/questions/additional-grade3.js';
 import '../data/questions/additional-grade4.js';
 import '../data/questions/additional-grade5.js';
+import '../data/questions/additional-grade6.js';
 
 const $ = (selector) => document.querySelector(selector);
 const store = new StorageManager('1mon-1tou-quest');
@@ -18,7 +19,7 @@ const QUESTION_CATALOG = {
   3: ['国語', '算数', '理科', '社会', '英語'],
   4: ['国語', '算数', '理科', '社会', '英語'],
   5: ['国語', '算数', '理科', '社会', '英語', '家庭'],
-  6: ['国語', '算数', '理科', '社会', '英語']
+  6: ['国語', '算数', '理科', '社会', '英語', '家庭']
 };
 const BG_BASE = 'https://tt-sensei.github.io/navi-character-/assets/fantasy/cards/backgrounds/';
 const WORLDS = [
