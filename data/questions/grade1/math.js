@@ -37,7 +37,7 @@ window.QUESTION_BANK['1-math'] = [
 {id:'g1-math-n04', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'プールの みずと コップの みずでは、おおいのは どちら？',choices:['おなじ','プールの みず','コップの みず','わからない'],answer:'プールの みず',hint:'いれものの 大きさを くらべよう。'},
 {id:'g1-math-n05', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'ひるの 12じに たべる ごはんは？',choices:['おやつ','あさごはん','ばんごはん','ひるごはん'],answer:'ひるごはん',hint:'いちにちの じゅんばんを かんがえよう。'},
 {id:'g1-math-n06', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'あさ おきて、がっこうへ いく まえに たべるのは？',choices:['よるごはん','ひるごはん','あさごはん','ばんごはん'],answer:'あさごはん',hint:'あさの ごはんだよ。'},
-{id:'g1-math-n07', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'1ばん ながいのは どれ？',choices:['うさぎの みみ','ねこの しっぽ','ぞうの はな','いぬの あし'],answer:'ぞうの はな',hint:'どうぶつの からだを おもいうかべよう。'},
+{id:'g1-math-n07', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'えんぴつ2本分の 長さと、えんぴつ3本分の 長さでは、どちらが 長い？',choices:['えんぴつ2本分','えんぴつ3本分','おなじ 長さ','くらべられない'],answer:'えんぴつ3本分',hint:'えんぴつが 1本分 ふえると、長さも ふえるよ。'},
 {id:'g1-math-n08', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'水が いちばん おおく はいるのは どれ？',choices:['バケツ','おふろ','コップ','スプーン'],answer:'おふろ',hint:'いれものの 大きさの じゅんだよ。'},
 {id:'g1-math-n09', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'とけいの ながい はりが 6、みじかい はりが 4を すこし すぎたときは？',choices:['4じ','6じ','6じはん','4じはん'],answer:'4じはん',hint:'ながい はりが 6のときは「はん」だよ。'},
 {id:'g1-math-n10', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'きょうの つぎの ひは？',choices:['あした','まいにち','おととい','きのう'],answer:'あした',hint:'ひの じゅんばんだよ。'},
