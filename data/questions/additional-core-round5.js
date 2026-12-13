@@ -348,7 +348,7 @@ const ROUND5_QUESTIONS = [
     "subject": "理科",
     "cat": "水のすがた",
     "type": "text",
-    "question": "水が氷になるとき、水の温度はふつう何℃より低くなる？",
+    "question": "水がこおり始める温度は、ふつう何℃？",
     "answer": "0℃",
     "explanation": "答えは「0℃」。水は0℃でこおり始めるよ。"
   },
@@ -588,9 +588,9 @@ const ROUND5_QUESTIONS = [
     "subject": "英語",
     "cat": "表現",
     "type": "text",
-    "question": "英語で「わたしの将来の夢は〜です。」は？",
-    "answer": "My dream is to be ～.",
-    "explanation": "答えは「My dream is to be ～.」。将来なりたいものを伝える表現だよ。"
+    "question": "英語で「わたしは〜になりたいです。」は？",
+    "answer": "I want to be ～.",
+    "explanation": "答えは「My dream is to be ～.」。なりたい職業などを伝える表現だよ。"
   },
   {
     "id": "g6-round5-home-060",
