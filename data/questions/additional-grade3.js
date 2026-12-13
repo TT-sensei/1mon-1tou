@@ -59,7 +59,6 @@ const grade3MathRows = [
 ['数のしくみ','5072の千のくらいの数字は？','5'],
 ['数のしくみ','5072の十のくらいの数字は？','7'],
 ['数のしくみ','9999より1大きい数は？','10000'],
-['数のしくみ','1万を10こ集めた数は？','10万'],
 ['計算','438 + 275 は？','713'],
 ['計算','806 - 359 は？','447'],
 ['計算','700 - 268 は？','432'],
@@ -81,7 +80,7 @@ const grade3MathRows = [
 ['計算','23 ÷ 5 の商は？','4'],
 ['計算','23 ÷ 5 のあまりは？','3'],
 ['計算','かけ算の答えを何という？','積'],
-['計算','わり算で、わられる数を何という？','被除数'],
+['計算','わり算の式 24 ÷ 6 = 4 で、24を何という？','わられる数'],
 ['小数','0.1を10こ集めるといくつ？','1'],
 ['小数','0.1を3こ集めた数は？','0.3'],
 ['小数','0.7は0.1が何こ分？','7'],
@@ -109,8 +108,8 @@ const grade3MathRows = [
 ['図形','直径は半径の何倍？','2'],
 ['図形','二等辺三角形の等しい辺は何本？','2'],
 ['図形','正三角形の辺は何本とも同じ長さ？','3'],
-['図形','角の大きさを表す単位は？','度'],
-['図形','直角は何度？','90'],
+['図形','三角形の3つの頂点にできるものを何という？','角'],
+['図形','正三角形の3つの角の大きさはどうなっている？','すべて等しい'],
 ['図形','コンパスで円をかくとき、針を置くところは？','中心'],
 ['表とグラフ','棒グラフで、棒の長さが表すものは？','数量'],
 ['表とグラフ','表やグラフで、調べたことを比べるときに大切なのは？','同じ単位で比べる']
@@ -245,6 +244,26 @@ const grade3EnglishQuestions = grade3EnglishRows.map(([cat, question, answer], i
   grade: 3, subject: '英語', cat, type: 'text', question, answer,
   explanation: '答えは「' + answer + '」。声に出して、意味と音を結び付けて覚えよう。'
 }));
+
+
+// 既存データに混在していた上学年内容を除き、3年生の学習範囲にそろえる。
+const GRADE3_OUT_OF_SCOPE = {
+  '3-math': ['g3-math-n07','g3-math-n08','g3-math-n09','g3-math-n10','g3-math-n30','g3-math-n32','g3-math-n41'],
+  '3-science': ['g3-science-004','g3-science-008','g3-science-n19','g3-science-n30','g3-science-n31','g3-science-n32','g3-science-n33','g3-science-n36','g3-science-n37','g3-science-n38'],
+  '3-social': ['g3-social-015','g3-social-n37']
+};
+Object.entries(GRADE3_OUT_OF_SCOPE).forEach(([key, ids]) => {
+  const excluded = new Set(ids);
+  if (window.QUESTION_BANK[key]) {
+    window.QUESTION_BANK[key] = window.QUESTION_BANK[key].filter((q) => !excluded.has(q.id));
+  }
+  if (window.QUESTION_BANK_EXTRA[key]) {
+    window.QUESTION_BANK_EXTRA[key] = window.QUESTION_BANK_EXTRA[key].filter((q) => !excluded.has(q.id));
+  }
+});
+window.QUESTION_BANK_EXTRA['3-science'] = (window.QUESTION_BANK_EXTRA['3-science'] || []).filter(
+  (q) => !['core-3-science-002','core-3-science-004'].includes(q.id)
+);
 
 window.QUESTION_BANK_EXTRA['3-japanese'] = (window.QUESTION_BANK_EXTRA['3-japanese'] || []).concat(grade3KanjiQuestions);
 window.QUESTION_BANK_EXTRA['3-math'] = (window.QUESTION_BANK_EXTRA['3-math'] || []).concat(grade3MathQuestions);
