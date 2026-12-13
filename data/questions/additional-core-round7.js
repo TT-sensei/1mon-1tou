@@ -18,9 +18,9 @@ const ROUND7_QUESTIONS = [
     "subject": "理科",
     "cat": "植物",
     "type": "text",
-    "question": "植物の根が土の中で主に取り入れるものは？",
-    "answer": "水や養分",
-    "explanation": "答えは「水や養分」。根は土の中から水や養分を取り入れるはたらきをしているよ。"
+    "question": "植物の根は、土の中から何を吸い上げる？",
+    "answer": "水",
+    "explanation": "答えは「水」。根は土の中から水を吸い上げるよ。"
   },
   {
     "id": "g3-round7-science-003",
@@ -28,7 +28,7 @@ const ROUND7_QUESTIONS = [
     "subject": "理科",
     "cat": "昆虫",
     "type": "text",
-    "question": "チョウの卵からかえった幼虫は何とよばれる？",
+    "question": "モンシロチョウの卵からかえった幼虫は何とよばれる？",
     "answer": "あおむし",
     "explanation": "答えは「あおむし」。チョウの幼虫はあおむしとよばれることがあるよ。"
   },
@@ -230,7 +230,7 @@ const ROUND7_QUESTIONS = [
     "type": "text",
     "question": "人の体で、食べ物をかみくだくところは？",
     "answer": "口",
-    "explanation": "答えは「口」。口では歯で食べ物をかみくだき、だ液と混ぜるよ。"
+    "explanation": "答えは「口」。口では歯で食べ物をかみくだくよ。"
   },
   {
     "id": "g4-round7-social-024",
@@ -248,9 +248,9 @@ const ROUND7_QUESTIONS = [
     "subject": "社会",
     "cat": "都道府県",
     "type": "text",
-    "question": "日本で最も南にある都道府県は？",
-    "answer": "沖縄県",
-    "explanation": "答えは「沖縄県」。沖縄県は日本の南西に位置しているよ。"
+    "question": "沖縄県は、日本のどのあたりにある？",
+    "answer": "南西",
+    "explanation": "答えは「南西」。沖縄県は日本列島の南西に位置しているよ。"
   },
   {
     "id": "g4-round7-social-026",
