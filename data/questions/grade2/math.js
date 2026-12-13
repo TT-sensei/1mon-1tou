@@ -69,7 +69,7 @@ window.QUESTION_BANK['2-math'] = [
 {id:'g2-math-n36', cat:'図形',grade:2,subject:'算数',type:'choice',question:'定規（ものさし）の 形は？',choices:['正方形','三角形','長方形','円'],answer:'長方形',hint:'細長い 四角だよ。'},
 {id:'g2-math-n37', cat:'図形',grade:2,subject:'算数',type:'choice',question:'正方形の辺は何本？',choices:['3本','4本','5本','6本'],answer:'4本',hint:'正方形は四角形の仲間だよ。'},
 {id:'g2-math-n38', cat:'単位・量',grade:2,subject:'算数',type:'choice',question:'1時間は 何分？',choices:['60分','30分','100分','12分'],answer:'60分',hint:'時間と 分の 関係だよ。'},
-{id:'g2-math-n39', cat:'単位・量',grade:2,subject:'算数',type:'choice',question:'2時間は何分？',choices:['60分','90分','120分','180分'],answer:'120分',hint:'1時間は60分だよ。']},
+{id:'g2-math-n39', cat:'単位・量',grade:2,subject:'算数',type:'choice',question:'2時間は何分？',choices:['60分','90分','120分','180分'],answer:'120分',hint:'1時間は60分だよ。'},
 {id:'g2-math-n40', cat:'単位・量',grade:2,subject:'算数',type:'choice',question:'午前11時の 2時間 後は？',choices:['午後11時','午前9時','午後1時','午前1時'],answer:'午後1時',hint:'午前から 午後へ 進むよ。'},
 {id:'g2-math-n41', cat:'単位・量',grade:2,subject:'算数',type:'choice',question:'2dL は 何mL？',choices:['2mL','2000mL','200mL','20mL'],answer:'200mL',hint:'1dL=100mL だよ。'},
 {id:'g2-math-n42', cat:'単位・量',grade:2,subject:'算数',type:'choice',question:'800mL は 何dL？',choices:['0.8dL','8dL','80dL','800dL'],answer:'8dL',hint:'100mL=1dL だよ。'},
