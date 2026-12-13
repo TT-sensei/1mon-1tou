@@ -108,9 +108,9 @@ const ROUND8_QUESTIONS = [
     "subject": "理科",
     "cat": "空気と水",
     "type": "text",
-    "question": "空気をあたためると、体積はどうなる？",
+    "question": "空気を冷やすと、体積はどうなる？",
     "answer": "大きくなる",
-    "explanation": "空気はあたためると体積が大きくなり、冷やすと小さくなるよ。"
+    "explanation": "空気は冷やすと体積が小さくなるよ。"
   },
   {
     "id": "g4-round8-science-012",
@@ -308,9 +308,9 @@ const ROUND8_QUESTIONS = [
     "subject": "理科",
     "cat": "燃焼",
     "type": "text",
-    "question": "ものが燃えるときに必要な気体は？",
-    "answer": "酸素",
-    "explanation": "ものが燃えるには酸素が必要だよ。燃えると酸素の一部が使われるよ。"
+    "question": "ものが燃えると、空気中に増える気体は？",
+    "answer": "二酸化炭素",
+    "explanation": "ものが燃えると、酸素の一部が使われ、二酸化炭素ができるよ。"
   },
   {
     "id": "g6-round8-science-032",
