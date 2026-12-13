@@ -10,6 +10,7 @@ import '../data/questions/additional-grade4.js';
 import '../data/questions/additional-grade5.js';
 import '../data/questions/additional-grade6.js';
 import '../data/questions/additional-core-round2.js';
+import '../data/questions/additional-core-round3.js';
 
 const $ = (selector) => document.querySelector(selector);
 const store = new StorageManager('1mon-1tou-quest');
