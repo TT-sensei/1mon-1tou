@@ -6,6 +6,7 @@ import '../data/questions/additional-core.js';
 import '../data/questions/additional-grade1.js';
 import '../data/questions/additional-grade2.js';
 import '../data/questions/additional-grade3.js';
+import '../data/questions/additional-grade4.js';
 
 const $ = (selector) => document.querySelector(selector);
 const store = new StorageManager('1mon-1tou-quest');
