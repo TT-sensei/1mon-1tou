@@ -36,4 +36,8 @@ window.QUESTION_BANK_EXTRA['4-japanese']=(window.QUESTION_BANK_EXTRA['4-japanese
 window.QUESTION_BANK_EXTRA['4-math']=(window.QUESTION_BANK_EXTRA['4-math']||[]).concat(grade4MathQuestions);
 window.QUESTION_BANK_EXTRA['4-science']=(window.QUESTION_BANK_EXTRA['4-science']||[]).concat(grade4ScienceQuestions);
 window.QUESTION_BANK_EXTRA['4-social']=(window.QUESTION_BANK_EXTRA['4-social']||[]).concat(grade4SocialQuestions);
-window.QUESTION_BANK_EXTRA['4-english']=(window.QUESTION_BANK_EXTRA['4-english']||[]).concat(grade4EnglishQuestions);
+window.QUESTION_BANK_EXTRA['4-english']=(window.QUESTION_BANK_EXTRA['4-english']||[]).concat(grade4EnglishQuestions);if (window.QUESTION_BANK['4-japanese']) {
+ const q = window.QUESTION_BANK['4-japanese'].find((item) => item.id === 'g4-japanese-n45');
+ if (q) q.answer = '擬声語';
+}
+
