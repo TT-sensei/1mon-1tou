@@ -223,8 +223,8 @@ const ROUND7_QUESTIONS = [
     "explanation": "答えは「ちがう」。星には明るさや色のちがいがあるよ。"
   },
   {
-    "id": "g4-round7-science-023",
-    "grade": 4,
+    "id": "g6-round7-science-023",
+    "grade": 6,
     "subject": "理科",
     "cat": "人の体",
     "type": "text",
