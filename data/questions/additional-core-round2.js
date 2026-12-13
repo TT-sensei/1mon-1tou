@@ -958,9 +958,9 @@ const ROUND2_QUESTIONS = [
     "subject": "理科",
     "cat": "電磁石",
     "type": "text",
-    "question": "電磁石の磁力を強くする方法の一つは？",
-    "answer": "電流を大きくする",
-    "explanation": "答えは「電流を大きくする」。電磁石の基礎として、くり返し確かめよう。"
+    "question": "コイルに流れる電流の向きを反対にすると、電磁石の極はどうなる？",
+    "answer": "N極とS極が入れかわる",
+    "explanation": "答えは「N極とS極が入れかわる」。電磁石の極は電流の向きによって決まるよ。"
   },
   {
     "id": "g5-round2-social-001",
