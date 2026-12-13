@@ -390,7 +390,7 @@ const ROUND4_QUESTIONS = [
     "type": "text",
     "question": "冷たいコップの外側につく水滴は、空気中の何が冷えてできた？",
     "answer": "水蒸気",
-    "explanation": "答えは「凝結」。天気の基礎として、くり返し確かめよう。"
+    "explanation": "答えは「水蒸気」。水蒸気が冷えて水滴になるよ。"
   },
   {
     "id": "g4-round4-science-040",
@@ -490,7 +490,7 @@ const ROUND4_QUESTIONS = [
     "type": "text",
     "question": "平行四辺形の高さは、底辺に対してどのようになっている？",
     "answer": "垂直",
-    "explanation": "答えは「底辺×高さ」。図形の基礎として、くり返し確かめよう。"
+    "explanation": "答えは「垂直」。図形の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g5-round4-science-050",
@@ -680,7 +680,7 @@ const ROUND4_QUESTIONS = [
     "type": "text",
     "question": "たんぱく質・脂質・炭水化物・無機質・ビタミンをまとめて何という？",
     "answer": "五大栄養素",
-    "explanation": "答えは「食品群」。食生活の基礎として、くり返し確かめよう。"
+    "explanation": "答えは「五大栄養素」。家庭の基礎として、くり返し確かめよう。"
   }
 ];
 const ROUND4_SUBJECT_KEYS = {"国語":"japanese","算数":"math","生活":"life","理科":"science","社会":"social","英語":"english","家庭":"home"};
