@@ -17,7 +17,7 @@ const QUESTION_CATALOG = {
   2: ['国語', '算数', '生活'],
   3: ['国語', '算数', '理科', '社会', '英語'],
   4: ['国語', '算数', '理科', '社会', '英語'],
-  5: ['国語', '算数', '理科', '社会', '英語'],
+  5: ['国語', '算数', '理科', '社会', '英語', '家庭'],
   6: ['国語', '算数', '理科', '社会', '英語']
 };
 const BG_BASE = 'https://tt-sensei.github.io/navi-character-/assets/fantasy/cards/backgrounds/';
@@ -28,7 +28,7 @@ const WORLDS = [
   { id: 'snow', name: 'こおりの雪原', icon: '❄', bg: 'snowfield.jpeg', hpBonus: 2 }
 ];
 const STARTER_CARDS = ['purun-little-magic-slime', 'komorin-little-night-bat', 'kinoko-apple-mushroom'];
-const SUBJECT_ICON = { '国語': '📖', '算数': '＋', '理科': '✦', '社会': '⌖', '英語': 'A', '生活': '❀' };
+const SUBJECT_ICON = { '国語': '📖', '算数': '＋', '理科': '✦', '社会': '⌖', '英語': 'A', '生活': '❀', '家庭': '🏠' };
 const RANK_NAME = { zako: 'ナビアン', evolved: 'エボナビ', lastevo: 'ラスエボ', boss: 'ボスナビ' };
 const STAGE_NAME = ['ナビアン', 'エボナビ', 'ラスエボ'];
 const EVOLVE_XP = [30, 100];
