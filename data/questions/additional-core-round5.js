@@ -590,7 +590,7 @@ const ROUND5_QUESTIONS = [
     "type": "text",
     "question": "英語で「わたしは〜になりたいです。」は？",
     "answer": "I want to be ～.",
-    "explanation": "答えは「My dream is to be ～.」。なりたい職業などを伝える表現だよ。"
+    "explanation": "答えは「I want to be ～.」。英語の基礎として、くり返し確かめよう。"
   },
   {
     "id": "g6-round5-home-060",
