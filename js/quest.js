@@ -3,6 +3,7 @@ import { renderCard } from './card-render.js';
 import '../data/questions/all-grades.js';
 import '../data/questions/additional-math.js';
 import '../data/questions/additional-core.js';
+import '../data/questions/additional-grade1.js';
 
 const $ = (selector) => document.querySelector(selector);
 const store = new StorageManager('1mon-1tou-quest');
