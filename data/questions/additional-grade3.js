@@ -276,7 +276,8 @@ const grade3EnglishQuestions = grade3EnglishRows.map(([cat, question, answer], i
 const GRADE3_OUT_OF_SCOPE = {
   '3-math': ['g3-math-n07','g3-math-n08','g3-math-n09','g3-math-n10','g3-math-n30','g3-math-n32','g3-math-n41'],
   '3-science': ['g3-science-004','g3-science-008','g3-science-n19','g3-science-n30','g3-science-n31','g3-science-n32','g3-science-n33','g3-science-n36','g3-science-n37','g3-science-n38'],
-  '3-social': ['g3-social-015','g3-social-n37']
+  '3-social': ['g3-social-015','g3-social-n37'],
+  '3-english': ['g3-english-017']
 };
 Object.entries(GRADE3_OUT_OF_SCOPE).forEach(([key, ids]) => {
   const excluded = new Set(ids);
