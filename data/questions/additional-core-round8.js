@@ -58,9 +58,9 @@ const ROUND8_QUESTIONS = [
     "subject": "社会",
     "cat": "地図",
     "type": "text",
-    "question": "地図で、土地の高さを色分けして表した地図を何という？",
-    "answer": "色別標高図",
-    "explanation": "土地の高さを色で表すと、高い土地や低い土地の広がりをとらえやすいよ。"
+    "question": "地図の記号が表すものを確かめるために、地図のどこを見る？",
+    "answer": "地図の記号の説明",
+    "explanation": "地図の記号の説明を見ると、建物や土地の様子を表す記号の意味が分かるよ。"
   },
   {
     "id": "g3-round8-social-007",
@@ -158,9 +158,9 @@ const ROUND8_QUESTIONS = [
     "subject": "社会",
     "cat": "都道府県",
     "type": "text",
-    "question": "都道府県の位置や形、山や川などを調べるのに使う地図は？",
-    "answer": "地形図",
-    "explanation": "地形図では、土地の高さや山・川などの様子を調べられるよ。"
+    "question": "都道府県の位置や形、山や川などを調べるときに使う本は？",
+    "answer": "地図帳",
+    "explanation": "地図帳には、都道府県の位置や地形、川や山などがまとめられているよ。"
   },
   {
     "id": "g4-round8-social-017",
