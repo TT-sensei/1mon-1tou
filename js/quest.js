@@ -13,6 +13,7 @@ import '../data/questions/additional-core-round2.js';
 import '../data/questions/additional-core-round3.js';
 import '../data/questions/additional-core-round4.js';
 import '../data/questions/additional-core-round5.js';
+import '../data/questions/additional-core-round6.js';
 
 const $ = (selector) => document.querySelector(selector);
 const store = new StorageManager('1mon-1tou-quest');
