@@ -21,12 +21,17 @@ import '../data/questions/additional-core-round10.js';
 import '../data/questions/additional-core-round11.js';
 import '../data/questions/additional-core-round12.js';
 import '../data/questions/additional-core-round13.js';
-import '../data/questions/additional-core-round14.js';
+// 2026-12-15：漢字の書き取り問題（第14弾）を廃止したため読み込まない。
 import '../data/questions/additional-core-round15.js';
 import '../data/questions/additional-core-round16.js';
 import '../data/questions/additional-core-round17.js';
 import '../data/questions/additional-core-round18.js';
 import '../data/questions/additional-core-round19.js';
+import '../data/questions/additional-core-round20.js';
+import '../data/questions/additional-core-round21.js';
+import '../data/questions/additional-core-round22.js';
+import '../data/questions/additional-core-round23.js';
+import '../data/questions/additional-core-round24.js';
 
 const $ = (selector) => document.querySelector(selector);
 const store = new StorageManager('1mon-1tou-quest');

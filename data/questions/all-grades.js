@@ -645,21 +645,6 @@ window.QUESTION_BANK['3-japanese'] = [
     "hint": "音読みは「安全」の「ゼン」だよ。"
   },
   {
-    "id": "g3-japanese-n13", "cat": "漢字",
-    "grade": 3,
-    "subject": "国語",
-    "type": "choice",
-    "question": "「しらべる」を漢字で書くと？",
-    "choices": [
-      "調べる",
-      "調らべる",
-      "しらべる",
-      "調る"
-    ],
-    "answer": "調べる",
-    "hint": "送りがなは「べる」だよ。"
-  },
-  {
     "id": "g3-japanese-n14", "cat": "漢字",
     "grade": 3,
     "subject": "国語",
@@ -5285,21 +5270,6 @@ window.QUESTION_BANK['4-japanese'] = [
     ],
     "answer": "ごんべん",
     "hint": "話し合いに関係する部首だよ。"
-  },
-  {
-    "id": "g4-japanese-n07", "cat": "漢字",
-    "grade": 4,
-    "subject": "国語",
-    "type": "choice",
-    "question": "「ためす」を漢字で書くと？",
-    "choices": [
-      "試す",
-      "考す",
-      "証す",
-      "験す"
-    ],
-    "answer": "試す",
-    "hint": "テストの「試」だよ。"
   },
   {
     "id": "g4-japanese-n08", "cat": "漢字",
@@ -11910,36 +11880,6 @@ window.QUESTION_BANK['5-science'] = [
     "hint": "空気が冷えると水滴ができるよ。"
   },
   {
-    "id": "g6-science-core-007", "cat": "人の体",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "人の呼吸で体に取り入れる気体は？",
-    "choices": [
-      "ヘリウム",
-      "酸素",
-      "二酸化炭素だけ",
-      "水素"
-    ],
-    "answer": "酸素",
-    "hint": "空気中の酸素を取り入れるよ。"
-  },
-  {
-    "id": "g6-science-core-008", "cat": "人の体",
-    "grade": 6,
-    "subject": "理科",
-    "type": "choice",
-    "question": "食べ物の養分を体に取り入れるはたらきに関係する器官は？",
-    "choices": [
-      "消化管",
-      "耳",
-      "骨だけ",
-      "つめ"
-    ],
-    "answer": "消化管",
-    "hint": "食べ物は消化されて吸収されるよ。"
-  },
-  {
     "id": "g5-science-009", "cat": "植物と動物・人のたんじょう",
     "grade": 5,
     "subject": "理科",
@@ -16233,6 +16173,36 @@ window.QUESTION_BANK['6-science'] = [
     "hint": "ポンプのようにはたらくよ。"
   },
   {
+    "id": "g6-science-core-007", "cat": "人の体",
+    "grade": 6,
+    "subject": "理科",
+    "type": "choice",
+    "question": "人の呼吸で体に取り入れる気体は？",
+    "choices": [
+      "ヘリウム",
+      "酸素",
+      "二酸化炭素だけ",
+      "水素"
+    ],
+    "answer": "酸素",
+    "hint": "空気中の酸素を取り入れるよ。"
+  },
+  {
+    "id": "g6-science-core-008", "cat": "人の体",
+    "grade": 6,
+    "subject": "理科",
+    "type": "choice",
+    "question": "食べ物の養分を体に取り入れるはたらきに関係する器官は？",
+    "choices": [
+      "消化管",
+      "耳",
+      "骨だけ",
+      "つめ"
+    ],
+    "answer": "消化管",
+    "hint": "食べ物は消化されて吸収されるよ。"
+  },
+  {
     "id": "g6-science-005", "cat": "電気・てこ・土地の変化",
     "grade": 6,
     "subject": "理科",
@@ -19745,21 +19715,6 @@ window.QUESTION_BANK['4-japanese'] = window.QUESTION_BANK['4-japanese'].concat([
     "answer": "やむ",
     "hint": "ここでは天気について言っているよ。"
   },
-  {
-    "id": "g4-japanese-a04", "cat": "漢字",
-    "grade": 4,
-    "subject": "国語",
-    "type": "choice",
-    "question": "「ただしい」を漢字で書くと？",
-    "choices": [
-      "正しい",
-      "正い",
-      "正しいい",
-      "正し"
-    ],
-    "answer": "正しい",
-    "hint": "「正」に「しい」を送るよ。"
-  }
 ]);
 window.QUESTION_BANK['4-math'] = window.QUESTION_BANK['4-math'].concat([
   {
