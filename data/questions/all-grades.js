@@ -5831,7 +5831,7 @@ window.QUESTION_BANK['4-japanese'] = [
     "grade": 4,
     "subject": "国語",
     "type": "choice",
-    "question": "「がやがや」のような音や声を表す言葉は？",
+    "question": "「ちりんちりん」のような音や声を表す言葉は？",
     "choices": [
       "敬語",
       "擬態語",
