@@ -286,6 +286,7 @@ function isUsableCandidate(question, candidateQuestion, candidate, used) {
   const answerText = String(question.answer ?? '').trim();
   const candidateText = String(candidate ?? '').trim();
   if (SYNONYM_PAIRS.some(([a, b]) => (answerText === a && candidateText === b) || (answerText === b && candidateText === a))) return false;
+  if ((candidateText === 'はい' || candidateText === 'いいえ') && answerText !== 'はい' && answerText !== 'いいえ') return false;
   const symbolOnly = (value) => /^[^\p{L}\p{N}]+$/u.test(String(value).trim());
   const unitOnly = (value) => /^(?:cm²|cm³|m²|m³|mm|cm|km|kg|mg|mL|L|dL|℃|％|%|g|kcal|cal)$/.test(String(value).trim());
   if (unitOnly(candidate) && !unitOnly(question.answer)) return false;

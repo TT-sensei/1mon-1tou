@@ -170,7 +170,7 @@ const ROUND31_QUESTIONS = [
     "type": "choice",
     "question": "「過失」の読み方は？",
     "choices": [
-      "かしっ",
+      "かじつ",
       "すぎしつ",
       "かしつ",
       "かうし"
@@ -186,7 +186,7 @@ const ROUND31_QUESTIONS = [
     "type": "choice",
     "question": "「快活」の読み方は？",
     "choices": [
-      "かいかっ",
+      "かいがつ",
       "こころかつ",
       "かいわつ",
       "かいかつ"
@@ -380,7 +380,7 @@ const ROUND31_QUESTIONS = [
     "choices": [
       "けつはく",
       "きよはく",
-      "けっぱっ",
+      "けっぱん",
       "けっぱく"
     ],
     "answer": "けっぱく",
@@ -1309,7 +1309,7 @@ const ROUND31_QUESTIONS = [
       "きほつ",
       "きはつ",
       "ふるはつ",
-      "きはっ"
+      "きばつ"
     ],
     "answer": "きはつ",
     "explanation": "「揮発」は「きはつ」と読むよ。液体が気体になって飛ぶことだよ。"
@@ -1532,7 +1532,7 @@ const ROUND31_QUESTIONS = [
     "choices": [
       "げんひつ",
       "きびみつ",
-      "げんみっ",
+      "げんびつ",
       "げんみつ"
     ],
     "answer": "げんみつ",

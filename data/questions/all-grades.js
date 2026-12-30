@@ -5234,7 +5234,7 @@ window.QUESTION_BANK['4-japanese'] = [
     "question": "「必要」の「必」の読み方は？",
     "choices": [
       "ひつ",
-      "いっ",
+      "びつ",
       "ひ",
       "かなら"
     ],
@@ -10514,7 +10514,7 @@ window.QUESTION_BANK['5-japanese'] = [
     "question": "「圧力」の「圧」の読み方は？",
     "choices": [
       "お",
-      "あっ",
+      "あん",
       "あつ",
       "あ"
     ],
@@ -14622,7 +14622,7 @@ window.QUESTION_BANK['6-japanese'] = [
     "choices": [
       "かな",
       "て",
-      "てっ",
+      "てん",
       "てき"
     ],
     "answer": "てき",
