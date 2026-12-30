@@ -529,8 +529,8 @@ const ROUND15_QUESTIONS = [
     "cat": "文",
     "type": "text",
     "question": "『妹が絵をかく。』の述語は？",
-    "answer": "絵をかく",
-    "explanation": "『妹が絵をかく。』で、『どうする』にあたる『絵をかく』が述語だよ。"
+    "answer": "かく",
+    "explanation": "『妹が絵をかく。』で、『どうする』にあたる『かく』が述語だよ。"
   },
   {
     "id": "g5-round15-japanese-054",
@@ -549,8 +549,8 @@ const ROUND15_QUESTIONS = [
     "cat": "文",
     "type": "text",
     "question": "『友達が本を貸してくれた。』の述語は？",
-    "answer": "本を貸してくれた",
-    "explanation": "『友達が本を貸してくれた。』で、『どうする』にあたる『本を貸してくれた』が述語だよ。"
+    "answer": "貸してくれた",
+    "explanation": "『友達が本を貸してくれた。』で、『どうする』にあたる『貸してくれた』が述語だよ。"
   },
   {
     "id": "g3-round15-japanese-056",

@@ -8,9 +8,9 @@ const ROUND11_QUESTIONS = [
     "subject": "理科",
     "cat": "実験器具",
     "type": "text",
-    "question": "温度計の目盛りを読むとき、液面のどこを読む？",
-    "answer": "一番高いところ",
-    "explanation": "温度計の目盛りは、液面の一番高いところで読むよ。"
+    "question": "温度計の目盛りを読むとき、目はどこに合わせる？",
+    "answer": "液柱の先の高さ",
+    "explanation": "目を液柱の先の高さに合わせて、目盛りを読むよ。"
   },
   {
     "id": "g4-round11-science-002",

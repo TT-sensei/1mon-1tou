@@ -68,9 +68,9 @@ const ROUND14_QUESTIONS = [
     "subject": "国語",
     "cat": "漢字",
     "type": "text",
-    "question": "『かがく』の『か』の漢字は？",
-    "answer": "科",
-    "explanation": "『か』は『科』と書くよ。"
+    "question": "「科学」の「科」の読み方は？",
+    "answer": "か",
+    "explanation": "「科学」は「かがく」と読むよ。"
   },
   {
     "id": "g2-round14-japanese-008",
