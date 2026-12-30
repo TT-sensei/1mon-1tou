@@ -934,7 +934,11 @@ function feedback(title, body, actions, isMiss) {
 }
 
 function hintText(q) {
-  if (q.hint) return 'ヒント：' + q.hint;
+  if (q.hint) {
+    const answer = String(q.answer || '').trim();
+    const hint = answer.length >= 2 ? String(q.hint).split(answer).join('○○') : q.hint;
+    return 'ヒント：' + hint;
+  }
   return '問題をもう一度ゆっくり読んで、分かっていることに注目してみよう。';
 }
 

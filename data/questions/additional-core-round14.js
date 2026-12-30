@@ -18,9 +18,9 @@ const ROUND14_QUESTIONS = [
     "subject": "国語",
     "cat": "漢字",
     "type": "text",
-    "question": "『にわ』の『わ』の漢字は？",
+    "question": "鳥を数える「にわ」の「わ」の漢字は？",
     "answer": "羽",
-    "explanation": "『わ』は『羽』と書くよ。"
+    "explanation": "鳥を数えるときは「二羽」のように「羽」と書くよ。"
   },
   {
     "id": "g2-round14-japanese-003",

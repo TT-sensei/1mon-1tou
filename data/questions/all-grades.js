@@ -7,16 +7,16 @@ window.QUESTION_BANK['3-japanese'] = [
     "grade": 3,
     "subject": "国語",
     "type": "choice",
-    "question": "「きれいな花が咲く。」の主語にあたるものは？",
+    "question": "「きれいな花が咲く。」で、主語「花が」を修飾している言葉は？",
     "choices": [
       "花が",
       "きれいな花",
       "咲く",
       "きれいな"
     ],
-    "answer": "花が",
-    "hint": "何がどうする、の「何が」に注目しよう。",
-    "explanation": "「何が咲くのか」を考えると「花が」が主語だよ。"
+    "answer": "きれいな",
+    "hint": "「花が」の前にあって、花の様子を表す言葉だよ。",
+    "explanation": "「きれいな」が主語「花が」を修飾しているよ。"
   },
   {
     "id": "g3-japanese-002", "cat": "ことば",
@@ -139,7 +139,7 @@ window.QUESTION_BANK['3-japanese'] = [
     "grade": 3,
     "subject": "国語",
     "type": "choice",
-    "question": "「理由」を表す言葉はどれ？",
+    "question": "結果や結論につなぐ言葉はどれ？",
     "choices": [
       "だから",
       "しかし",
@@ -484,15 +484,15 @@ window.QUESTION_BANK['3-japanese'] = [
     "grade": 3,
     "subject": "国語",
     "type": "choice",
-    "question": "説明文で、筆者の考えがよく表れる場所は？",
+    "question": "説明文で、筆者の考えを読み取るために大切なことは？",
     "choices": [
-      "目次",
-      "奥付",
-      "はじめと終わりの部分",
-      "図の中"
+      "目次だけを読む",
+      "図だけを見る",
+      "文章全体を読み、筆者の主張や根拠を確かめる",
+      "最初の文だけを読む"
     ],
-    "answer": "はじめと終わりの部分",
-    "hint": "説明文ははじめに問い、終わりに考えが来やすいよ。"
+    "answer": "文章全体を読み、筆者の主張や根拠を確かめる",
+    "hint": "はじめと終わりも手がかりになるけれど、文章全体を読もう。"
   },
   {
     "id": "g3-japanese-n03", "cat": "よみとり",
@@ -769,7 +769,7 @@ window.QUESTION_BANK['3-japanese'] = [
     "grade": 3,
     "subject": "国語",
     "type": "choice",
-    "question": "「しかし」の反対の関係ではなく、理由を表す言葉は？",
+    "question": "前の内容を受けて、結果を表す接続語は？",
     "choices": [
       "ところが",
       "けれども",
@@ -777,7 +777,7 @@ window.QUESTION_BANK['3-japanese'] = [
       "だが"
     ],
     "answer": "だから",
-    "hint": "「だから」の前には理由が来るよ。"
+    "hint": "「だから」の後には、結果や結論が来るよ。"
   },
   {
     "id": "g3-japanese-n23", "cat": "ことば",
