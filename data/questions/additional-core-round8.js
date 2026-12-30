@@ -49,8 +49,8 @@ const ROUND8_QUESTIONS = [
     "cat": "電気",
     "type": "text",
     "question": "豆電球のガラスの部分は、電気を通す？",
-    "answer": "流れない",
-    "explanation": "電気を通す金属部分を回路につなぐ必要があるよ。"
+    "answer": "通さない",
+    "explanation": "ガラスは電気を通さないよ。電気を通す金属部分を回路につなぐ必要があるよ。"
   },
   {
     "id": "g3-round8-social-006",

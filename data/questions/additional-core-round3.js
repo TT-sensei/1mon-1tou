@@ -478,9 +478,9 @@ const ROUND3_QUESTIONS = [
     "subject": "算数",
     "cat": "体積",
     "type": "text",
-    "question": "1立方センチメートルは、一辺が何cmの立方体の体積？",
+    "question": "体積が1立方センチメートル（1cm³）の立方体は、一辺が何cm？",
     "answer": "1cm",
-    "explanation": "答えは「1cm」。体積の基礎として、くり返し確かめよう。"
+    "explanation": "一辺が1cmの立方体の体積が1cm³だよ。"
   },
   {
     "id": "g5-round3-math-049",

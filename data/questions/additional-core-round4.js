@@ -490,7 +490,7 @@ const ROUND4_QUESTIONS = [
     "type": "text",
     "question": "平行四辺形の高さは、底辺に対してどのようになっている？",
     "answer": "垂直",
-    "explanation": "答えは「垂直」。図形の基礎として、くり返し確かめよう。"
+    "explanation": "平行四辺形の高さは、底辺に垂直な長さだよ。"
   },
   {
     "id": "g5-round4-science-050",
@@ -518,9 +518,9 @@ const ROUND4_QUESTIONS = [
     "subject": "社会",
     "cat": "国土",
     "type": "text",
-    "question": "日本の最も北にある島は？",
+    "question": "日本の領土のうち、最も北に位置する島は？",
     "answer": "択捉島",
-    "explanation": "答えは「択捉島」。国土の基礎として、くり返し確かめよう。"
+    "explanation": "日本の領土のうち、最も北に位置する島は択捉島だよ。"
   },
   {
     "id": "g5-round4-social-053",
