@@ -1312,7 +1312,7 @@ const ROUND34_QUESTIONS = [
       "1964年"
     ],
     "answer": "1945年",
-    "explanation": "女性の参政権は1945年に認められたよ。"
+    "explanation": "女性の参政権は1945年に認められ、1946年の選挙で初めて投票したよ。"
   },
   {
     "id": "g6-round34-social-023",
@@ -1680,7 +1680,7 @@ const ROUND34_QUESTIONS = [
       "国民"
     ],
     "answer": "天皇（内閣の指名による）",
-    "explanation": "最高裁判所長官は内閣の指名により天皇が任命するよ。"
+    "explanation": "最高裁判所長官は、内閣が指名し、天皇が任命するよ。"
   },
   {
     "id": "g6-round34-social-046",
