@@ -410,8 +410,17 @@ async function loadQuestions(grade, subjectName) {
     const extra = window.QUESTION_BANK_EXTRA && Array.isArray(window.QUESTION_BANK_EXTRA[key])
       ? window.QUESTION_BANK_EXTRA[key]
       : [];
-    return ensureFourChoices((Array.isArray(bank) ? bank : []).concat(extra)
-      .map((q) => ({ ...q, grade: q.grade || grade, subject: q.subject || subjectName })));
+    const seenQuestions = new Set();
+    const unique = (Array.isArray(bank) ? bank : []).concat(extra)
+      .map((q) => ({ ...q, grade: q.grade || grade, subject: q.subject || subjectName }))
+      .filter((q) => {
+        const answerKey = String(q.answer || '').replace(/\s+/g, '').replace(/^([0-9][0-9.,]*)(m|cm|mm|km|g|kg|L|mL|円|個|人|枚|本|台|度|℃|%|％)$/, '$1');
+        const key = String(q.question || '').replace(/\s+/g, '') + '|' + answerKey;
+        if (seenQuestions.has(key)) return false;
+        seenQuestions.add(key);
+        return true;
+      });
+    return ensureFourChoices(unique);
   };
   if (window.QUESTION_BANK && Array.isArray(window.QUESTION_BANK[key])) {
     return normalize(window.QUESTION_BANK[key]);

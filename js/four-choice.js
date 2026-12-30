@@ -135,7 +135,7 @@ function syntheticNumericChoices(answer) {
   const decimals = raw.includes('.') ? raw.split('.')[1].length : 0;
   const magnitude = Math.max(1, Math.pow(10, Math.floor(Math.log10(Math.abs(value) || 1))));
   let steps;
-  if (unit === '年' && value > 1000) steps = [1, -1, 10, -10, 2, -2, 100, -100];
+  if (unit === '年' && value > 1000) steps = [1, -1, 10, -10, 2, -2, 5, -5];
   else if (unit === '分') steps = [10, -10, 5, -5, 15, -15, 20, -20];
   else if (decimals > 0 && Math.abs(value) < 1) steps = [Math.pow(10, -decimals), -Math.pow(10, -decimals), 0.1, -0.1, 0.2, -0.2];
   else if (decimals > 0) steps = [1, -1, Math.pow(10, -decimals), -Math.pow(10, -decimals), 0.2, -0.2, 2, -2];
@@ -149,7 +149,7 @@ function syntheticNumericChoices(answer) {
   });
 
   const digits = raw.replace('-', '').replace('.', '');
-  if (digits.length >= 2 && decimals === 0) {
+  if (digits.length >= 2 && decimals === 0 && unit !== '年') {
     const swapped = digits.split('').reverse().join('');
     if (!swapped.startsWith('0')) add((value < 0 ? '-' : '') + swapped + unit);
     const placeSwap = digits.slice(1) + digits[0];
@@ -181,6 +181,10 @@ function syntheticReadingChoices(answer) {
   const out = [];
   const priorities = new Map();
   const add = (value, priority = 5) => {
+    if (/^[んっゃゅょー]/.test(value) && value[0] !== text[0]) return;
+    if (/っ$/.test(value)) return;
+    if (/ん$/.test(value) && !/ん$/.test(text)) return;
+    if (/んん|っ[っんゃゅょ]/.test(value)) return;
     if (value && value !== text && /^[ぁ-んー]+$/.test(value) && !out.includes(value)) {
       out.push(value);
       priorities.set(value, priority);
@@ -206,7 +210,6 @@ function syntheticReadingChoices(answer) {
   else if (/[おこそとのほもよろごぞどぼぽ]$/.test(text)) add(text + 'う', 8);
   if (text.endsWith('い')) add(text.slice(0, -1), 9);
   else if (/[えけせてねへめれげぜでべぺ]$/.test(text)) add(text + 'い', 8);
-  if (!text.includes('ん') && text.length >= 3) add(text.slice(0, -1) + 'ん' + text.slice(-1), 4);
   for (let i = 0; i < chars.length - 1; i += 1) {
     const swapped = chars.slice();
     [swapped[i], swapped[i + 1]] = [swapped[i + 1], swapped[i]];
@@ -266,7 +269,8 @@ function isUsableCandidate(question, candidateQuestion, candidate, used) {
   const answerNumber = numericValue(question.answer);
   const candidateNumber = numericValue(candidate);
   if (!/^[0-9]+(?:、[0-9]+)+$/.test(String(question.answer).trim()) && answerNumber !== null && candidateNumber !== null && Math.abs(answerNumber - candidateNumber) < 1e-9) return false;
-  if (!/^[0-9]+(?:、[0-9]+)+$/.test(String(question.answer).trim()) && answerKind(question.answer) !== 'english' && answerKind(candidate) !== 'english' && answerKey.length >= 2 && candidateKey.length >= 2 && (answerKey.includes(candidateKey) || candidateKey.includes(answerKey))) return false;
+  const readingPair = isReadingQuestion(question) && answerKind(question.answer) === 'hiragana' && answerKind(candidate) === 'hiragana';
+  if (!readingPair && !/^[0-9]+(?:、[0-9]+)+$/.test(String(question.answer).trim()) && answerKind(question.answer) !== 'english' && answerKind(candidate) !== 'english' && answerKey.length >= 2 && candidateKey.length >= 2 && (answerKey.includes(candidateKey) || candidateKey.includes(answerKey))) return false;
   if (answerKind(question.answer) !== 'numeric' && answerKind(candidate) !== 'numeric') {
     for (let i = 0; i + 5 <= answerKey.length; i += 1) {
       if (candidateKey.includes(answerKey.slice(i, i + 5))) return false;
@@ -274,6 +278,14 @@ function isUsableCandidate(question, candidateQuestion, candidate, used) {
   }
   const target = quotedTarget(question);
   if (target && candidateQuestion && quotedTarget(candidateQuestion) === target) return false;
+  const SYNONYM_PAIRS = [
+    ['むだづかいを防ぐため', '無駄な買い物を減らすため'],
+    ['共通点と相違点', '共通点と違い'],
+    ['避難場所', '避難所']
+  ];
+  const answerText = String(question.answer ?? '').trim();
+  const candidateText = String(candidate ?? '').trim();
+  if (SYNONYM_PAIRS.some(([a, b]) => (answerText === a && candidateText === b) || (answerText === b && candidateText === a))) return false;
   const symbolOnly = (value) => /^[^\p{L}\p{N}]+$/u.test(String(value).trim());
   const unitOnly = (value) => /^(?:cm²|cm³|m²|m³|mm|cm|km|kg|mg|mL|L|dL|℃|％|%|g|kcal|cal)$/.test(String(value).trim());
   if (unitOnly(candidate) && !unitOnly(question.answer)) return false;
@@ -414,7 +426,7 @@ function pickCandidates(question, pool, count) {
 
   if (isReadingQuestion(question) && kind === 'hiragana') {
     syntheticReadingChoices(question.answer)
-      .forEach((candidate) => { if (picked.length < Math.min(count, String(question.answer).length <= 2 ? 1 : 2)) add(candidate); });
+      .forEach((candidate) => { if (picked.length < Math.min(count, String(question.answer).length <= 2 ? 1 : 3)) add(candidate); });
   }
 
   const openEnded = /の一つは|ひとつは|例を|例は/.test(String(question.question || ''));
@@ -434,7 +446,7 @@ function pickCandidates(question, pool, count) {
     if (isReadingQuestion(question) && answerKind(question.answer) === 'hiragana' && answerKind(candidate) !== 'hiragana') return;
     let score = candidateScore(question, candidateQuestion, candidate);
     if (openEnded && candidateQuestion.cat === question.cat) score -= 42;
-    if (isReadingQuestion(question) && !isReadingQuestion(candidateQuestion)) score -= 18;
+    if (isReadingQuestion(question) && !isReadingQuestion(candidateQuestion)) score -= 70;
     candidates.push({ candidate: String(candidate).trim(), score });
   });
   candidates.sort((a, b) => b.score - a.score);
