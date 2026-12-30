@@ -277,3 +277,242 @@ body:has(#screen-battle:not([hidden])) .brand-mark{width:32px;height:32px;font-s
   #battleLayout:not(.practice-layout) .hand-card.selected{transform:rotate(0) translateY(-12px) scale(1.04)}
   #battleLayout .hand-card-info .skill-chip{white-space:normal;line-height:1.3;text-align:center}
 }
+
+/* ===== 2026-12-30 バトル演出改善：味方ステージ・スキル演出・敵予告 ===== */
+#battleLayout .enemy-panel{display:flex;flex-direction:column;min-height:0}
+#battleLayout .enemy-panel .panel-heading{width:100%}
+#battleLayout .enemy-panel h2{max-width:100%;border-radius:18px;line-height:1.25;overflow-wrap:anywhere}
+#battleLayout .enemy-card{position:relative;flex:0 0 auto}
+#battleLayout .enemy-card.enemy-enter{animation:enemyEnter .62s cubic-bezier(.2,1.35,.35,1) both}
+#battleLayout .enemy-card.enemy-hit{animation:enemyHit .48s ease both}
+#battleLayout .enemy-card.enemy-lunging{animation:enemyLunge .52s ease both}
+#battleLayout .enemy-card.enemy-charging{animation:enemyCharge .72s ease both}
+@keyframes enemyEnter{0%{opacity:0;transform:translateX(46px) scale(.82) rotate(3deg)}65%{opacity:1;transform:translateX(-5px) scale(1.04) rotate(-1deg)}100%{opacity:1;transform:translateX(0) scale(1) rotate(0)}}
+@keyframes enemyHit{0%{transform:translateX(0) scale(1)}28%{transform:translateX(12px) scale(.96) rotate(2deg);filter:brightness(1.45) saturate(.65)}58%{transform:translateX(-6px) scale(1.02) rotate(-1deg)}100%{transform:translateX(0) scale(1)}}
+@keyframes enemyLunge{0%{transform:translate(0,0) scale(1)}38%{transform:translate(-24px,18px) scale(1.07) rotate(-3deg)}100%{transform:translate(0,0) scale(1)}}
+@keyframes enemyCharge{0%,100%{transform:scale(1);filter:brightness(1)}35%{transform:scale(.96);filter:brightness(1.25)}62%{transform:scale(1.06);filter:brightness(1.55) saturate(1.25)}}
+
+#battleLayout .enemy-next{display:flex;align-items:center;gap:7px;flex-wrap:wrap;text-align:left}
+#battleLayout .enemy-next::before{left:34px}
+#battleLayout .enemy-next-label{padding:3px 8px;border-radius:99px;background:#8a5a00;color:#fff;font-size:10px;font-weight:1000;white-space:nowrap}
+#battleLayout .enemy-next strong{font-size:13px;white-space:nowrap}
+#battleLayout .enemy-next small{font-size:10px;font-weight:900;opacity:.82}
+#battleLayout .enemy-next[data-intent="charge"]{border-color:#9b7bea;background:#f5f0ff;color:#5b4396}
+#battleLayout .enemy-next[data-intent="charge"] .enemy-next-label{background:#7a5fd0}
+#battleLayout .enemy-next[data-intent="big"]{border-color:#ff6b6b;background:#fff0f0;color:#a52a2a;animation:intentDanger .72s ease-in-out infinite alternate}
+#battleLayout .enemy-next[data-intent="big"] .enemy-next-label{background:#d93b3b}
+@keyframes intentDanger{from{box-shadow:0 4px 0 rgba(217,59,59,.22)}to{box-shadow:0 4px 0 rgba(217,59,59,.22),0 0 0 5px rgba(255,107,107,.18)}}
+.enemy-intent-pips{display:inline-flex;gap:4px;margin-left:auto}
+.enemy-intent-pips i{width:11px;height:11px;border-radius:50%;background:#e7ddc8;border:2px solid #fff;box-shadow:inset 0 0 0 1px rgba(90,70,20,.18)}
+.enemy-intent-pips i.lit{background:#f2b94b;box-shadow:0 0 9px rgba(242,185,75,.9)}
+#battleLayout .enemy-next[data-intent="charge"] .enemy-intent-pips i.lit{background:#8b6fe8;box-shadow:0 0 9px rgba(139,111,232,.9)}
+#battleLayout .enemy-next[data-intent="big"] .enemy-intent-pips i.lit{background:#ef4444;box-shadow:0 0 10px rgba(239,68,68,.95)}
+
+.ally-stage{position:relative;display:grid;grid-template-columns:112px minmax(0,1fr);align-items:center;gap:8px;margin-top:auto;padding:10px 12px 8px;border:3px solid #fff;border-radius:24px;background:linear-gradient(145deg,rgba(255,255,255,.9),var(--ally-soft,#eef7f1));box-shadow:0 7px 0 rgba(31,29,74,.1),0 14px 28px rgba(31,43,70,.14);overflow:hidden}
+.ally-stage[hidden]{display:none}
+.ally-stage::before{content:"";position:absolute;left:12px;bottom:12px;width:104px;height:26px;border-radius:50%;background:radial-gradient(ellipse,rgba(36,59,83,.28),rgba(36,59,83,0) 68%);transform:rotate(-3deg)}
+.ally-stage::after{content:"";position:absolute;left:22px;bottom:17px;width:84px;height:20px;border:3px solid var(--ally-color,#35b779);border-radius:50%;opacity:.62;box-shadow:0 0 16px var(--ally-color,#35b779)}
+.ally-stage-aura{position:absolute;left:8px;top:8px;width:112px;height:112px;border-radius:50%;background:radial-gradient(circle,var(--ally-soft,#eef7f1) 0 34%,transparent 70%);opacity:.95}
+.ally-stage-img{position:relative;z-index:2;width:112px;height:112px;object-fit:contain;filter:drop-shadow(0 12px 9px rgba(31,43,70,.28));animation:allyBob 2.8s ease-in-out infinite}
+.ally-stage-copy{position:relative;z-index:2;display:grid;gap:3px;min-width:0}
+.ally-stage-copy small{color:#607080;font-size:10px;font-weight:1000;letter-spacing:.08em}
+.ally-stage-copy strong{color:#243b53;font-size:16px;line-height:1.25;overflow-wrap:anywhere}
+.ally-stage-copy span{width:max-content;max-width:100%;padding:4px 8px;border-radius:99px;background:#fff;color:#40566b;border:2px solid var(--ally-color,#35b779);font-size:10px;font-weight:1000;line-height:1.35;overflow-wrap:anywhere}
+.ally-stage.ally-summon .ally-stage-img{animation:allySummon .62s cubic-bezier(.2,1.45,.35,1) both,allyBob 2.8s ease-in-out .62s infinite}
+.ally-stage.ally-summon::after{animation:summonRing .62s ease-out both}
+.ally-stage.ally-attacking .ally-stage-img{animation:allyAttack .52s ease both,allyBob 2.8s ease-in-out .52s infinite}
+.ally-stage.ally-hurt .ally-stage-img{animation:allyHurt .48s ease both,allyBob 2.8s ease-in-out .48s infinite}
+.ally-stage.ally-guarded::before{background:radial-gradient(circle,transparent 0 52%,rgba(58,141,222,.2) 53% 62%,transparent 63%);animation:guardPulse .72s ease both}
+@keyframes allyBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes allySummon{0%{opacity:0;transform:translateY(34px) scale(.55) rotate(-7deg);filter:brightness(2) drop-shadow(0 0 18px #fff)}62%{opacity:1;transform:translateY(-10px) scale(1.12) rotate(3deg)}100%{opacity:1;transform:translateY(0) scale(1) rotate(0)}}
+@keyframes summonRing{0%{transform:scale(.45);opacity:.95}100%{transform:scale(1.55);opacity:0}}
+@keyframes allyAttack{0%{transform:translate(0,0) scale(1)}38%{transform:translate(24px,-16px) scale(1.1) rotate(4deg)}100%{transform:translate(0,0) scale(1)}}
+@keyframes allyHurt{0%{transform:translateX(0)}30%{transform:translateX(-13px) rotate(-4deg);filter:brightness(1.5) saturate(.6) drop-shadow(0 10px 8px rgba(31,43,70,.25))}62%{transform:translateX(6px) rotate(2deg)}100%{transform:translateX(0)}}
+@keyframes guardPulse{0%{transform:scale(.72);opacity:0}45%{opacity:1}100%{transform:scale(1.18);opacity:.25}}
+
+.stage-fx{position:absolute;inset:0;z-index:38;pointer-events:none;overflow:hidden;border-radius:inherit}
+.stage-particle{position:absolute;z-index:2;color:var(--particle-color,#f2b94b);font-weight:1000;line-height:1;text-shadow:0 2px 0 #fff,0 0 12px var(--particle-color,#f2b94b);transform:translate(-50%,-50%);animation:particleBurst .92s cubic-bezier(.15,.75,.3,1) both;pointer-events:none}
+.stage-particle.skill-attack{filter:drop-shadow(0 0 5px rgba(255,122,89,.8))}
+.stage-particle.skill-guard,.stage-particle.skill-heal{animation-name:particleRise}
+@keyframes particleBurst{0%{opacity:0;transform:translate(-50%,-50%) scale(.45) rotate(0deg)}18%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.18) rotate(95deg)}}
+@keyframes particleRise{0%{opacity:0;transform:translate(-50%,18px) scale(.55)}25%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)*.45),calc(-50% + var(--dy) - 42px)) scale(1.12)}}
+.skill-banner{position:absolute;z-index:44;left:50%;top:43%;transform:translate(-50%,-50%);max-width:88%;padding:11px 24px;border:4px solid #fff;border-radius:99px;background:linear-gradient(90deg,var(--banner-color,#f2a81d),#ffcf5c);color:#243b53;font-size:clamp(19px,2.7vw,32px);font-weight:1000;letter-spacing:.03em;text-align:center;white-space:nowrap;box-shadow:0 8px 0 rgba(31,29,74,.16),0 18px 34px rgba(31,43,70,.24);pointer-events:none}
+.skill-banner[hidden]{display:none}
+.skill-banner.show{animation:skillBannerIn .95s cubic-bezier(.2,1.35,.35,1) both}
+.skill-banner.strong{font-size:clamp(24px,3.5vw,42px);background:linear-gradient(90deg,#ff8a3d,#ffd23f,#ff5a6a);color:#fff;text-shadow:0 2px 0 rgba(120,45,0,.35)}
+@keyframes skillBannerIn{0%{opacity:0;transform:translate(-50%,-50%) scale(.55) rotate(-4deg)}22%{opacity:1;transform:translate(-50%,-50%) scale(1.08) rotate(1deg)}38%{transform:translate(-50%,-50%) scale(1) rotate(0)}82%{opacity:1}100%{opacity:0;transform:translate(-50%,-62%) scale(.96)}}
+.cheer-cutin{position:absolute;z-index:45;left:18px;bottom:18px;display:flex;align-items:center;gap:10px;max-width:min(430px,calc(100% - 36px));padding:8px 16px 8px 8px;border:3px solid #fff;border-radius:24px;background:linear-gradient(90deg,rgba(255,248,220,.97),rgba(255,255,255,.94));box-shadow:0 8px 0 rgba(31,29,74,.12),0 16px 30px rgba(31,43,70,.2);pointer-events:none}
+.cheer-cutin[hidden]{display:none}
+.cheer-cutin img{width:62px;height:62px;object-fit:contain;filter:drop-shadow(0 7px 6px rgba(31,43,70,.24))}
+.cheer-cutin div{display:grid;gap:1px;min-width:0}
+.cheer-cutin small{color:#c27600;font-size:11px;font-weight:1000}
+.cheer-cutin strong{color:#243b53;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+.cheer-cutin.show{animation:cutinIn 1.45s cubic-bezier(.2,1.25,.35,1) both}
+@keyframes cutinIn{0%{opacity:0;transform:translateX(-110%) rotate(-3deg)}18%{opacity:1;transform:translateX(0) rotate(0)}82%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(-18px)}}
+.flying-card{position:fixed;z-index:9999;pointer-events:none;filter:drop-shadow(0 16px 14px rgba(31,43,70,.32))}
+.flying-card img{width:100%;height:100%;object-fit:contain}
+
+#battleLayout .question-panel.question-enter .question-text{animation:questionIn .42s ease both}
+#battleLayout .question-panel.question-enter .answer-choice{animation:choiceIn .46s cubic-bezier(.2,1.25,.35,1) both}
+#battleLayout .question-panel.question-enter .answer-choice:nth-child(2){animation-delay:.05s}
+#battleLayout .question-panel.question-enter .answer-choice:nth-child(3){animation-delay:.1s}
+#battleLayout .question-panel.question-enter .answer-choice:nth-child(4){animation-delay:.15s}
+@keyframes questionIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes choiceIn{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+#battleLayout .answer-choice.is-correct{background:#dcf7e8!important;border-color:#35b779!important;box-shadow:0 6px 0 #238a5b,0 0 0 4px rgba(53,183,121,.2)!important;color:#14532d}
+#battleLayout .answer-choice.is-correct .answer-letter{background:#35b779!important;color:#fff}
+#battleLayout .answer-choice.is-wrong{background:#fff0f0!important;border-color:#ef6b6b!important;box-shadow:0 6px 0 #c94f4f!important;color:#7f1d1d;animation:wrongChoice .38s ease both}
+#battleLayout .answer-choice.is-wrong .answer-letter{background:#ef6b6b!important;color:#fff}
+@keyframes wrongChoice{0%,100%{transform:translateX(0)}28%{transform:translateX(-6px)}58%{transform:translateX(6px)}}
+#battleLayout .feedback-panel:not([hidden]){animation:feedbackIn .38s cubic-bezier(.2,1.3,.35,1) both}
+@keyframes feedbackIn{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+
+#battleLayout:not(.practice-layout) .hand-card{min-width:0;overflow:hidden}
+#battleLayout .hand-card-info{width:100%;min-width:0}
+#battleLayout .hand-card-info strong{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#battleLayout .hand-card-info .skill-chip{width:auto;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#battleLayout .hand-card.skill-attack .skill-chip{background:#ffe3d9;color:#9a3d22}
+#battleLayout .hand-card.skill-heal .skill-chip{background:#dcf7e8;color:#176b45}
+#battleLayout .hand-card.skill-guard .skill-chip{background:#e0f0ff;color:#245f91}
+#battleLayout .hand-card.skill-wise .skill-chip{background:#eee8ff;color:#5b4396}
+#battleLayout .hand-card.skill-cheer .skill-chip{background:#fff1cf;color:#8a5a00}
+#battleLayout .hand-card.selected{border-color:#ffd23f}
+#battleLayout .health-track i{transition:width .62s cubic-bezier(.2,.8,.25,1)}
+
+@media(min-width:901px){
+  #battleLayout:not(.practice-layout) .enemy-card{width:min(132px,100%)}
+  #battleLayout[data-boss="true"]:not(.practice-layout) .enemy-card{width:min(150px,100%)}
+  #battleLayout .ally-stage{min-height:142px;margin-top:10px}
+  #battleLayout .ally-stage-img{width:104px;height:104px}
+  #battleLayout .ally-stage{grid-template-columns:104px minmax(0,1fr)}
+  #battleLayout:not(.practice-layout) .party-panel{padding:10px 12px 12px}
+  #battleLayout:not(.practice-layout) .team-rail{padding-top:12px}
+  #battleLayout:not(.practice-layout) .hand-card.selected{transform:rotate(0) translateY(-8px) scale(1.03)}
+  #battleLayout:not(.practice-layout) .hand-card.selected::before{top:-27px;font-size:18px}
+  #battleLayout:not(.practice-layout) .hand-card-art .battle-card{width:min(52px,100%)}
+  #battleLayout .charge-pips{font-size:10px;letter-spacing:.08em;white-space:nowrap}
+}
+@media(max-width:900px) and (min-width:641px){
+  #battleLayout .enemy-card{width:min(190px,100%)}
+  #battleLayout[data-boss="true"] .enemy-card{width:min(214px,100%)}
+  #battleLayout .ally-stage{grid-template-columns:96px minmax(0,1fr);min-height:122px;margin-top:12px}
+  #battleLayout .ally-stage-img{width:96px;height:96px}
+  #battleLayout .ally-stage-aura{width:96px;height:96px}
+  #battleLayout .ally-stage::before{width:90px}
+  #battleLayout .ally-stage::after{left:18px;width:72px}
+  .cheer-cutin{left:12px;bottom:12px}
+}
+@media(max-width:640px){
+  #battleLayout .enemy-panel{display:flex}
+  #battleLayout .enemy-card{width:min(168px,72vw);margin:8px auto 4px}
+  #battleLayout .ally-stage{grid-template-columns:88px minmax(0,1fr);min-height:112px;margin-top:10px;padding:8px 10px}
+  #battleLayout .ally-stage-img{width:88px;height:88px}
+  #battleLayout .ally-stage-aura{width:88px;height:88px}
+  #battleLayout .ally-stage::before{width:82px;bottom:9px}
+  #battleLayout .ally-stage::after{left:17px;width:66px;bottom:13px}
+  #battleLayout .ally-stage-copy strong{font-size:14px}
+  #battleLayout .answer-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #battleLayout .answer-choice{min-height:58px;padding:9px;font-size:14px}
+  #battleLayout .question-text{font-size:21px}
+  .skill-banner{white-space:normal;line-height:1.25}
+  .cheer-cutin{left:10px;bottom:10px;padding-right:12px}
+  .cheer-cutin img{width:50px;height:50px}
+  .cheer-cutin strong{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+  .ally-stage-img,.ally-stage.ally-summon .ally-stage-img,.ally-stage.ally-attacking .ally-stage-img,.ally-stage.ally-hurt .ally-stage-img,
+  #battleLayout .enemy-card.enemy-enter,#battleLayout .enemy-card.enemy-hit,#battleLayout .enemy-card.enemy-lunging,#battleLayout .enemy-card.enemy-charging,
+  .skill-banner.show,.cheer-cutin.show,#battleLayout .question-panel.question-enter .question-text,
+  #battleLayout .question-panel.question-enter .answer-choice,#battleLayout .feedback-panel:not([hidden]),
+  #battleLayout .enemy-next[data-intent="big"]{animation:none!important}
+  .stage-particle{display:none!important}
+}
+
+/* 演出レイヤーをパネルより前面へ */
+#battleLayout > .stage-fx{z-index:38}
+#battleLayout > .skill-banner{z-index:44}
+#battleLayout > .cheer-cutin{z-index:45}
+#battleLayout > .stage-banner{z-index:43}
+.ally-stage{min-width:0}
+.ally-stage-copy{overflow:hidden}
+.ally-stage-copy span{display:block;width:auto}
+@media(max-width:900px) and (min-width:641px){
+  #battleLayout .question-panel{align-self:start;min-height:0}
+  #battleLayout .answer-choices{margin-top:18px}
+  #battleLayout .enemy-panel h2{font-size:15px;padding:5px 10px}
+  #battleLayout .enemy-card{width:min(154px,100%)}
+  #battleLayout[data-boss="true"] .enemy-card{width:min(172px,100%)}
+  #battleLayout .ally-stage{grid-template-columns:88px minmax(0,1fr);min-height:110px;padding:8px 10px}
+  #battleLayout .ally-stage-img{width:88px;height:88px}
+  #battleLayout .ally-stage-aura{width:88px;height:88px}
+  #battleLayout .ally-stage-copy strong{font-size:14px}
+  #battleLayout .ally-stage-copy span{font-size:9px}
+}
+@media(max-width:640px){
+  body:has(#screen-battle:not([hidden])) .topbar{gap:6px}
+  body:has(#screen-battle:not([hidden])) .brand-copy small{display:none}
+  body:has(#screen-battle:not([hidden])) .brand-copy strong{font-size:11px;white-space:nowrap}
+  body:has(#screen-battle:not([hidden])) .top-stats{gap:4px}
+  body:has(#screen-battle:not([hidden])) .top-stat{padding:6px 7px}
+  body:has(#screen-battle:not([hidden])) .top-stat span{display:none}
+  body:has(#screen-battle:not([hidden])) .chip-button{padding:6px 7px;font-size:9px;white-space:nowrap}
+}
+
+/* 高さの最終調整：タブレット横1画面を守る */
+@media(min-width:901px){
+  #battleLayout .question-panel{padding:15px 18px}
+  #battleLayout .question-text{margin-bottom:9px}
+  #battleLayout .panel-choices{margin-bottom:9px}
+  #battleLayout:not(.practice-layout) .answer-choice{min-height:52px}
+  #battleLayout:not(.practice-layout) .party-panel{padding:8px 12px 10px}
+  #battleLayout .team-power{padding:6px 10px;margin-bottom:6px}
+  #battleLayout:not(.practice-layout) .team-rail{padding-top:10px}
+  #battleLayout:not(.practice-layout) .hand-card{padding:6px 5px 7px;gap:4px}
+  #battleLayout:not(.practice-layout) .hand-card-art .battle-card{width:min(48px,100%)}
+  #battleLayout .hand-card-info strong{font-size:12px}
+  #battleLayout .hand-card-info .skill-chip{font-size:9px;padding:2px 6px}
+  #battleLayout .charge-pips{font-size:9px}
+}
+@media(max-width:900px) and (min-width:641px){
+  #battleLayout .enemy-card{width:min(140px,100%)}
+  #battleLayout[data-boss="true"] .enemy-card{width:min(156px,100%)}
+  #battleLayout .ally-stage{min-height:104px}
+  #battleLayout .ally-stage-img{width:80px;height:80px}
+  #battleLayout .ally-stage{grid-template-columns:80px minmax(0,1fr)}
+  #battleLayout:not(.practice-layout) .hand-card{padding:8px 6px;gap:5px}
+  #battleLayout:not(.practice-layout) .hand-card-art .battle-card{width:min(64px,100%)}
+  #battleLayout .hand-card-info strong{font-size:12px}
+  #battleLayout .hand-card-info small{display:none}
+  #battleLayout .hand-card-info .skill-chip{font-size:9px;padding:2px 6px}
+  #battleLayout .charge-pips{font-size:9px;letter-spacing:.06em;white-space:nowrap}
+}
+@media(max-width:640px){
+  #battleLayout .question-panel{padding:14px}
+  #battleLayout .enemy-card{width:min(136px,64vw)}
+  #battleLayout .hand-card-info small,#battleLayout .hand-card-info .skill-chip{display:none}
+  #battleLayout .hand-card-info strong{font-size:11px}
+  #battleLayout .charge-pips{font-size:9px;white-space:nowrap}
+}
+
+/* 絶対配置の演出レイヤー（グリッド項目化を防ぐ） */
+#battleLayout > .stage-fx{position:absolute;inset:0}
+#battleLayout > .skill-banner{position:absolute}
+#battleLayout > .cheer-cutin{position:absolute}
+#battleLayout > .stage-banner{position:absolute}
+@media(min-width:901px){
+  body:has(#screen-battle:not([hidden])) .battle-toolbar{padding:2px 4px 4px;min-height:44px}
+  body:has(#screen-battle:not([hidden])) .battle-title-group .eyebrow{display:none}
+  body:has(#screen-battle:not([hidden])) .battle-title-group h1{font-size:21px;line-height:1.15}
+  body:has(#screen-battle:not([hidden])) .run-progress{margin:2px 0 8px}
+  #battleLayout .question-text{font-size:clamp(22px,2.35vw,28px);line-height:1.38}
+  #battleLayout:not(.practice-layout) .hand-card-art .battle-card{width:min(44px,100%)}
+  #battleLayout:not(.practice-layout) .hand-card{padding:5px 5px 6px}
+}
+.skill-banner{top:36%;max-width:62%;padding:8px 20px;font-size:clamp(18px,2.2vw,26px)}
+.skill-banner.strong{font-size:clamp(22px,2.8vw,34px)}
+@media(max-width:640px){.skill-banner{max-width:88%}}
+.stage-banner{top:36%;font-size:clamp(22px,3.2vw,36px);padding:12px 34px}
+#battleLayout .answer-choice{position:relative}
+#battleLayout .answer-choice.is-correct::after,#battleLayout .answer-choice.is-wrong::after{position:absolute;right:10px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;color:#fff;font-size:17px;font-weight:1000;box-shadow:0 3px 8px rgba(31,43,70,.22)}
+#battleLayout .answer-choice.is-correct::after{content:"✓";background:#238a5b}
+#battleLayout .answer-choice.is-wrong::after{content:"×";background:#d93b3b}

@@ -121,13 +121,21 @@
       <div class="run-progress" id="runProgress" aria-label="問題の進み具合"></div>
       <div id="battleLayout" class="battle-layout">
         <div id="stageBanner" class="stage-banner" hidden></div>
+        <div id="stageFx" class="stage-fx" aria-hidden="true"></div>
+        <div id="skillBanner" class="skill-banner" hidden></div>
+        <div id="cheerCutin" class="cheer-cutin" hidden><img id="cheerCutinImg" alt=""><div><small id="cheerCutinTag">おうえん！</small><strong id="cheerCutinText"></strong></div></div>
         <aside id="enemyPanel" class="panel enemy-panel">
           <div class="panel-heading compact"><div><p class="eyebrow">OPPONENT</p><h2 id="enemyName">ナビアン</h2></div><span class="enemy-pills"><span id="enemyWave" class="wave-pill"></span><span id="enemyRank" class="rank-pill">ナビアン</span></span></div>
           <div id="enemyCard" class="enemy-card"></div>
           <div class="enemy-subject-line"><span>得意教科</span><strong id="enemySubject">算数</strong></div>
           <div class="enemy-health"><div><span>パワー</span><strong><span id="enemyHp">10</span> / <span id="enemyMaxHp">10</span></strong></div><div class="health-track"><i id="enemyHpBar"></i></div></div><span id="enemyWeak" class="enemy-weak" hidden>弱点オープン！ ダメージ+1</span>
           <p id="enemyStatus" class="enemy-status">正解して、カードの力を見せよう。</p>
-          <p id="enemyNext" class="enemy-next"></p>
+          <div id="enemyNext" class="enemy-next"></div>
+          <div id="allyStage" class="ally-stage" aria-live="polite">
+            <div class="ally-stage-aura" aria-hidden="true"></div>
+            <img id="allyStageImg" class="ally-stage-img" alt="">
+            <div class="ally-stage-copy"><small>いま戦う仲間</small><strong id="allyStageName">ナビアン</strong><span id="allyStageSkill"></span></div>
+          </div>
         </aside>
 
         <section class="panel question-panel">

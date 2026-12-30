@@ -1,5 +1,5 @@
 import { StorageManager, AnswerChecker } from 'https://tt-sensei.github.io/edu-components/index.js';
-import { renderCard } from './card-render.js';
+import { renderCard, cardImage } from './card-render.js';
 import '../data/questions/all-grades.js';
 import '../data/questions/additional-math.js';
 import '../data/questions/additional-core.js';
@@ -302,7 +302,7 @@ function rawCardFor(id) {
     monsterId: monster.id,
     formId: monster.id,
     stage: 0,
-    rarity: monster.rank === 'boss' ? 'boss' : monster.rank === 'evolved' ? 'rare' : 'normal',
+    rarity: monster.rank === 'boss' ? 'boss' : (monster.rank === 'evolved' || monster.rank === 'lastevo') ? 'rare' : 'normal',
     skill,
     questLevel: 0,
     skillName: (SKILLS[skill] || SKILLS.attack).name,
@@ -619,7 +619,9 @@ function startRun(mode, questions, grade, subject) {
   const selectedTeam = teamIds();
   const waves = mode === 'quest' ? buildWaves(grade, subject) : [];
   const enemy = waves[0] || null;
+  runSequence += 1;
   active = {
+    runToken: runSequence,
     mode,
     grade,
     subject,
@@ -677,6 +679,7 @@ function startRun(mode, questions, grade, subject) {
   if (startLog) { startLog.hidden = true; startLog.textContent = ''; }
   showScreen('screen-battle');
   renderBattle();
+  if (mode === 'quest') drawAllyStage(true);
   if (mode === 'quest') showStageBanner('第1戦 ' + waveRoleFor(0, active.world));
 }
 
@@ -702,6 +705,7 @@ function renderBattle() {
 
 function drawPartyArea() {
   if (!active) return;
+  drawAllyStage(false);
   if (active.mode === 'quest') {
     drawHand();
     drawTeamPower();
@@ -734,7 +738,7 @@ function drawHand() {
     const charge = Math.min(cost, Number(active.charges[id]) || 0);
     const charged = charge >= cost;
     const pips = '●'.repeat(charge) + '○'.repeat(Math.max(0, cost - charge));
-    return '<button type="button" class="hand-card' + (selected ? ' selected' : '') + (used ? ' used' : '') + (charged && !used ? ' charged' : '') + (active.leveledCards && active.leveledCards.includes(id) ? ' leveled' : '') + '" data-action="select-card" data-index="' + index + '"' + (used || active.locked ? ' disabled' : '') + ' aria-pressed="' + selected + '">' +
+    return '<button type="button" data-skill="' + card.skill + '" class="hand-card skill-' + card.skill + (selected ? ' selected' : '') + (used ? ' used' : '') + (charged && !used ? ' charged' : '') + (active.leveledCards && active.leveledCards.includes(id) ? ' leveled' : '') + '" data-action="select-card" data-index="' + index + '"' + (used || active.locked ? ' disabled' : '') + ' aria-pressed="' + selected + '">' +
       '<span class="hand-card-art">' + renderCard(card, { showInfo: false, mini: true }) + '</span>' +
       '<span class="hand-card-info"><strong>' + card.name + '</strong><small>得意：' + card.subject + ' ・ Lv.' + level + ' ・ ' + skill.role + '</small>' +
       '<span class="skill-chip">' + skill.icon + ' ' + card.skillName + '：' + skill.short + '</span>' +
@@ -773,15 +777,31 @@ function drawEnemy() {
   const nextEl = $('#enemyNext');
   if (nextEl) {
     if (active.enemyHp <= 0) {
-      nextEl.textContent = '';
+      nextEl.innerHTML = '';
+      nextEl.dataset.intent = 'down';
     } else {
       const next = enemyNextAction();
-      nextEl.textContent = next.type === 'charge'
-        ? 'つぎの番： 力をためる'
+      const isCharger = active.enemyPattern === 'charger';
+      const lit = !isCharger ? 1 : next.type === 'big' ? 3 : next.type === 'charge' ? 2 : 1;
+      const total = isCharger ? 3 : 1;
+      const label = next.type === 'charge'
+        ? '力をためる'
         : next.type === 'big'
-          ? 'つぎの番： 大こうげき（' + next.damage + '）！ 『まもり』でふせげる'
-          : 'つぎの番： こうげき（' + next.damage + '）';
+          ? '大こうげき ' + next.damage + '！'
+          : 'こうげき ' + next.damage;
+      const note = next.type === 'big' ? '<small>『まもり』でふせげる</small>' : next.type === 'charge' ? '<small>その次は大こうげき</small>' : '';
+      nextEl.dataset.intent = next.type;
+      nextEl.innerHTML = '<span class="enemy-next-label">つぎの番</span><strong>' + label + '</strong>' + note +
+        '<span class="enemy-intent-pips" aria-label="敵の行動ゲージ ' + lit + ' / ' + total + '">' +
+        Array.from({ length: total }, (_, i) => '<i class="' + (i < lit ? 'lit' : '') + '"></i>').join('') + '</span>';
     }
+  }
+  const enemyCardEl = $('#enemyCard');
+  if (enemyCardEl && active.stageEnemyId !== enemy.id) {
+    active.stageEnemyId = enemy.id;
+    enemyCardEl.classList.remove('enemy-enter');
+    void enemyCardEl.offsetWidth;
+    enemyCardEl.classList.add('enemy-enter');
   }
   $('#enemyCard').classList.toggle('is-defeated', active.enemyHp <= 0);
 }
@@ -858,6 +878,12 @@ function drawQuestion() {
   drawPanels();
   drawPreHint();
   drawPartyArea();
+  const questionPanel = document.querySelector('.question-panel');
+  if (questionPanel) {
+    questionPanel.classList.remove('question-enter');
+    void questionPanel.offsetWidth;
+    questionPanel.classList.add('question-enter');
+  }
 }
 
 function randomPanelColors() {
@@ -1035,7 +1061,7 @@ function showStageBanner(text) {
   const b = $('#stageBanner'); if (!b) return;
   b.hidden = true; void b.offsetWidth;
   b.textContent = text; b.hidden = false;
-  setTimeout(() => { b.hidden = true; }, 1700);
+  setTimeout(() => { b.hidden = true; }, 1250);
 }
 function spawnFloater(anchor, text, className) {
   if (!anchor) return;
@@ -1047,7 +1073,214 @@ function spawnFloater(anchor, text, className) {
   setTimeout(() => el.remove(), 1000);
 }
 
-function handleAnswer(selected) {
+
+const SKILL_FX = {
+  attack: { color: '#ff7a59', soft: '#ffe3d9', symbol: '✦', label: 'こうげき！' },
+  heal: { color: '#35b779', soft: '#dcf7e8', symbol: '✚', label: 'かいふく！' },
+  guard: { color: '#3a8dde', soft: '#e0f0ff', symbol: '⛨', label: 'まもり！' },
+  wise: { color: '#8b6fe8', soft: '#eee8ff', symbol: '✦', label: 'さくせん！' },
+  cheer: { color: '#f2a81d', soft: '#fff1cf', symbol: '♪', label: 'おうえん！' }
+};
+let skillBannerTimer = null;
+let cheerCutinTimer = null;
+let stageFxTimer = null;
+let feedbackTimer = null;
+let runSequence = 0;
+
+function prefersReducedMotion() {
+  return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+function currentStageCard() {
+  if (!active || !active.team || !active.team.length) return null;
+  const index = active.mode === 'quest' ? active.selectedCard : active.cardIndex;
+  return cardFor(active.team[index] || active.team[0]);
+}
+
+function drawAllyStage(summon) {
+  const stage = $('#allyStage');
+  if (!stage || !active) return;
+  const isQuest = active.mode === 'quest';
+  stage.hidden = !isQuest;
+  if (!isQuest) return;
+  const card = currentStageCard();
+  if (!card) return;
+  const skill = SKILLS[card.skill] || SKILLS.attack;
+  const fx = SKILL_FX[card.skill] || SKILL_FX.attack;
+  stage.dataset.skill = card.skill;
+  stage.style.setProperty('--ally-color', fx.color);
+  stage.style.setProperty('--ally-soft', fx.soft);
+  const img = $('#allyStageImg');
+  const nextSrc = cardImage(card);
+  if (img && img.getAttribute('src') !== nextSrc) img.src = nextSrc;
+  if (img) img.alt = card.name;
+  const nameEl = $('#allyStageName');
+  if (nameEl) nameEl.textContent = card.name;
+  const skillEl = $('#allyStageSkill');
+  if (skillEl) skillEl.textContent = skill.icon + ' ' + card.skillName + '：' + skill.short;
+  if (summon || active.stageCardId !== card.id) {
+    active.stageCardId = card.id;
+    stage.classList.remove('ally-summon');
+    void stage.offsetWidth;
+    stage.classList.add('ally-summon');
+    spawnStageParticles(card.skill, 'ally', 12);
+  }
+}
+
+function flyCardToStage(sourceRect, card) {
+  const target = $('#allyStageImg');
+  if (!sourceRect || !target || !card || prefersReducedMotion()) return;
+  const targetRect = target.getBoundingClientRect();
+  if (!targetRect.width || !targetRect.height) return;
+  const ghost = document.createElement('div');
+  ghost.className = 'flying-card';
+  const img = document.createElement('img');
+  img.src = cardImage(card);
+  img.alt = '';
+  ghost.appendChild(img);
+  ghost.style.left = sourceRect.left + 'px';
+  ghost.style.top = sourceRect.top + 'px';
+  ghost.style.width = Math.min(92, sourceRect.width) + 'px';
+  ghost.style.height = Math.min(92, sourceRect.width) + 'px';
+  document.body.appendChild(ghost);
+  const dx = targetRect.left + targetRect.width / 2 - (sourceRect.left + Math.min(92, sourceRect.width) / 2);
+  const dy = targetRect.top + targetRect.height / 2 - (sourceRect.top + Math.min(92, sourceRect.width) / 2);
+  ghost.style.transform = 'translate(0,0) rotate(-5deg) scale(.82)';
+  ghost.style.opacity = '.95';
+  requestAnimationFrame(() => {
+    ghost.style.transition = 'transform .56s cubic-bezier(.2,.8,.25,1), opacity .56s ease';
+    ghost.style.transform = 'translate(' + dx + 'px,' + dy + 'px) rotate(0deg) scale(1.18)';
+    ghost.style.opacity = '0';
+  });
+  setTimeout(() => ghost.remove(), 760);
+}
+
+function spawnStageParticles(skill, target, count) {
+  const layer = $('#stageFx');
+  const layout = $('#battleLayout');
+  if (!layer || !layout || prefersReducedMotion()) return;
+  const fx = SKILL_FX[skill] || SKILL_FX.attack;
+  const anchor = target === 'enemy' ? $('#enemyCard') : target === 'team' ? $('#teamPower') : $('#allyStageImg');
+  if (!anchor) return;
+  const layoutRect = layout.getBoundingClientRect();
+  const rect = anchor.getBoundingClientRect();
+  const cx = rect.left - layoutRect.left + rect.width / 2;
+  const cy = rect.top - layoutRect.top + rect.height / 2;
+  for (let i = 0; i < count; i += 1) {
+    const particle = document.createElement('span');
+    particle.className = 'stage-particle skill-' + skill;
+    particle.textContent = fx.symbol;
+    const angle = (Math.PI * 2 * i) / count + Math.random() * .45;
+    const distance = 34 + Math.random() * 58;
+    particle.style.left = cx + 'px';
+    particle.style.top = cy + 'px';
+    particle.style.setProperty('--dx', Math.cos(angle) * distance + 'px');
+    particle.style.setProperty('--dy', Math.sin(angle) * distance - 24 + 'px');
+    particle.style.setProperty('--particle-color', fx.color);
+    particle.style.animationDelay = (Math.random() * 90) + 'ms';
+    particle.style.fontSize = (13 + Math.random() * 15) + 'px';
+    layer.appendChild(particle);
+    setTimeout(() => particle.remove(), 1050);
+  }
+}
+
+function showSkillBanner(text, skill, strong) {
+  const banner = $('#skillBanner');
+  if (!banner) return;
+  const fx = SKILL_FX[skill] || SKILL_FX.attack;
+  banner.textContent = text;
+  banner.className = 'skill-banner show skill-' + skill + (strong ? ' strong' : '');
+  banner.style.setProperty('--banner-color', fx.color);
+  banner.hidden = false;
+  if (skillBannerTimer) clearTimeout(skillBannerTimer);
+  skillBannerTimer = setTimeout(() => { banner.hidden = true; banner.className = 'skill-banner'; }, strong ? 1250 : 950);
+}
+
+function showCheerCutin(card, combo) {
+  const cutin = $('#cheerCutin');
+  if (!cutin || !active || !card) return;
+  const mates = active.team.map((id) => cardFor(id)).filter((mate) => mate && mate.id !== card.id);
+  const mate = mates.length ? mates[Math.floor(Math.random() * mates.length)] : card;
+  const img = $('#cheerCutinImg');
+  if (img) { img.src = cardImage(mate); img.alt = mate.name; }
+  const tag = $('#cheerCutinTag');
+  if (tag) tag.textContent = combo >= 2 ? combo + 'れんぞく正解！' : 'おうえん！';
+  const text = $('#cheerCutinText');
+  if (text) text.textContent = mate.name + '「そのちょうし！」';
+  cutin.classList.remove('show');
+  void cutin.offsetWidth;
+  cutin.hidden = false;
+  cutin.classList.add('show');
+  if (cheerCutinTimer) clearTimeout(cheerCutinTimer);
+  cheerCutinTimer = setTimeout(() => { cutin.hidden = true; cutin.classList.remove('show'); }, 1450);
+}
+
+function restartClass(el, className) {
+  if (!el) return;
+  el.classList.remove(className);
+  void el.offsetWidth;
+  el.classList.add(className);
+}
+
+function playBattleFx(card, skill, options = {}) {
+  if (!card) return;
+  const strong = Boolean(options.special || options.crit);
+  const ally = $('#allyStage');
+  const enemy = $('#enemyCard');
+  restartClass(ally, 'ally-attacking');
+  restartClass(enemy, 'enemy-hit');
+  spawnStageParticles(skill, skill === 'heal' || skill === 'guard' || skill === 'cheer' ? 'ally' : 'enemy', strong ? 30 : 19);
+  if (skill === 'guard') restartClass(ally, 'ally-guarded');
+  if (skill === 'heal') spawnStageParticles('heal', 'team', 12);
+  const label = options.special ? 'ひっさつわざ！' : options.crit ? 'かいしん！' : (SKILL_FX[skill] || SKILL_FX.attack).label;
+  showSkillBanner(label, skill, strong);
+  if (skill === 'cheer' || [2, 4, 6].includes(options.combo)) showCheerCutin(card, options.combo || 0);
+}
+
+function playEnemyFx(kind) {
+  const ally = $('#allyStage');
+  const enemy = $('#enemyCard');
+  if (kind === 'charge') {
+    restartClass(enemy, 'enemy-charging');
+    spawnStageParticles('wise', 'enemy', 16);
+    showSkillBanner('力をためている…', 'wise', false);
+    return;
+  }
+  if (kind === 'guard') {
+    restartClass(ally, 'ally-guarded');
+    spawnStageParticles('guard', 'ally', 18);
+    showSkillBanner('まもりでふせいだ！', 'guard', false);
+    return;
+  }
+  restartClass(enemy, 'enemy-lunging');
+  restartClass(ally, 'ally-hurt');
+  spawnStageParticles('attack', 'ally', kind === 'big' ? 26 : 15);
+  if (kind === 'big') showSkillBanner('大こうげき！', 'attack', true);
+}
+
+function markAnswerChoice(isCorrect) {
+  if (!active || active.selectedAnswerIndex === null || active.selectedAnswerIndex === undefined) return;
+  const button = document.querySelector('.answer-choice[data-answer-index="' + active.selectedAnswerIndex + '"]');
+  if (button) button.classList.add(isCorrect ? 'is-correct' : 'is-wrong');
+}
+
+function markCorrectChoice(q) {
+  if (!active || !Array.isArray(active.displayChoices)) return;
+  const index = active.displayChoices.findIndex((choice) => String(choice) === String(q.answer));
+  if (index < 0) return;
+  const button = document.querySelector('.answer-choice[data-answer-index="' + index + '"]');
+  if (button) button.classList.add('is-correct');
+}
+
+function scheduleFeedback(show) {
+  const token = active && active.runToken;
+  if (feedbackTimer) clearTimeout(feedbackTimer);
+  feedbackTimer = setTimeout(() => {
+    if (active && active.runToken === token) show();
+  }, prefersReducedMotion() ? 60 : 520);
+}
+
+function handleAnswer(selected, answerIndex = null) {
   if (!active || active.locked) return;
   if (selected === undefined || selected === null || String(selected).trim() === '') {
     notify('答えを選ぶか、入力してね。');
@@ -1058,6 +1291,7 @@ function handleAnswer(selected) {
   const picked = castAnswer(selected, expected);
   const correct = checker.check(picked, expected, { detail: { questionId: q.id, grade: q.grade || active.grade, subject: q.subject || active.subject } });
   active.locked = true;
+  active.selectedAnswerIndex = answerIndex;
   document.querySelectorAll('.answer-choice').forEach((button) => { button.disabled = true; });
   if ($('#typedAnswer')) $('#typedAnswer').disabled = true;
   if (correct) {
@@ -1179,6 +1413,7 @@ function handleCorrect(q, firstTry) {
     playSe(special ? 'finale' : crit ? 'bonus' : active.combo >= 3 ? 'combo3' : 'correct');
     if (skill === 'guard') spawnFloater($('#teamPower'), 'まもり！', 'buff');
     if (skill === 'cheer') spawnFloater($('#teamPower'), 'おうえん！', 'buff');
+    playBattleFx(card, skill, { special, crit, combo: active.combo });
   } else {
     active.combo = firstTry ? active.combo + 1 : 0;
     trackChain();
@@ -1196,13 +1431,15 @@ function handleCorrect(q, firstTry) {
     active.firedIndex = null;
   }
   updateComboBadge();
-  feedback(firstTry ? '正解！' : 'よく考えたね！', notes.join(' ') + ' ' + explanationText(q), [
+  markAnswerChoice(true);
+  scheduleFeedback(() => feedback(firstTry ? '正解！' : 'よく考えたね！', notes.join(' ') + ' ' + explanationText(q), [
     { name: 'next-question', label: '次の問題へ →', className: 'primary' }
-  ], false);
+  ], false));
 }
 
 function handleWrong(q) {
   recordMistake(q);
+  markAnswerChoice(false);
   if (active.attempts === 0) {
     active.attempts = 1;
     active.combo = 0;
@@ -1214,6 +1451,7 @@ function handleWrong(q) {
       damageNote = ' 相手の攻撃！ チームパワー -' + damage + '。';
       drawTeamPower();
       flashStage('fx-hurt');
+      playEnemyFx('attack');
       spawnFloater($('#teamPower'), '-' + damage, '');
       const teamPowerEl = $('#teamPower');
       if (teamPowerEl) {
@@ -1229,17 +1467,18 @@ function handleWrong(q) {
       finishRun();
       return;
     }
-    feedback('おしい！ ヒントを見よう', hintText(q) + damageNote, [
+    scheduleFeedback(() => feedback('おしい！ ヒントを見よう', hintText(q) + damageNote, [
       { name: 'retry-question', label: 'もう一度こたえる', className: 'primary' },
       { name: 'show-answer', label: '答えを見て次へ', className: 'secondary' }
-    ], true);
+    ], true));
   } else {
     active.combo = 0;
     updateComboBadge();
     saveState();
-    feedback('答えを確認しよう', '正解：' + String(q.answer) + '\n' + explanationText(q), [
+    markCorrectChoice(q);
+    scheduleFeedback(() => feedback('答えを確認しよう', '正解：' + String(q.answer) + '\n' + explanationText(q), [
       { name: 'next-question', label: '次の問題へ →', className: 'primary' }
-    ], true);
+    ], true));
   }
 }
 
@@ -1247,9 +1486,10 @@ function revealAnswer() {
   playSe('answer');
   if (!active) return;
   const q = active.question;
-  feedback('答えを確認しよう', '正解：' + String(q.answer) + '\n' + explanationText(q), [
+  markCorrectChoice(q);
+  scheduleFeedback(() => feedback('答えを確認しよう', '正解：' + String(q.answer) + '\n' + explanationText(q), [
     { name: 'next-question', label: '次の問題へ →', className: 'primary' }
-  ], true);
+  ], true));
 }
 
 function advanceQuestion() {
@@ -1279,7 +1519,6 @@ function advanceQuestion() {
     active.teamHp += heal;
     playSe('stageClear');
     showStageBanner('第' + (active.waveIndex + 1) + '戦 ' + waveRoleFor(active.waveIndex, active.world));
-    notify('第' + (active.waveIndex + 1) + '戦！ ' + waveRoleFor(active.waveIndex, active.world) + ' ' + active.enemy.name + ' があらわれた！');
     drawEnemy();
     drawPartyArea();
     if (heal > 0) spawnFloater($('#teamPower'), '+' + heal, 'heal');
@@ -1287,7 +1526,7 @@ function advanceQuestion() {
     const next = enemyNextAction();
     if (next.type === 'charge') {
       active.enemyCharged = true;
-      notify(active.enemy.name + ' は力をためている…');
+      playEnemyFx('charge');
       const enemyCard = $('#enemyCard');
       if (enemyCard) {
         enemyCard.classList.remove('enemy-attacking');
@@ -1298,15 +1537,15 @@ function advanceQuestion() {
       active.guardBlocks -= 1;
       active.enemyBoost = 0;
       if (next.type === 'big') active.enemyCharged = false;
-      notify('⛨ まもりが、相手の攻撃をふせいだ！');
+      playEnemyFx('guard');
       spawnFloater($('#teamPower'), 'ふせいだ！', 'buff');
     } else {
       playSe('bossHit');
       flashStage('fx-hurt');
+      playEnemyFx(next.type === 'big' ? 'big' : 'attack');
       active.teamHp = Math.max(0, active.teamHp - next.damage);
       active.enemyBoost = 0;
       if (next.type === 'big') active.enemyCharged = false;
-      notify(next.type === 'big' ? '大こうげき！ チームパワー -' + next.damage : '相手の攻撃！ チームパワー -' + next.damage);
       spawnFloater($('#teamPower'), '-' + next.damage, next.type === 'big' ? 'big' : '');
       const teamPowerEl = $('#teamPower');
       teamPowerEl.classList.remove('hit-shake');
@@ -1712,7 +1951,7 @@ function handleAction(action, button) {
     if (!active) return;
     active.locked = false;
     $('#feedbackPanel').hidden = true;
-    document.querySelectorAll('.answer-choice').forEach((choice) => { choice.disabled = false; });
+    document.querySelectorAll('.answer-choice').forEach((choice) => { choice.disabled = false; choice.classList.remove('is-wrong'); });
     if ($('#typedAnswer')) { $('#typedAnswer').disabled = false; $('#typedAnswer').focus(); }
     return;
   }
@@ -1722,10 +1961,14 @@ function handleAction(action, button) {
     if (!active || active.mode !== 'quest' || active.locked) return;
     const index = Number(button.dataset.index);
     const id = active.team[index];
-    if (id && !active.handUsed.includes(id)) {
+    if (id && !active.handUsed.includes(id) && index !== active.selectedCard) {
+      const sourceRect = button.getBoundingClientRect();
       active.selectedCard = index;
       drawHand();
       drawPreHint();
+      drawAllyStage(true);
+      flyCardToStage(sourceRect, cardFor(id));
+      playSe('card');
     }
     return;
   }
@@ -1797,7 +2040,7 @@ document.addEventListener('click', (event) => {
   }
   if (button.dataset.answerIndex !== undefined && active) {
     const index = Number(button.dataset.answerIndex);
-    handleAnswer(active.displayChoices[index]);
+    handleAnswer(active.displayChoices[index], index);
   }
 });
 
