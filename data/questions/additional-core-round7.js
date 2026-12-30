@@ -180,7 +180,7 @@ const ROUND7_QUESTIONS = [
     "type": "text",
     "question": "空気中の水蒸気が冷えて、小さな水のつぶになることを何という？",
     "answer": "凝結",
-    "explanation": "水蒸気が冷えて水のつぶになる変化を凝結というよ。露や雲も、凝結でできるよ。"
+    "explanation": "水蒸気が冷えて水滴になる変化を凝結というよ。露や雲も、凝結でできるよ。"
   },
   {
     "id": "g4-round7-science-019",

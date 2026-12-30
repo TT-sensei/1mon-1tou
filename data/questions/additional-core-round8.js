@@ -278,7 +278,7 @@ const ROUND8_QUESTIONS = [
     "subject": "社会",
     "cat": "水産業",
     "type": "text",
-    "question": "魚や貝などを、海や川でとる仕事を何という？",
+    "question": "魚や貝などを、海や川でとったり育てたりする仕事を何という？",
     "answer": "漁業",
     "explanation": "漁業には、魚などをとる仕事や、育てて出荷する仕事があるよ。"
   },
