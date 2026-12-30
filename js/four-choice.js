@@ -48,7 +48,7 @@ function answerKind(value) {
   if (/^[+-]?[0-9０-９]/.test(text)) return 'numeric';
   if (/^[ぁ-んー]+$/.test(text)) return 'hiragana';
   if (/^[ァ-ヶー]+$/.test(text)) return 'katakana';
-  if (/^[A-Za-z][A-Za-z0-9 .,'!?-]*$/.test(text)) return 'english';
+  if (/^[A-Za-z][A-Za-z0-9 .,'’!?~～-]*$/.test(text) && !/[ぁ-んァ-ヶ一-龯]/.test(text)) return 'english';
   if (/^[一-龯々]+$/.test(text)) return 'kanji';
   return 'phrase';
 }
@@ -101,7 +101,7 @@ function syntheticNumericChoices(answer) {
     const total = Number(time[1]) * 60 + Number(time[2]);
     [30, -30, 60, -60, 10, -10].forEach((diff) => {
       const next = total + diff;
-      if (next >= 0) add(Math.floor(next / 60) + '時' + String(next % 60).padStart(2, '0') + '分');
+      if (next > 0) add(next < 60 ? next + '分' : (next % 60 === 0 ? Math.floor(next / 60) + '時間' : Math.floor(next / 60) + '時' + String(next % 60).padStart(2, '0') + '分'));
     });
     return out;
   }
@@ -137,12 +137,13 @@ function syntheticNumericChoices(answer) {
   let steps;
   if (unit === '年' && value > 1000) steps = [1, -1, 10, -10, 2, -2, 100, -100];
   else if (unit === '分') steps = [10, -10, 5, -5, 15, -15, 20, -20];
+  else if (decimals > 0 && Math.abs(value) < 1) steps = [Math.pow(10, -decimals), -Math.pow(10, -decimals), 0.1, -0.1, 0.2, -0.2];
   else if (decimals > 0) steps = [1, -1, Math.pow(10, -decimals), -Math.pow(10, -decimals), 0.2, -0.2, 2, -2];
   else if (Math.abs(value) >= 20) steps = [magnitude, -magnitude, Math.max(5, magnitude / 2), -Math.max(5, magnitude / 2), 9, -9, 11, -11, 5, -5];
   else steps = [2, -2, 1, -1, 10, -10, 3, -3, 5, -5];
   steps.forEach((diff) => {
     const next = value + diff;
-    if (value >= 0 && next < 0) return;
+    if (value >= 0 && next <= 0) return;
     if (decimals === 0 && !Number.isInteger(next)) return;
     add(formatNumber(next, decimals) + unit);
   });
@@ -164,8 +165,8 @@ function syntheticNumericChoices(answer) {
 }
 
 const KANA_SIMILAR = {
-  'し': 'ち', 'ち': 'し', 'つ': 'す', 'す': 'つ', 'ふ': 'う', 'う': 'ふ',
-  'じ': 'ぢ', 'ぢ': 'じ', 'ず': 'づ', 'づ': 'ず', 'お': 'を', 'を': 'お',
+  'し': 'ち', 'ち': 'し', 'つ': 'す', 'す': 'つ',
+  'じ': 'ぢ', 'ぢ': 'じ', 'ず': 'づ', 'づ': 'ず',
   'は': 'わ', 'わ': 'は',
   'か': 'が', 'が': 'か', 'き': 'ぎ', 'ぎ': 'き', 'く': 'ぐ', 'ぐ': 'く',
   'け': 'げ', 'げ': 'け', 'こ': 'ご', 'ご': 'こ', 'さ': 'ざ', 'ざ': 'さ',
@@ -197,6 +198,10 @@ function syntheticReadingChoices(answer) {
     const tsuIndex = chars.findIndex((ch, i) => i > 0 && /[かきくけこさしすせそたちつてとぱぴぷぺぽ]/.test(ch));
     if (tsuIndex > 0) add(text.slice(0, tsuIndex) + 'っ' + text.slice(tsuIndex), 7);
   }
+  chars.forEach((ch, index) => {
+    if (index > 0 && ch === 'う' && /[おこそとのほもよろごぞどぼぽ]/.test(chars[index - 1])) add(chars.filter((_, i) => i !== index).join(''), 9);
+    if (index > 0 && ch === 'い' && /[えけせてねへめれげぜでべぺ]/.test(chars[index - 1])) add(chars.filter((_, i) => i !== index).join(''), 9);
+  });
   if (text.endsWith('う')) add(text.slice(0, -1), 9);
   else if (/[おこそとのほもよろごぞどぼぽ]$/.test(text)) add(text + 'う', 8);
   if (text.endsWith('い')) add(text.slice(0, -1), 9);
@@ -218,7 +223,7 @@ function candidateScore(question, candidateQuestion, candidate) {
   if (candidateQuestion && candidateQuestion.cat && candidateQuestion.cat === question.cat) score += 46;
   if (answerKind(text) === answerKind(answer)) score += 30;
   const lengthDiff = Math.abs([...text].length - [...answer].length);
-  score += Math.max(0, 18 - lengthDiff * 3);
+  score += Math.max(0, 18 - lengthDiff * 3); if (lengthDiff >= 8) score -= (lengthDiff - 7) * 4;
   if (text[0] && text[0] === answer[0]) score += 5;
   if (text[text.length - 1] && text[text.length - 1] === answer[answer.length - 1]) score += 5;
   let suffix = 0;
@@ -237,7 +242,7 @@ function candidateScore(question, candidateQuestion, candidate) {
   const answerNumber = numericValue(answer);
   const candidateNumber = numericValue(text);
   if (answerNumber !== null && candidateNumber !== null) {
-    const ratio = Math.abs(candidateNumber - answerNumber) / Math.max(1, Math.abs(answerNumber));
+    const ratio = Math.abs(candidateNumber - answerNumber) / Math.max(0.01, Math.abs(answerNumber));
     score += Math.max(0, 24 - Math.abs(Math.log10(ratio + 0.01) + 0.4) * 10);
     const answerUnit = String(answer).replace(/^[+-]?[0-9.,/]+/, '');
     const candidateUnit = String(text).replace(/^[+-]?[0-9.,/]+/, '');
@@ -247,7 +252,7 @@ function candidateScore(question, candidateQuestion, candidate) {
   if (answerKind(answer) === 'english') {
     const answerWords = answer.trim().split(/\s+/).length;
     const candidateWords = text.trim().split(/\s+/).length;
-    score += Math.max(0, 16 - Math.abs(answerWords - candidateWords) * 5);
+    score += Math.max(0, 16 - Math.abs(answerWords - candidateWords) * 5); if (Math.abs(answerWords - candidateWords) >= 3) score -= 24;
     if (/[?.!]$/.test(answer) === /[?.!]$/.test(text)) score += 6;
   }
   return score;
@@ -260,8 +265,8 @@ function isUsableCandidate(question, candidateQuestion, candidate, used) {
   if (candidateQuestion && candidateQuestion.id && question.id && candidateQuestion.id === question.id) return false;
   const answerNumber = numericValue(question.answer);
   const candidateNumber = numericValue(candidate);
-  if (answerNumber !== null && candidateNumber !== null && Math.abs(answerNumber - candidateNumber) < 1e-9) return false;
-  if (answerKey.length >= 2 && candidateKey.length >= 2 && (answerKey.includes(candidateKey) || candidateKey.includes(answerKey))) return false;
+  if (!/^[0-9]+(?:、[0-9]+)+$/.test(String(question.answer).trim()) && answerNumber !== null && candidateNumber !== null && Math.abs(answerNumber - candidateNumber) < 1e-9) return false;
+  if (!/^[0-9]+(?:、[0-9]+)+$/.test(String(question.answer).trim()) && answerKind(question.answer) !== 'english' && answerKind(candidate) !== 'english' && answerKey.length >= 2 && candidateKey.length >= 2 && (answerKey.includes(candidateKey) || candidateKey.includes(answerKey))) return false;
   if (answerKind(question.answer) !== 'numeric' && answerKind(candidate) !== 'numeric') {
     for (let i = 0; i + 5 <= answerKey.length; i += 1) {
       if (candidateKey.includes(answerKey.slice(i, i + 5))) return false;
@@ -270,6 +275,8 @@ function isUsableCandidate(question, candidateQuestion, candidate, used) {
   const target = quotedTarget(question);
   if (target && candidateQuestion && quotedTarget(candidateQuestion) === target) return false;
   const symbolOnly = (value) => /^[^\p{L}\p{N}]+$/u.test(String(value).trim());
+  const unitOnly = (value) => /^(?:cm²|cm³|m²|m³|mm|cm|km|kg|mg|mL|L|dL|℃|％|%|g|kcal|cal)$/.test(String(value).trim());
+  if (unitOnly(candidate) && !unitOnly(question.answer)) return false;
   if (symbolOnly(candidate) && !symbolOnly(question.answer)) return false;
   if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(String(candidate)) && !/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(String(question.answer))) return false;
   return true;
@@ -361,6 +368,27 @@ function pickCandidates(question, pool, count) {
     if (picked.length >= count) return picked.slice(0, count);
   }
 
+  const directions = ['北', '南', '東', '西', '北東', '北西', '南東', '南西'];
+  if (directions.includes(String(question.answer).trim())) {
+    directions.filter((direction) => direction !== String(question.answer).trim())
+      .sort((a, b) => seededValue(String(question.id || question.question), b) - seededValue(String(question.id || question.question), a))
+      .forEach((candidate) => { if (picked.length < count) add(candidate); });
+    return picked.slice(0, count);
+  }
+
+  const listAnswer = String(question.answer).trim().match(/^[0-9]+(?:、[0-9]+)+$/);
+  if (listAnswer) {
+    const numbers = String(question.answer).trim().split('、').map(Number);
+    const variants = [
+      [...numbers.slice(0, -1), numbers[numbers.length - 1] + 1],
+      [0, ...numbers.slice(1)],
+      numbers.slice(0, -1),
+      [...numbers, numbers[numbers.length - 1] + 1]
+    ];
+    variants.forEach((variant) => { if (picked.length < count) add(variant.join('、')); });
+    return picked.slice(0, count);
+  }
+
   const yesNo = {
     'いえる': ['いえない', '場合による', 'どちらでもよい'],
     'いえない': ['いえる', '場合による', 'どちらでもよい'],
@@ -386,7 +414,7 @@ function pickCandidates(question, pool, count) {
 
   if (isReadingQuestion(question) && kind === 'hiragana') {
     syntheticReadingChoices(question.answer)
-      .forEach((candidate) => { if (picked.length < Math.min(count, 2)) add(candidate); });
+      .forEach((candidate) => { if (picked.length < Math.min(count, String(question.answer).length <= 2 ? 1 : 2)) add(candidate); });
   }
 
   const openEnded = /の一つは|ひとつは|例を|例は/.test(String(question.question || ''));
