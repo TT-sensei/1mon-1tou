@@ -1048,7 +1048,7 @@ const ROUND22_QUESTIONS = [
     "subject": "社会",
     "cat": "特産品と県",
     "type": "choice",
-    "question": "りんごの生産量が日本一の県は？",
+    "question": "りんごの代表的な産地として知られる県は？",
     "choices": [
       "長野県",
       "青森県",
@@ -1056,7 +1056,7 @@ const ROUND22_QUESTIONS = [
       "山形県"
     ],
     "answer": "青森県",
-    "explanation": "青森県はりんごの生産量が日本一だよ。"
+    "explanation": "青森県はりんごの代表的な産地として知られているよ。"
   },
   {
     "id": "g4-round22-social-067",
@@ -1064,7 +1064,7 @@ const ROUND22_QUESTIONS = [
     "subject": "社会",
     "cat": "特産品と県",
     "type": "choice",
-    "question": "さくらんぼの生産量が日本一の県は？",
+    "question": "さくらんぼの代表的な産地として知られる県は？",
     "choices": [
       "青森県",
       "秋田県",
@@ -1072,7 +1072,7 @@ const ROUND22_QUESTIONS = [
       "山形県"
     ],
     "answer": "山形県",
-    "explanation": "山形県はさくらんぼの生産量が日本一だよ。"
+    "explanation": "山形県はさくらんぼの代表的な産地として知られているよ。"
   },
   {
     "id": "g5-round22-social-068",
@@ -1080,7 +1080,7 @@ const ROUND22_QUESTIONS = [
     "subject": "社会",
     "cat": "特産品と県",
     "type": "choice",
-    "question": "ぶどうとももの生産量がどちらも日本一の県は？",
+    "question": "ぶどうとももの代表的な産地として知られる県は？",
     "choices": [
       "山梨県",
       "長野県",
@@ -1088,7 +1088,7 @@ const ROUND22_QUESTIONS = [
       "福島県"
     ],
     "answer": "山梨県",
-    "explanation": "山梨県はぶどうとももの生産量が日本一だよ。"
+    "explanation": "山梨県はぶどうとももの代表的な産地として知られているよ。"
   },
   {
     "id": "g4-round22-social-069",
@@ -1128,7 +1128,7 @@ const ROUND22_QUESTIONS = [
     "subject": "社会",
     "cat": "特産品と県",
     "type": "choice",
-    "question": "らっかせいの生産量が日本一の県は？",
+    "question": "らっかせいの代表的な産地として知られる県は？",
     "choices": [
       "千葉県",
       "茨城県",
@@ -1136,7 +1136,7 @@ const ROUND22_QUESTIONS = [
       "埼玉県"
     ],
     "answer": "千葉県",
-    "explanation": "千葉県はらっかせいの生産量が日本一だよ。"
+    "explanation": "千葉県はらっかせいの代表的な産地として知られているよ。"
   },
   {
     "id": "g5-round22-social-072",
@@ -1160,7 +1160,7 @@ const ROUND22_QUESTIONS = [
     "subject": "社会",
     "cat": "特産品と県",
     "type": "choice",
-    "question": "かき（牡蠣）の生産量が日本一の県は？",
+    "question": "かき（牡蠣）の代表的な産地として知られる県は？",
     "choices": [
       "宮城県",
       "広島県",
