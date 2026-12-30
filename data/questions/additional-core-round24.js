@@ -288,7 +288,7 @@ const ROUND24_QUESTIONS = [
       "右半分"
     ],
     "answer": "右半分",
-    "explanation": "上弦の月は、右半分が光って見えるよ。"
+    "explanation": "日本から南の空を見たとき、上弦の月は右半分が光って見えるよ。"
   },
   {
     "id": "g4-round24-science-019",
@@ -304,7 +304,7 @@ const ROUND24_QUESTIONS = [
       "右半分"
     ],
     "answer": "左半分",
-    "explanation": "下弦の月は、左半分が光って見えるよ。"
+    "explanation": "日本から南の空を見たとき、下弦の月は左半分が光って見えるよ。"
   },
   {
     "id": "g4-round24-science-020",

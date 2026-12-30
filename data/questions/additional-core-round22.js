@@ -1168,7 +1168,7 @@ const ROUND22_QUESTIONS = [
       "兵庫県"
     ],
     "answer": "広島県",
-    "explanation": "広島県はかきの生産量が日本一だよ。"
+    "explanation": "広島県はかき（牡蠣）の代表的な産地として知られているよ。"
   },
   {
     "id": "g4-round22-social-074",
