@@ -34,7 +34,7 @@ window.QUESTION_BANK_EXTRA['4-math'] = [
   { id: 'g4-math-type-002', grade: 4, subject: '算数', cat: '計算', type: 'choice', question: '3.6 + 1.8 は いくつ？', answer: '5.4', choices: ['5.5', '5.4', '4.5', '4.4'], hint: '小数点の 位置を そろえて たそう。', explanation: '3 + 1 = 4、0.6 + 0.8 = 1.4。4 + 1.4 = 5.4だよ。' },
   { id: 'g4-math-type-003', grade: 4, subject: '算数', cat: '計算', type: 'choice', question: '5.2 - 2.7 は いくつ？', answer: '2.5', choices: ['7.9', '5.2', '3.5', '2.5'], hint: '小数点の 位置を そろえて ひこう。', explanation: '52 - 27 = 25。もとの数は小数第一位までなので、答えは2.5だよ。' },
   { id: 'g4-math-type-004', grade: 4, subject: '算数', cat: '単位・量', type: 'choice', question: '1km250m は 何m？', answer: '1250', choices: ['1520', '2150', '350', '1250'], hint: '1kmは 1000m。1000mに 250mを たそう。', explanation: '1km = 1000m。1000m + 250m = 1250mだよ。' },
-  { id: 'g4-math-type-005', grade: 4, subject: '算数', cat: '図形', type: 'choice', question: 'たて8cm、横5cmの 長方形の 面積は 何cm²？ 数だけ 入力しよう。', answer: '40', choices: ['40', '35', '45', '26'], hint: '長方形の 面積は、たて × 横で 求められるよ。', explanation: '8 × 5 = 40。面積は 40cm²だよ。' },
+  { id: 'g4-math-type-005', grade: 4, subject: '算数', cat: '図形', type: 'choice', question: 'たて8cm、横5cmの 長方形の 面積は 何cm²？', answer: '40', choices: ['40', '35', '45', '26'], hint: '長方形の 面積は、たて × 横で 求められるよ。', explanation: '8 × 5 = 40。面積は 40cm²だよ。' },
   { id: 'g4-math-type-006', grade: 4, subject: '算数', cat: '図形', type: 'choice', question: '1辺が12cmの 正方形の まわりの長さは 何cm？', answer: '48', choices: ['36', '84', '144', '48'], hint: '正方形には 同じ長さの 辺が 4本あるよ。', explanation: '12 × 4 = 48。4本の辺を合わせると 48cmだよ。' }
 ];
 

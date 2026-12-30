@@ -1,5 +1,6 @@
 import { StorageManager, AnswerChecker } from 'https://tt-sensei.github.io/edu-components/index.js';
 import { renderCard, cardImage } from './card-render.js';
+import { ensureFourChoices } from './four-choice.js';
 import '../data/questions/all-grades.js';
 import '../data/questions/additional-math.js';
 import '../data/questions/additional-core.js';
@@ -409,8 +410,8 @@ async function loadQuestions(grade, subjectName) {
     const extra = window.QUESTION_BANK_EXTRA && Array.isArray(window.QUESTION_BANK_EXTRA[key])
       ? window.QUESTION_BANK_EXTRA[key]
       : [];
-    return (Array.isArray(bank) ? bank : []).concat(extra)
-      .map((q) => ({ ...q, grade: q.grade || grade, subject: q.subject || subjectName }));
+    return ensureFourChoices((Array.isArray(bank) ? bank : []).concat(extra)
+      .map((q) => ({ ...q, grade: q.grade || grade, subject: q.subject || subjectName })));
   };
   if (window.QUESTION_BANK && Array.isArray(window.QUESTION_BANK[key])) {
     return normalize(window.QUESTION_BANK[key]);
@@ -1650,7 +1651,7 @@ function renderResult(cleared) {
   $('#resultLearningNote').textContent = note;
 }
 
-function beginReviewRun() {
+async function beginReviewRun() {
   const now = Date.now();
   const due = Object.values(state.review)
     .filter((q) => reviewDueAt(q) <= now)
@@ -1660,7 +1661,12 @@ function beginReviewRun() {
     renderTraining();
     return;
   }
-  const questions = shuffle(due).slice(0, 8).map((q) => ({ ...q }));
+  const selected = shuffle(due).slice(0, 8);
+  const pools = await Promise.all(selected.map((q) => loadQuestions(q.grade || selectedGrade, q.subject || selectedSubject)));
+  const questions = selected.map((q, index) => {
+    const current = pools[index].find((item) => item.id && item.id === q.id);
+    return current ? { ...q, ...current } : ensureFourChoices([q, ...pools[index]])[0];
+  });
   lastConfig = { mode: 'review' };
   startRun('review', questions, questions[0].grade || selectedGrade, 'まちがい特訓');
 }
