@@ -744,7 +744,7 @@ const ROUND27_QUESTIONS = [
     "subject": "理科",
     "cat": "天気",
     "type": "choice",
-    "question": "雲量が0から8のときの天気は、ふつう何という？",
+    "question": "雲量が0から8のとき、天気の分類はどれ？",
     "choices": [
       "くもり",
       "雨",
@@ -912,7 +912,7 @@ const ROUND27_QUESTIONS = [
       "雪雲"
     ],
     "answer": "霜",
-    "explanation": "空気中の水蒸気が冷えてこおり、霜になるよ。"
+    "explanation": "空気中の水蒸気が、冷えた地面や草の表面に直接氷となって付いたものが霜だよ。"
   },
   {
     "id": "g4-round27-science-058",
