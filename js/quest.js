@@ -833,7 +833,11 @@ function drawQuestion() {
   $('#battleSubjectLabel').textContent = (q.grade || active.grade) + '年・' + (q.subject || active.subject);
   $('#questionNumber').textContent = String(active.index + 1).padStart(2, '0');
   $('#questionBadge').textContent = (q.grade || active.grade) + '年・' + (q.subject || active.subject);
-  $('#questionText').textContent = q.question;
+  const isReadingQuestion = /読み方|読みは|読むと|読みかた|音読み|訓読み/.test(q.question || '');
+  const questionText = $('#questionText');
+  questionText.textContent = q.question;
+  if (isReadingQuestion) questionText.dataset.noFurigana = '1';
+  else delete questionText.dataset.noFurigana;
   updateComboBadge();
   $('#runProgress').innerHTML = active.mode === 'quest'
     ? active.waves.map((_, index) => '<span class="progress-step' + (index < active.waveIndex || (index === active.waveIndex && active.enemyHp <= 0) ? ' done' : index === active.waveIndex ? ' current' : '') + '"></span>').join('')
@@ -841,6 +845,8 @@ function drawQuestion() {
   $('#feedbackPanel').hidden = true;
   $('#feedbackPanel').classList.remove('miss');
   const choices = $('#answerChoices');
+  if (isReadingQuestion) choices.dataset.noFurigana = '1';
+  else delete choices.dataset.noFurigana;
   choices.innerHTML = '';
   if (active.displayChoices.length) {
     active.displayChoices.forEach((choice, index) => {
@@ -908,6 +914,8 @@ function drawPreHint() {
   if (!active || active.mode !== 'quest' || active.locked) { box.hidden = true; return; }
   const card = cardFor(active.team[active.selectedCard]);
   if (card && card.skill === 'wise' && !active.handUsed.includes(card.id)) {
+    if (/読み方|読みは|読むと|読みかた|音読み|訓読み/.test(active.question.question || '')) box.dataset.noFurigana = '1';
+    else delete box.dataset.noFurigana;
     box.textContent = '✦ ' + card.name + 'の「さくせん」： ' + hintText(active.question);
     box.hidden = false;
   } else {

@@ -184,7 +184,7 @@
       acceptNode(n) {
         if (!n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
         const p = n.parentElement;
-        if (!p || p.closest("ruby, script, style, textarea, input, rt")) return NodeFilter.FILTER_REJECT;
+        if (!p || p.closest("ruby, script, style, textarea, input, rt, [data-no-furigana]")) return NodeFilter.FILTER_REJECT;
         return NodeFilter.FILTER_ACCEPT;
       }
     });
@@ -210,7 +210,7 @@
       applying = true;
       try {
         const on = document.body.dataset.furigana === "on";
-        roots().forEach((root) => { if (on) apply(root); else removeAll(root); });
+        roots().forEach((root) => { if (on) { root.querySelectorAll("[data-no-furigana]").forEach(removeAll); apply(root); } else removeAll(root); });
       } finally {
         applying = false;
       }
