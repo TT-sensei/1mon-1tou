@@ -33,6 +33,8 @@ function seededValue(seed, salt) {
 }
 
 export function normalizeChoiceKey(value) {
+  const raw = String(value ?? '').trim();
+  if (/^[^\p{L}\p{N}]{1,2}$/u.test(raw)) return raw;
   return String(value ?? '')
     .trim()
     .replace(/[０-９]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xfee0))
@@ -267,6 +269,9 @@ function isUsableCandidate(question, candidateQuestion, candidate, used) {
   }
   const target = quotedTarget(question);
   if (target && candidateQuestion && quotedTarget(candidateQuestion) === target) return false;
+  const symbolOnly = (value) => /^[^\p{L}\p{N}]+$/u.test(String(value).trim());
+  if (symbolOnly(candidate) && !symbolOnly(question.answer)) return false;
+  if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(String(candidate)) && !/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(String(question.answer))) return false;
   return true;
 }
 
@@ -297,6 +302,59 @@ function pickCandidates(question, pool, count) {
     return picked.slice(0, count);
   }
 
+  const binary = String(question.question || '').match(/([^？]{1,24})？([^？]{1,16})？$/);
+  if (binary) {
+    const sides = [binary[1].split('、').pop().trim(), binary[2].trim()];
+    const answerText = String(question.answer).trim();
+    if (sides.includes(answerText) || sides[0].endsWith(answerText)) {
+      const other = sides.find((side) => side !== answerText);
+      const extras = {
+        '前の日': ['後の日', '同じ日', 'どちらでもない'],
+        '後の日': ['前の日', '同じ日', 'どちらでもない'],
+        '大きく書く': ['小さく書く', '書かない', 'どちらでもよい'],
+        '小さく書く': ['大きく書く', '書かない', 'どちらでもよい'],
+        '同じ': ['ちがう', '場合による', '決まっていない'],
+        'ちがう': ['同じ', '場合による', '決まっていない']
+      };
+      (extras[answerText] || [other, 'どちらでもない', '場合による']).forEach(add);
+      return picked.slice(0, count);
+    }
+  }
+
+  const eitherPatterns = [
+    /(.+)・(.+?)のどちら/,
+    /(.+)と(.+?)のどちら/,
+    /(.+)と(.+?)では、.*どちら/
+  ];
+  for (const pattern of eitherPatterns) {
+    const either = String(question.question || '').match(pattern);
+    if (!either) continue;
+    const cleanOption = (value) => { const text = String(value).split(/[、。]/).pop().split('は').pop().trim(); return /[方側]$/.test(text) ? text.split('の').pop().trim() : text; };
+    const options = [cleanOption(either[1]), cleanOption(either[2])];
+    const answerText = String(question.answer).trim();
+    const matchedIndex = options.findIndex((option) => option === answerText || option.endsWith(answerText));
+    if (matchedIndex < 0) continue;
+    const other = options[1 - matchedIndex];
+    if (answerKind(answerText) !== 'numeric') {
+      add(other);
+      ['どちらでもない', '場合による'].forEach((candidate) => { if (picked.length < count) add(candidate); });
+      return picked.slice(0, count);
+    }
+    add(other);
+    break;
+  }
+
+  const symbolDistractors = {
+    '。': ['、', '？', '！'],
+    '、': ['。', '？', '！'],
+    '℃': ['％', 'cm', 'g'],
+    '％': ['℃', 'cm', 'g'],
+    '%': ['℃', 'cm', 'g']
+  };
+  if (symbolDistractors[String(question.answer).trim()]) {
+    symbolDistractors[String(question.answer).trim()].forEach(add);
+    return picked.slice(0, count);
+  }
   const listed = String(question.question || '').match(/どれ[？?]\s*([^？?]+)$/);
   if (listed) {
     listed[1].split(/[、,]/).map((item) => item.trim()).filter(Boolean).forEach(add);
