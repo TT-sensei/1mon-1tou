@@ -1,131 +1,1381 @@
-// 小学1年・算数｜4たく
+// 小学1年・算数｜4たく（2026-12-31 ひらがな中心に作り直し）
 window.QUESTION_BANK = window.QUESTION_BANK || {};
 window.QUESTION_BANK['1-math'] = [
-{id:'g1-math-001', cat:'計算',grade:1,subject:'算数',type:'choice',question:'2 と 3 を あわせると いくつ？',choices:['4','5','6','7'],answer:'5',hint:'2から 3つ かぞえてみよう。'},
-{id:'g1-math-002', cat:'計算',grade:1,subject:'算数',type:'choice',question:'「5」の よみかたは どれ？',choices:['さん','よん','ご','ろく'],answer:'ご',hint:'1、2、3、4、5 と かぞえてみよう。'},
-{id:'g1-math-003', cat:'計算',grade:1,subject:'算数',type:'choice',question:'7 より 1 おおきい かずは？',choices:['6','7','8','9'],answer:'8',hint:'7の つぎの かずだよ。'},
-{id:'g1-math-004', cat:'計算',grade:1,subject:'算数',type:'choice',question:'9 から 2 ひくと いくつ？',choices:['6','7','8','9'],answer:'7',hint:'9から 2つ もどってみよう。'},
-{id:'g1-math-005', cat:'計算',grade:1,subject:'算数',type:'choice',question:'3 と 4、どちらが おおきい？',choices:['3','4','おなじ','わからない'],answer:'4',hint:'かずを ならべて くらべよう。'},
-{id:'g1-math-006', cat:'計算',grade:1,subject:'算数',type:'choice',question:'10 は 8 より いくつ おおきい？',choices:['1','2','3','4'],answer:'2',hint:'8、9、10 と かぞえると いくつかな？'},
-{id:'g1-math-007', cat:'図形',grade:1,subject:'算数',type:'choice',question:'まるい かたちは どれ？',choices:['○','△','□','▭'],answer:'○',hint:'ころころ ころがりそうな かたちだよ。'},
-{id:'g1-math-008', cat:'計算',grade:1,subject:'算数',type:'choice',question:'1、2、3、4 の つぎは？',choices:['3','4','5','6'],answer:'5',hint:'かずを じゅんばんに かぞえてみよう。'},
-{id:'g1-math-009', cat:'計算',grade:1,subject:'算数',type:'choice',question:'6 と 2 を あわせると いくつ？',choices:['7','8','9','10'],answer:'8',hint:'6に 2を たしてみよう。'},
-{id:'g1-math-010', cat:'計算',grade:1,subject:'算数',type:'choice',question:'10 より 1 ちいさい かずは？',choices:['8','9','10','11'],answer:'9',hint:'10の まえの かずだよ。'},
-{id:'g1-math-011', cat:'計算',grade:1,subject:'算数',type:'choice',question:'1 と 4 を あわせると？',choices:['3','4','5','6'],answer:'5',hint:'1から 4つ すすんでみよう。'},
-{id:'g1-math-012', cat:'計算',grade:1,subject:'算数',type:'choice',question:'8 と 1 を あわせると？',choices:['7','8','9','10'],answer:'9',hint:'8の つぎを 1つ かぞえよう。'},
-{id:'g1-math-013', cat:'計算',grade:1,subject:'算数',type:'choice',question:'5 から 1 ひくと？',choices:['3','4','5','6'],answer:'4',hint:'5から 1つ もどろう。'},
-{id:'g1-math-014', cat:'計算',grade:1,subject:'算数',type:'choice',question:'7 から 3 ひくと？',choices:['3','4','5','6'],answer:'4',hint:'7、6、5、4 と かぞえよう。'},
-{id:'g1-math-015', cat:'計算',grade:1,subject:'算数',type:'choice',question:'4 と 4 は おなじ？',choices:['おなじ','4が おおきい','5が おおきい','くらべられない'],answer:'おなじ',hint:'どちらも 4 だよ。'},
-{id:'g1-math-016', cat:'計算',grade:1,subject:'算数',type:'choice',question:'2 と 6、ちいさい かずは？',choices:['2','6','おなじ','10'],answer:'2',hint:'すうじを ならべてみよう。'},
-{id:'g1-math-017', cat:'計算',grade:1,subject:'算数',type:'choice',question:'9 と 7、おおきい かずは？',choices:['7','8','9','おなじ'],answer:'9',hint:'9は 7より うしろの かずだよ。'},
-{id:'g1-math-018', cat:'計算',grade:1,subject:'算数',type:'choice',question:'2、4、6 の つぎは？',choices:['5','7','8','9'],answer:'8',hint:'2ずつ おおきく なっているよ。'},
-{id:'g1-math-019', cat:'計算',grade:1,subject:'算数',type:'choice',question:'10、9、8 の つぎは？',choices:['6','7','8','9'],answer:'7',hint:'1ずつ ちいさく なっているよ。'},
-{id:'g1-math-020', cat:'図形',grade:1,subject:'算数',type:'choice',question:'さんかくの かたちは どれ？',choices:['○','△','□','▭'],answer:'△',hint:'3つの へんが ある かたちだよ。'},
-{id:'g1-math-021', cat:'図形',grade:1,subject:'算数',type:'choice',question:'しかくの かたちは どれ？',choices:['○','△','□','☆'],answer:'□',hint:'4つの へんが ある かたちだよ。'},
-{id:'g1-math-022', cat:'計算',grade:1,subject:'算数',type:'choice',question:'3 と 3 を あわせると？',choices:['5','6','7','8'],answer:'6',hint:'3に 3を たしてみよう。'},
-{id:'g1-math-023', cat:'計算',grade:1,subject:'算数',type:'choice',question:'5 と 2 を あわせると？',choices:['6','7','8','9'],answer:'7',hint:'5から 2つ すすもう。'},
-{id:'g1-math-024', cat:'計算',grade:1,subject:'算数',type:'choice',question:'8 から 4 ひくと？',choices:['3','4','5','6'],answer:'4',hint:'8、7、6、5、4 と もどろう。'},
-{id:'g1-math-025', cat:'計算',grade:1,subject:'算数',type:'choice',question:'9 から 1 ひくと？',choices:['7','8','9','10'],answer:'8',hint:'9の まえの かずだよ。'},
-{id:'g1-math-026', cat:'計算',grade:1,subject:'算数',type:'choice',question:'6 より 1 おおきい かずは？',choices:['5','6','7','8'],answer:'7',hint:'6の つぎの かずだよ。'},
-{id:'g1-math-027', cat:'計算',grade:1,subject:'算数',type:'choice',question:'4 より 1 ちいさい かずは？',choices:['2','3','4','5'],answer:'3',hint:'4の まえの かずだよ。'},
-{id:'g1-math-028', cat:'計算',grade:1,subject:'算数',type:'choice',question:'10 と 5、どちらが おおきい？',choices:['5','10','おなじ','わからない'],answer:'10',hint:'10は 5より おおきい かずだよ。'},
-{id:'g1-math-029', cat:'計算',grade:1,subject:'算数',type:'choice',question:'「8」の よみかたは？',choices:['ろく','なな','はち','きゅう'],answer:'はち',hint:'6、7、8 と かぞえてみよう。'},
-{id:'g1-math-030', cat:'計算',grade:1,subject:'算数',type:'choice',question:'0 と 5、どちらが ちいさい？',choices:['0','5','おなじ','10'],answer:'0',hint:'0は ものが ないときの かずだよ。'},
-{id:'g1-math-n01', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'とけいの ながい はりが 12、みじかい はりが 5のときは なんじ？',choices:['2じ','5じ','12じ','5じはん'],answer:'5じ',hint:'みじかい はりが じかんを あらわすよ。'},
-{id:'g1-math-n02', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'とけいの みじかい はりが 9、ながい はりが 12のときは なんじ？',choices:['9じはん','12じ','9じ','6じ'],answer:'9じ',hint:'みじかい はりを よもう。'},
-{id:'g1-math-n03', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'えんぴつと けしごむでは、ふつう ながいのは どちら？',choices:['わからない','えんぴつ','けしごむ','おなじ'],answer:'えんぴつ',hint:'みのまわりの ものを おもいうかべよう。'},
-{id:'g1-math-n04', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'プールの みずと コップの みずでは、おおいのは どちら？',choices:['おなじ','プールの みず','コップの みず','わからない'],answer:'プールの みず',hint:'いれものの 大きさを くらべよう。'},
-{id:'g1-math-n05', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'ひるの 12じに たべる ごはんは？',choices:['おやつ','あさごはん','ばんごはん','ひるごはん'],answer:'ひるごはん',hint:'いちにちの じゅんばんを かんがえよう。'},
-{id:'g1-math-n06', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'あさ おきて、がっこうへ いく まえに たべるのは？',choices:['よるごはん','ひるごはん','あさごはん','ばんごはん'],answer:'あさごはん',hint:'あさの ごはんだよ。'},
-{id:'g1-math-n07', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'えんぴつ2本分の 長さと、えんぴつ3本分の 長さでは、どちらが 長い？',choices:['えんぴつ2本分','えんぴつ3本分','おなじ 長さ','くらべられない'],answer:'えんぴつ3本分',hint:'えんぴつが 1本分 ふえると、長さも ふえるよ。'},
-{id:'g1-math-n08', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'水が いちばん おおく はいるのは どれ？',choices:['バケツ','おふろ','コップ','スプーン'],answer:'おふろ',hint:'いれものの 大きさの じゅんだよ。'},
-{id:'g1-math-n09', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'とけいの ながい はりが 6、みじかい はりが 4を すこし すぎたときは？',choices:['4じ','6じ','6じはん','4じはん'],answer:'4じはん',hint:'ながい はりが 6のときは「はん」だよ。'},
-{id:'g1-math-n10', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'きょうの つぎの ひは？',choices:['あした','まいにち','おととい','きのう'],answer:'あした',hint:'ひの じゅんばんだよ。'},
-{id:'g1-math-n11', cat:'図形',grade:1,subject:'算数',type:'choice',question:'まんまるの かたちは どれ？',choices:['さんかく','しかく','まる','ながしかく'],answer:'まる',hint:'かどが ない かたちだよ。'},
-{id:'g1-math-n12', cat:'図形',grade:1,subject:'算数',type:'choice',question:'かどが 3つ ある かたちは？',choices:['まる','さんかく','ながしかく','しかく'],answer:'さんかく',hint:'かどの かずを かぞえよう。'},
-{id:'g1-math-n13', cat:'図形',grade:1,subject:'算数',type:'choice',question:'かどが 4つ ある かたちは？',choices:['ほし','しかく','まる','さんかく'],answer:'しかく',hint:'よんかくけいの かどは 4つだよ。'},
-{id:'g1-math-n14', cat:'図形',grade:1,subject:'算数',type:'choice',question:'タイヤの かたちは どれに ちかい？',choices:['まる','さんかく','ほし','しかく'],answer:'まる',hint:'ころころ ころがる かたちだよ。'},
-{id:'g1-math-n15', cat:'図形',grade:1,subject:'算数',type:'choice',question:'おにぎりの かたちは どれに ちかい？',choices:['まる','しかく','さんかく','ながしかく'],answer:'さんかく',hint:'おにぎりを おもいうかべよう。'},
-{id:'g1-math-n16', cat:'図形',grade:1,subject:'算数',type:'choice',question:'ノートの かたちは どれに ちかい？',choices:['ほし','さんかく','まる','ながしかく'],answer:'ながしかく',hint:'たてと よこが ある かたちだよ。'},
-{id:'g1-math-n17', cat:'図形',grade:1,subject:'算数',type:'choice',question:'つみきを 3つ かさねると、たかく なるのは どんな かさねかた？',choices:['2つだけ かさねる','バラバラに おく','よこに ならべる','まっすぐ 上に かさねる'],answer:'まっすぐ 上に かさねる',hint:'上に つむと たかくなるよ。'},
-{id:'g1-math-n18', cat:'図形',grade:1,subject:'算数',type:'choice',question:'たいらな ところが ない かたちは？',choices:['さんかく','ながしかく','まる','しかく'],answer:'まる',hint:'まるには たいらな めんが ないよ。'},
-{id:'g1-math-n19', cat:'図形',grade:1,subject:'算数',type:'choice',question:'しかくい かたちは どれ？',choices:['ボール','バナナ','ほん','りんご'],answer:'ほん',hint:'かどが 4つ あるよ。'},
-{id:'g1-math-n20', cat:'図形',grade:1,subject:'算数',type:'choice',question:'さんかくじょうぎの かたちは？',choices:['さんかく','しかく','まる','ながしかく'],answer:'さんかく',hint:'じょうぎの かたちだよ。'},
-{id:'g1-math-n21', cat:'計算',grade:1,subject:'算数',type:'choice',question:'5 と 5を あわせると いくつ？',choices:['10','9','11','8'],answer:'10',hint:'5が 2つで 10だよ。'},
-{id:'g1-math-n22', cat:'計算',grade:1,subject:'算数',type:'choice',question:'10から 3ひくと いくつ？',choices:['6','13','8','7'],answer:'7',hint:'10から かぞえて ひこう。'},
-{id:'g1-math-n23', cat:'計算',grade:1,subject:'算数',type:'choice',question:'3、6、9の つぎは？',choices:['12','13','10','11'],answer:'12',hint:'3ずつ ふえているよ。'},
-{id:'g1-math-n24', cat:'計算',grade:1,subject:'算数',type:'choice',question:'7 と 8、どちらが ちいさい？',choices:['わからない','8','おなじ','7'],answer:'7',hint:'かずの 大きさを くらべよう。'},
-{id:'g1-math-n25', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'とけいの みじかい はりが 2、ながい はりが 12のときは なんじ？',choices:['10じ','2じ','12じ','2じはん'],answer:'2じ',hint:'みじかい はりが じこくだよ。'},
-{id:'g1-math-n26', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'とけいの みじかい はりが 11、ながい はりが 12のときは？',choices:['11じはん','12じ','11じ','1じ'],answer:'11じ',hint:'はりの ばしょを よく みよう。'},
-{id:'g1-math-n27', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'とけいの みじかい はりが 8を すこし すぎ、ながい はりが 6のときは？',choices:['6じはん','8じはん','6じ','8じ'],answer:'8じはん',hint:'ながい はりが 6のときは「はん」だよ。'},
-{id:'g1-math-n28', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'クーピーと マーカーでは、ふつう ながいのは どちら？',choices:['おなじ','マーカー','クーピー','わからない'],answer:'マーカー',hint:'ぶんぼうぐを おもいうかべよう。'},
-{id:'g1-math-n29', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'やかんの みずと ペットボトルの みずでは、おおいのは どちら？',choices:['わからない','ペットボトルの みず','おなじ','やかんの みず'],answer:'やかんの みず',hint:'いれものの 大きさを くらべよう。'},
-{id:'g1-math-n30', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'よる ねる まえに たべる ごはんは？',choices:['おやつ','あさごはん','ばんごはん','ひるごはん'],answer:'ばんごはん',hint:'いちにちの おわりの ごはんだよ。'},
-{id:'g1-math-n31', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'あしたの つぎは なんと いう？',choices:['おととい','きのう','あさって','せんじつ'],answer:'あさって',hint:'ひの 名まえの じゅんだよ。'},
-{id:'g1-math-n32', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'1ばん 重いのは どれ？',choices:['ねずみ','ぞう','いぬ','ねこ'],answer:'ぞう',hint:'どうぶつの 大きさを かんがえよう。'},
-{id:'g1-math-n33', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'水が いちばん すくないのは どれ？',choices:['バケツ','コップ','おふろ','スプーン'],answer:'スプーン',hint:'いれものの 大きさの じゅんだよ。'},
-{id:'g1-math-n34', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'がっこうに いる じかんが ながいのは どちら？',choices:['ひる','おなじ','ゆうがた だけ','あさ だけ'],answer:'ひる',hint:'ひるは じゅぎょうが あるよ。'},
-{id:'g1-math-n35', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'えんぴつ 2本を つなげた ながさと、1本では、ながいのは？',choices:['1本','おなじ','2本 つなげたほう','わからない'],answer:'2本 つなげたほう',hint:'つなげると ながくなるよ。'},
-{id:'g1-math-n36', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'おかねで 1ばん 大きい 金がくは どれ？',choices:['10えん','1000えん','1えん','100えん'],answer:'1000えん',hint:'おかねの じゅんを おもいだそう。'},
-{id:'g1-math-n37', cat:'単位・量',grade:1,subject:'算数',type:'choice',question:'きのうの まえの ひは？',choices:['まいにち','おととい','あさって','あした'],answer:'おととい',hint:'ひの じゅんばんだよ。'},
-{id:'g1-math-n38', cat:'図形',grade:1,subject:'算数',type:'choice',question:'しかくの かどは いくつ？',choices:['4つ','3つ','0','5つ'],answer:'4つ',hint:'かどを かぞえて みよう。'},
-{id:'g1-math-n39', cat:'図形',grade:1,subject:'算数',type:'choice',question:'さんかくの へんは なんぼん？',choices:['4ぼん','2ぼん','3ぼん','5ぼん'],answer:'3ぼん',hint:'「さん」の かずだよ。'},
-{id:'g1-math-n40', cat:'図形',grade:1,subject:'算数',type:'choice',question:'まるを はんぶんに きると、かたちは どうなる？',choices:['ほし','しかく','さんかく','はんえん'],answer:'はんえん',hint:'まるの はんぶんだよ。'},
-{id:'g1-math-n41', cat:'図形',grade:1,subject:'算数',type:'choice',question:'つぎの うち、ころがりやすい かたちは？',choices:['ながしかく','さんかく','しかく','まる'],answer:'まる',hint:'まるは ころころ ころがるよ。'},
-{id:'g1-math-n42', cat:'図形',grade:1,subject:'算数',type:'choice',question:'どらやきの かたちは どれに ちかい？',choices:['ほし','ながしかく','まる','さんかく'],answer:'まる',hint:'まるい おかしだよ。'},
-{id:'g1-math-n43', cat:'図形',grade:1,subject:'算数',type:'choice',question:'テレビの がめんの かたちは どれに ちかい？',choices:['まる','ほし','ながしかく','さんかく'],answer:'ながしかく',hint:'よこに ながい 四角だよ。'},
-{id:'g1-math-n44', cat:'図形',grade:1,subject:'算数',type:'choice',question:'つみきで たてた とうは、どんな かさねかたを すると たかく なる？',choices:['上に まっすぐ つむ','ねかせて おく','よこに 広げる','2つに わける'],answer:'上に まっすぐ つむ',hint:'上に つむと たかくなるよ。'},
-{id:'g1-math-n45', cat:'図形',grade:1,subject:'算数',type:'choice',question:'はんかちを たたむと どんな かたちに なりやすい？',choices:['しかく','まる','さんかく だけ','ほし'],answer:'しかく',hint:'四角く たためるよ。'},
-{id:'g1-math-n46', cat:'図形',grade:1,subject:'算数',type:'choice',question:'風船の かたちは どれに ちかい？',choices:['さんかく','ながしかく','しかく','まる'],answer:'まる',hint:'ふくらんだ 風船は まるいね。'},
-{id:'g1-math-n47', cat:'図形',grade:1,subject:'算数',type:'choice',question:'クレヨンの 箱の かたちは どれに ちかい？',choices:['ながしかく','ほし','まる','さんかく'],answer:'ながしかく',hint:'箱の かたちを おもいうかべよう。'},
-{id:'g1-math-n48', cat:'図形',grade:1,subject:'算数',type:'choice',question:'ビー玉の かたちは？',choices:['ほし','しかく','さんかく','まる（たま）'],answer:'まる（たま）',hint:'ころがる たまだよ。'}
+  {
+    "id": "g1-math-001",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "2と3をあわせると いくつ？",
+    "choices": [
+      "5",
+      "3",
+      "4",
+      "7"
+    ],
+    "answer": "5",
+    "explanation": "2から3つすすむと5だよ。",
+    "hint": "2のつぎからかぞえよう。"
+  },
+  {
+    "id": "g1-math-002",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "「5」のよみかたはどれ？",
+    "choices": [
+      "よん",
+      "ろく",
+      "ご",
+      "さん"
+    ],
+    "answer": "ご",
+    "explanation": "5は「ご」とよむよ。",
+    "hint": "1からじゅんにいってみよう。"
+  },
+  {
+    "id": "g1-math-003",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "7より1おおきいかずは？",
+    "choices": [
+      "8",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": "8",
+    "explanation": "7のつぎのかずは8だよ。",
+    "hint": "7のつぎをかんがえよう。"
+  },
+  {
+    "id": "g1-math-004",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "9から2ひくと いくつ？",
+    "choices": [
+      "9",
+      "7",
+      "11",
+      "6"
+    ],
+    "answer": "7",
+    "explanation": "9から2つもどると7だよ。",
+    "hint": "9からもどってかぞえよう。"
+  },
+  {
+    "id": "g1-math-005",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "3と4、どちらがおおきい？",
+    "choices": [
+      "0",
+      "3",
+      "4",
+      "おなじ"
+    ],
+    "answer": "4",
+    "explanation": "4は3より1おおきいよ。",
+    "hint": "かずのじゅんばんをおもいだそう。"
+  },
+  {
+    "id": "g1-math-006",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "10は8より いくつおおきい？",
+    "choices": [
+      "18",
+      "4",
+      "1",
+      "2"
+    ],
+    "answer": "2",
+    "explanation": "8に2をたすと10になるよ。",
+    "hint": "8から10までかぞえよう。"
+  },
+  {
+    "id": "g1-math-007",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "まるいかたちはどれ？",
+    "choices": [
+      "○",
+      "▭",
+      "△",
+      "□"
+    ],
+    "answer": "○",
+    "explanation": "○はかどがないまるいかたちだよ。",
+    "hint": "ころころころがるかたちだよ。"
+  },
+  {
+    "id": "g1-math-008",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "1、2、3、4のつぎは？",
+    "choices": [
+      "5",
+      "3",
+      "10",
+      "6"
+    ],
+    "answer": "5",
+    "explanation": "4のつぎのかずは5だよ。",
+    "hint": "じゅんばんにかぞえよう。"
+  },
+  {
+    "id": "g1-math-009",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "6と2をあわせると いくつ？",
+    "choices": [
+      "10",
+      "8",
+      "7",
+      "4"
+    ],
+    "answer": "8",
+    "explanation": "6から2つすすむと8だよ。",
+    "hint": "6のつぎからかぞえよう。"
+  },
+  {
+    "id": "g1-math-010",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "10より1ちいさいかずは？",
+    "choices": [
+      "1",
+      "9",
+      "11",
+      "8"
+    ],
+    "answer": "9",
+    "explanation": "10のまえのかずは9だよ。",
+    "hint": "10のまえをかんがえよう。"
+  },
+  {
+    "id": "g1-math-011",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "1と4をあわせると いくつ？",
+    "choices": [
+      "14",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": "5",
+    "explanation": "1に4をたすと5だよ。",
+    "hint": "ゆびでかぞえてみよう。"
+  },
+  {
+    "id": "g1-math-012",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "8と1をあわせると いくつ？",
+    "choices": [
+      "18",
+      "9",
+      "7",
+      "10"
+    ],
+    "answer": "9",
+    "explanation": "8のつぎのかずは9だよ。",
+    "hint": "8から1つすすもう。"
+  },
+  {
+    "id": "g1-math-013",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "5から1ひくと いくつ？",
+    "choices": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "answer": "4",
+    "explanation": "5から1つもどると4だよ。",
+    "hint": "5のまえのかずだよ。"
+  },
+  {
+    "id": "g1-math-014",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "7から3ひくと いくつ？",
+    "choices": [
+      "4",
+      "10",
+      "5",
+      "3"
+    ],
+    "answer": "4",
+    "explanation": "7から3つもどると4だよ。",
+    "hint": "7からもどってかぞえよう。"
+  },
+  {
+    "id": "g1-math-015",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "4と4はおなじかな？",
+    "choices": [
+      "みぎがおおきい",
+      "おなじ",
+      "ひだりがおおきい",
+      "わからない"
+    ],
+    "answer": "おなじ",
+    "explanation": "どちらも4で、おなじだよ。",
+    "hint": "りょうほうのかずをみよう。"
+  },
+  {
+    "id": "g1-math-016",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "2と6、ちいさいかずは？",
+    "choices": [
+      "6",
+      "おなじ",
+      "8",
+      "2"
+    ],
+    "answer": "2",
+    "explanation": "2は6よりまえのかずでちいさいよ。",
+    "hint": "かずのじゅんばんをみよう。"
+  },
+  {
+    "id": "g1-math-017",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "9と7、おおきいかずは？",
+    "choices": [
+      "7",
+      "9",
+      "おなじ",
+      "16"
+    ],
+    "answer": "9",
+    "explanation": "9は7よりあとのかずでおおきいよ。",
+    "hint": "どちらがあとのかずかな。"
+  },
+  {
+    "id": "g1-math-018",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "2、4、6のつぎは？",
+    "choices": [
+      "7",
+      "10",
+      "8",
+      "5"
+    ],
+    "answer": "8",
+    "explanation": "2ずつふえるよ。6に2をたすと8だよ。",
+    "hint": "いくつずつふえているかな。"
+  },
+  {
+    "id": "g1-math-019",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "10、9、8のつぎは？",
+    "choices": [
+      "7",
+      "9",
+      "6",
+      "11"
+    ],
+    "answer": "7",
+    "explanation": "1ずつへるよ。8のまえは7だよ。",
+    "hint": "いくつずつへっているかな。"
+  },
+  {
+    "id": "g1-math-020",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "さんかくのかたちはどれ？",
+    "choices": [
+      "△",
+      "□",
+      "○",
+      "▭"
+    ],
+    "answer": "△",
+    "explanation": "△はへんが3つのさんかくだよ。",
+    "hint": "へんのかずをかぞえよう。"
+  },
+  {
+    "id": "g1-math-021",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "しかくのかたちはどれ？",
+    "choices": [
+      "☆",
+      "△",
+      "□",
+      "○"
+    ],
+    "answer": "□",
+    "explanation": "□はへんが4つのしかくだよ。",
+    "hint": "へんのかずをかぞえよう。"
+  },
+  {
+    "id": "g1-math-022",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "3と3をあわせると いくつ？",
+    "choices": [
+      "9",
+      "7",
+      "6",
+      "5"
+    ],
+    "answer": "6",
+    "explanation": "3に3をたすと6だよ。",
+    "hint": "3から3つすすもう。"
+  },
+  {
+    "id": "g1-math-023",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "5と2をあわせると いくつ？",
+    "choices": [
+      "9",
+      "7",
+      "6",
+      "3"
+    ],
+    "answer": "7",
+    "explanation": "5から2つすすむと7だよ。",
+    "hint": "5のつぎからかぞえよう。"
+  },
+  {
+    "id": "g1-math-024",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "8から4ひくと いくつ？",
+    "choices": [
+      "3",
+      "6",
+      "12",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "8から4つもどると4だよ。",
+    "hint": "8からもどってかぞえよう。"
+  },
+  {
+    "id": "g1-math-025",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "9から1ひくと いくつ？",
+    "choices": [
+      "8",
+      "10",
+      "7",
+      "1"
+    ],
+    "answer": "8",
+    "explanation": "9から1つもどると8だよ。",
+    "hint": "9のまえのかずだよ。"
+  },
+  {
+    "id": "g1-math-026",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "6より1おおきいかずは？",
+    "choices": [
+      "5",
+      "16",
+      "8",
+      "7"
+    ],
+    "answer": "7",
+    "explanation": "6のつぎのかずは7だよ。",
+    "hint": "6のつぎをかんがえよう。"
+  },
+  {
+    "id": "g1-math-027",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "4より1ちいさいかずは？",
+    "choices": [
+      "14",
+      "2",
+      "5",
+      "3"
+    ],
+    "answer": "3",
+    "explanation": "4のまえのかずは3だよ。",
+    "hint": "4のまえをかんがえよう。"
+  },
+  {
+    "id": "g1-math-028",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "10と5、どちらがおおきい？",
+    "choices": [
+      "5",
+      "15",
+      "おなじ",
+      "10"
+    ],
+    "answer": "10",
+    "explanation": "10は5よりおおきいかずだよ。",
+    "hint": "10と5をくらべよう。"
+  },
+  {
+    "id": "g1-math-029",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "「8」のよみかたはどれ？",
+    "choices": [
+      "はち",
+      "きゅう",
+      "なな",
+      "ろく"
+    ],
+    "answer": "はち",
+    "explanation": "8は「はち」とよむよ。",
+    "hint": "6、7、8とすすんでみよう。"
+  },
+  {
+    "id": "g1-math-030",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "0と5、どちらがちいさい？",
+    "choices": [
+      "おなじ",
+      "0",
+      "10",
+      "5"
+    ],
+    "answer": "0",
+    "explanation": "0はなにもないかずで、5よりちいさいよ。",
+    "hint": "0はどんなかずかな。"
+  },
+  {
+    "id": "g1-math-n01",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "とけい",
+    "type": "choice",
+    "question": "みじかいはりが5、ながいはりが12。なんじ？",
+    "choices": [
+      "5じ",
+      "12じ",
+      "5じはん",
+      "2じ"
+    ],
+    "answer": "5じ",
+    "explanation": "ながいはりが12で、みじかいはりが5。5じだよ。",
+    "hint": "みじかいはりをみよう。"
+  },
+  {
+    "id": "g1-math-n02",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "とけい",
+    "type": "choice",
+    "question": "みじかいはりが9、ながいはりが12。なんじ？",
+    "choices": [
+      "9じ",
+      "9じはん",
+      "6じ",
+      "12じ"
+    ],
+    "answer": "9じ",
+    "explanation": "ながいはりが12で、みじかいはりが9。9じだよ。",
+    "hint": "みじかいはりがじかんだよ。"
+  },
+  {
+    "id": "g1-math-n03",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ながさ",
+    "type": "choice",
+    "question": "えんぴつとけしごむ、ながいのは？",
+    "choices": [
+      "えんぴつ",
+      "けしごむ",
+      "わからない",
+      "おなじ"
+    ],
+    "answer": "えんぴつ",
+    "explanation": "えんぴつのほうがけしごむよりながいよ。",
+    "hint": "つかうときのながさをおもいだそう。"
+  },
+  {
+    "id": "g1-math-n04",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かさ",
+    "type": "choice",
+    "question": "ぷーるとこっぷ、みずがおおいのは？",
+    "choices": [
+      "わからない",
+      "ぷーるのみず",
+      "おなじ",
+      "こっぷのみず"
+    ],
+    "answer": "ぷーるのみず",
+    "explanation": "ぷーるのほうがこっぷよりずっとおおきいよ。",
+    "hint": "いれもののおおきさをくらべよう。"
+  },
+  {
+    "id": "g1-math-n05",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "なんばんめ",
+    "type": "choice",
+    "question": "まえから3ばんめのつぎは、なんばんめ？",
+    "choices": [
+      "2ばんめ",
+      "4ばんめ",
+      "5ばんめ",
+      "7ばんめ"
+    ],
+    "answer": "4ばんめ",
+    "explanation": "3ばんめのつぎは4ばんめだよ。",
+    "hint": "3のつぎのかずだよ。"
+  },
+  {
+    "id": "g1-math-n06",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "40より10おおきいかずは？",
+    "choices": [
+      "60",
+      "41",
+      "30",
+      "50"
+    ],
+    "answer": "50",
+    "explanation": "40に10をたすと50だよ。",
+    "hint": "10、20、30とかぞえよう。"
+  },
+  {
+    "id": "g1-math-n07",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ながさ",
+    "type": "choice",
+    "question": "えんぴつ2ほんぶんと3ほんぶん、ながいのは？",
+    "choices": [
+      "3ほんぶん",
+      "わからない",
+      "おなじ",
+      "2ほんぶん"
+    ],
+    "answer": "3ほんぶん",
+    "explanation": "3ほんぶんのほうが1ほんぶんながいよ。",
+    "hint": "ほんのかずをくらべよう。"
+  },
+  {
+    "id": "g1-math-n08",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かさ",
+    "type": "choice",
+    "question": "みずがいちばんおおくはいるのは？",
+    "choices": [
+      "ばけつ",
+      "おふろ",
+      "すぷーん",
+      "こっぷ"
+    ],
+    "answer": "おふろ",
+    "explanation": "おふろがいちばんおおきいいれものだよ。",
+    "hint": "いれもののおおきさをくらべよう。"
+  },
+  {
+    "id": "g1-math-n09",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "とけい",
+    "type": "choice",
+    "question": "みじかいはりが4をすぎ、ながいはりが6。なんじ？",
+    "choices": [
+      "4じ",
+      "6じはん",
+      "6じ",
+      "4じはん"
+    ],
+    "answer": "4じはん",
+    "explanation": "ながいはりが6のときは「はん」。4じはんだよ。",
+    "hint": "ながいはりが6だよ。"
+  },
+  {
+    "id": "g1-math-n10",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "10、20、30のつぎは？",
+    "choices": [
+      "31",
+      "40",
+      "50",
+      "13"
+    ],
+    "answer": "40",
+    "explanation": "10ずつふえるよ。30に10をたすと40だよ。",
+    "hint": "いくつずつふえているかな。"
+  },
+  {
+    "id": "g1-math-n11",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "まんまるのかたちはどれ？",
+    "choices": [
+      "まる",
+      "ながしかく",
+      "さんかく",
+      "しかく"
+    ],
+    "answer": "まる",
+    "explanation": "かどがないまんまるは、まるだよ。",
+    "hint": "かどがあるかみよう。"
+  },
+  {
+    "id": "g1-math-n12",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "かどが3つあるかたちは？",
+    "choices": [
+      "ながしかく",
+      "さんかく",
+      "しかく",
+      "まる"
+    ],
+    "answer": "さんかく",
+    "explanation": "さんかくにはかどが3つあるよ。",
+    "hint": "かどのかずをかぞえよう。"
+  },
+  {
+    "id": "g1-math-n13",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "かどが4つあるかたちは？",
+    "choices": [
+      "ほし",
+      "しかく",
+      "まる",
+      "さんかく"
+    ],
+    "answer": "しかく",
+    "explanation": "しかくにはかどが4つあるよ。",
+    "hint": "かどのかずをかぞえよう。"
+  },
+  {
+    "id": "g1-math-n14",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "たいやのかたちはどれにちかい？",
+    "choices": [
+      "しかく",
+      "さんかく",
+      "まる",
+      "ほし"
+    ],
+    "answer": "まる",
+    "explanation": "たいやはまるいかたちだよ。",
+    "hint": "ころがるかたちをおもいだそう。"
+  },
+  {
+    "id": "g1-math-n15",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "おにぎりのかたちはどれにちかい？",
+    "choices": [
+      "しかく",
+      "まる",
+      "ながしかく",
+      "さんかく"
+    ],
+    "answer": "さんかく",
+    "explanation": "おにぎりはさんかくにちかいよ。",
+    "hint": "おにぎりのかたちをおもいだそう。"
+  },
+  {
+    "id": "g1-math-n16",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "のーとのかたちはどれにちかい？",
+    "choices": [
+      "さんかく",
+      "まる",
+      "ながしかく",
+      "ほし"
+    ],
+    "answer": "ながしかく",
+    "explanation": "のーとはたてとよこがあるながしかくだよ。",
+    "hint": "のーとのかたちをおもいだそう。"
+  },
+  {
+    "id": "g1-math-n17",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "つみき3つをたかくするには？",
+    "choices": [
+      "2つだけかさねる",
+      "ばらばらにおく",
+      "まっすぐうえにかさねる",
+      "よこにならべる"
+    ],
+    "answer": "まっすぐうえにかさねる",
+    "explanation": "うえにまっすぐかさねるとたかくなるよ。",
+    "hint": "うえにつむとどうなるかな。"
+  },
+  {
+    "id": "g1-math-n18",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "たいらなところがないかたちは？",
+    "choices": [
+      "さんかく",
+      "しかく",
+      "ながしかく",
+      "まる"
+    ],
+    "answer": "まる",
+    "explanation": "まるにはたいらなめんがないよ。",
+    "hint": "たいらなところがあるかみよう。"
+  },
+  {
+    "id": "g1-math-n19",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "しかくいかたちはどれ？",
+    "choices": [
+      "ほん",
+      "りんご",
+      "ばなな",
+      "ぼーる"
+    ],
+    "answer": "ほん",
+    "explanation": "ほんにはかどが4つあるよ。",
+    "hint": "かどがあるものをさがそう。"
+  },
+  {
+    "id": "g1-math-n20",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "さんかくじょうぎのかたちは？",
+    "choices": [
+      "まる",
+      "ながしかく",
+      "さんかく",
+      "しかく"
+    ],
+    "answer": "さんかく",
+    "explanation": "さんかくじょうぎはさんかくのかたちだよ。",
+    "hint": "じょうぎのかたちをおもいだそう。"
+  },
+  {
+    "id": "g1-math-n21",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "5と5をあわせると いくつ？",
+    "choices": [
+      "9",
+      "10",
+      "55",
+      "12"
+    ],
+    "answer": "10",
+    "explanation": "5に5をたすと10だよ。",
+    "hint": "5が2つでいくつかな。"
+  },
+  {
+    "id": "g1-math-n22",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "10から3ひくと いくつ？",
+    "choices": [
+      "13",
+      "7",
+      "8",
+      "6"
+    ],
+    "answer": "7",
+    "explanation": "10から3つもどると7だよ。",
+    "hint": "10からもどってかぞえよう。"
+  },
+  {
+    "id": "g1-math-n23",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "3、6、9のつぎは？",
+    "choices": [
+      "15",
+      "12",
+      "10",
+      "11"
+    ],
+    "answer": "12",
+    "explanation": "3ずつふえるよ。9に3をたすと12だよ。",
+    "hint": "いくつずつふえているかな。"
+  },
+  {
+    "id": "g1-math-n24",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "7と8、どちらがちいさい？",
+    "choices": [
+      "わからない",
+      "8",
+      "おなじ",
+      "7"
+    ],
+    "answer": "7",
+    "explanation": "7は8のまえのかずでちいさいよ。",
+    "hint": "かずのじゅんばんをみよう。"
+  },
+  {
+    "id": "g1-math-n25",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "とけい",
+    "type": "choice",
+    "question": "みじかいはりが2、ながいはりが12。なんじ？",
+    "choices": [
+      "2じはん",
+      "2じ",
+      "10じ",
+      "12じ"
+    ],
+    "answer": "2じ",
+    "explanation": "ながいはりが12で、みじかいはりが2。2じだよ。",
+    "hint": "みじかいはりをみよう。"
+  },
+  {
+    "id": "g1-math-n26",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "とけい",
+    "type": "choice",
+    "question": "みじかいはりが11、ながいはりが12。なんじ？",
+    "choices": [
+      "12じ",
+      "1じ",
+      "11じ",
+      "11じはん"
+    ],
+    "answer": "11じ",
+    "explanation": "ながいはりが12で、みじかいはりが11。11じだよ。",
+    "hint": "みじかいはりがじかんだよ。"
+  },
+  {
+    "id": "g1-math-n27",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "とけい",
+    "type": "choice",
+    "question": "みじかいはりが8をすぎ、ながいはりが6。なんじ？",
+    "choices": [
+      "8じ",
+      "6じ",
+      "8じはん",
+      "6じはん"
+    ],
+    "answer": "8じはん",
+    "explanation": "ながいはりが6のときは「はん」。8じはんだよ。",
+    "hint": "ながいはりが6だよ。"
+  },
+  {
+    "id": "g1-math-n28",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ながさ",
+    "type": "choice",
+    "question": "あかいひも3つぶん、あおいひも5つぶん。ながいのは？",
+    "choices": [
+      "わからない",
+      "おなじ",
+      "あかいひも",
+      "あおいひも"
+    ],
+    "answer": "あおいひも",
+    "explanation": "5つぶんのあおいひものほうがながいよ。",
+    "hint": "つぶんのかずをくらべよう。"
+  },
+  {
+    "id": "g1-math-n29",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かさ",
+    "type": "choice",
+    "question": "こっぷ2はいぶんと4はいぶん、おおいのは？",
+    "choices": [
+      "おなじ",
+      "わからない",
+      "4はいぶん",
+      "2はいぶん"
+    ],
+    "answer": "4はいぶん",
+    "explanation": "4はいぶんのほうが2はいぶんよりおおいよ。",
+    "hint": "はいのかずをくらべよう。"
+  },
+  {
+    "id": "g1-math-n30",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "とけい",
+    "type": "choice",
+    "question": "みじかいはりが9をすぎ、ながいはりが6。なんじ？",
+    "choices": [
+      "9じはん",
+      "6じ",
+      "9じ",
+      "6じはん"
+    ],
+    "answer": "9じはん",
+    "explanation": "ながいはりが6のときは「はん」。9じはんだよ。",
+    "hint": "みじかいはりは9をすぎたよ。"
+  },
+  {
+    "id": "g1-math-n31",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "おかね",
+    "type": "choice",
+    "question": "10えんだま2まいでは、ぜんぶでなんえん？",
+    "choices": [
+      "20えん",
+      "2えん",
+      "30えん",
+      "12えん"
+    ],
+    "answer": "20えん",
+    "explanation": "10えんが2こで20えんだよ。",
+    "hint": "10、20とかぞえよう。"
+  },
+  {
+    "id": "g1-math-n32",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ながさ",
+    "type": "choice",
+    "question": "ぼうは4つぶん、ひもは6つぶん。ながいのは？",
+    "choices": [
+      "ひも",
+      "ぼう",
+      "わからない",
+      "おなじ"
+    ],
+    "answer": "ひも",
+    "explanation": "6つぶんのひものほうがながいよ。",
+    "hint": "つぶんのかずをくらべよう。"
+  },
+  {
+    "id": "g1-math-n33",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かさ",
+    "type": "choice",
+    "question": "みずがいちばんすくないのは？",
+    "choices": [
+      "ばけつ",
+      "おふろ",
+      "こっぷ",
+      "すぷーん"
+    ],
+    "answer": "すぷーん",
+    "explanation": "すぷーんがいちばんちいさいいれものだよ。",
+    "hint": "いれもののおおきさをくらべよう。"
+  },
+  {
+    "id": "g1-math-n34",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "とけい",
+    "type": "choice",
+    "question": "みじかいはりが12をすぎ、ながいはりが6。なんじ？",
+    "choices": [
+      "6じ",
+      "6じはん",
+      "12じ",
+      "12じはん"
+    ],
+    "answer": "12じはん",
+    "explanation": "ながいはりが6のときは「はん」。12じはんだよ。",
+    "hint": "みじかいはりは12をすぎたよ。"
+  },
+  {
+    "id": "g1-math-n35",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ながさ",
+    "type": "choice",
+    "question": "えんぴつ2ほんつなげたのと1ほん、ながいのは？",
+    "choices": [
+      "2ほんつなげたほう",
+      "おなじ",
+      "1ほん",
+      "わからない"
+    ],
+    "answer": "2ほんつなげたほう",
+    "explanation": "2ほんつなげると1ほんよりながくなるよ。",
+    "hint": "つなげるとどうなるかな。"
+  },
+  {
+    "id": "g1-math-n36",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "おかね",
+    "type": "choice",
+    "question": "いちばんおおきいおかねはどれ？",
+    "choices": [
+      "100えん",
+      "10えん",
+      "50えん",
+      "1えん"
+    ],
+    "answer": "100えん",
+    "explanation": "100えんが10えんや50えんよりおおきいよ。",
+    "hint": "かずのおおきさをくらべよう。"
+  },
+  {
+    "id": "g1-math-n37",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "りんご4ことみかん3こ。あわせてなんこ？",
+    "choices": [
+      "6こ",
+      "8こ",
+      "1こ",
+      "7こ"
+    ],
+    "answer": "7こ",
+    "explanation": "4＋3＝7。あわせて7こだよ。",
+    "hint": "りんごとみかんをあわせよう。"
+  },
+  {
+    "id": "g1-math-n38",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "しかくのかどはいくつ？",
+    "choices": [
+      "4つ",
+      "5つ",
+      "2つ",
+      "3つ"
+    ],
+    "answer": "4つ",
+    "explanation": "しかくのかどをかぞえると4つだよ。",
+    "hint": "かどをゆびでかぞえよう。"
+  },
+  {
+    "id": "g1-math-n39",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "さんかくのへんはなんぼん？",
+    "choices": [
+      "2ぼん",
+      "4ぼん",
+      "5ぼん",
+      "3ぼん"
+    ],
+    "answer": "3ぼん",
+    "explanation": "さんかくのへんをかぞえると3ぼんだよ。",
+    "hint": "へんをゆびでかぞえよう。"
+  },
+  {
+    "id": "g1-math-n40",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "まるをはんぶんにきると どんなかたち？",
+    "choices": [
+      "ほし",
+      "さんかく",
+      "しかく",
+      "はんぶんのまる"
+    ],
+    "answer": "はんぶんのまる",
+    "explanation": "まるをはんぶんにきると、はんぶんのまるになるよ。",
+    "hint": "まるのまんなかをきってみよう。"
+  },
+  {
+    "id": "g1-math-n41",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "ころがりやすいかたちはどれ？",
+    "choices": [
+      "ながしかく",
+      "しかく",
+      "さんかく",
+      "まる"
+    ],
+    "answer": "まる",
+    "explanation": "まるはかどがなくてころがりやすいよ。",
+    "hint": "かどがないかたちだよ。"
+  },
+  {
+    "id": "g1-math-n42",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "どらやきのかたちはどれにちかい？",
+    "choices": [
+      "ながしかく",
+      "まる",
+      "ほし",
+      "さんかく"
+    ],
+    "answer": "まる",
+    "explanation": "どらやきはまるいかたちだよ。",
+    "hint": "どらやきをおもいだそう。"
+  },
+  {
+    "id": "g1-math-n43",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "てれびのがめんのかたちは？",
+    "choices": [
+      "まる",
+      "ほし",
+      "ながしかく",
+      "さんかく"
+    ],
+    "answer": "ながしかく",
+    "explanation": "がめんはよこにながいながしかくだよ。",
+    "hint": "がめんのかたちをおもいだそう。"
+  },
+  {
+    "id": "g1-math-n44",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "つみきのとうをたかくするには？",
+    "choices": [
+      "2つにわける",
+      "よこにひろげる",
+      "ねかせておく",
+      "うえにまっすぐつむ"
+    ],
+    "answer": "うえにまっすぐつむ",
+    "explanation": "うえにまっすぐつむとたかくなるよ。",
+    "hint": "うえにつむとどうなるかな。"
+  },
+  {
+    "id": "g1-math-n45",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "はんかちをたたむと どんなかたち？",
+    "choices": [
+      "しかく",
+      "さんかくだけ",
+      "まる",
+      "ほし"
+    ],
+    "answer": "しかく",
+    "explanation": "はんかちはしかくにたためるよ。",
+    "hint": "はんかちをたたんでみよう。"
+  },
+  {
+    "id": "g1-math-n46",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "ふうせんのかたちはどれにちかい？",
+    "choices": [
+      "まる",
+      "しかく",
+      "さんかく",
+      "ながしかく"
+    ],
+    "answer": "まる",
+    "explanation": "ふくらんだふうせんはまるいよ。",
+    "hint": "ふうせんをおもいだそう。"
+  },
+  {
+    "id": "g1-math-n47",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "くれよんのはこのかたちは？",
+    "choices": [
+      "さんかく",
+      "ほし",
+      "ながしかく",
+      "まる"
+    ],
+    "answer": "ながしかく",
+    "explanation": "くれよんのはこはながしかくにちかいよ。",
+    "hint": "はこのかたちをおもいだそう。"
+  },
+  {
+    "id": "g1-math-n48",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かたち",
+    "type": "choice",
+    "question": "びーだまのかたちはどれ？",
+    "choices": [
+      "しかく",
+      "ほし",
+      "さんかく",
+      "たまのかたち"
+    ],
+    "answer": "たまのかたち",
+    "explanation": "びーだまはころがるたまのかたちだよ。",
+    "hint": "ころがるかたちをおもいだそう。"
+  },
+  {
+    "id": "g1-math-a01",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "7＋2は いくつ？",
+    "choices": [
+      "8",
+      "9",
+      "5",
+      "11"
+    ],
+    "answer": "9",
+    "explanation": "7から2つすすむと9だよ。",
+    "hint": "7のつぎからかぞえよう。"
+  },
+  {
+    "id": "g1-math-a02",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "10－4は いくつ？",
+    "choices": [
+      "14",
+      "8",
+      "5",
+      "6"
+    ],
+    "answer": "6",
+    "explanation": "10から4つもどると6だよ。",
+    "hint": "10からもどってかぞえよう。"
+  },
+  {
+    "id": "g1-math-a03",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "とけい",
+    "type": "choice",
+    "question": "みじかいはりが3、ながいはりが12。なんじ？",
+    "choices": [
+      "4じ",
+      "12じ",
+      "3じ",
+      "3じはん"
+    ],
+    "answer": "3じ",
+    "explanation": "ながいはりが12で、みじかいはりが3。3じだよ。",
+    "hint": "みじかいはりをみよう。"
+  }
 ];
-
-// 追加問題（2026-11-01 点検での拡充）
-window.QUESTION_BANK['1-math'] = window.QUESTION_BANK['1-math'].concat([
- {
-  "id": "g1-math-a01", "cat": "計算",
-  "grade": 1,
-  "subject": "算数",
-  "type": "choice",
-  "question": "7 ＋ 2 は？",
-  "choices": [
-   "9",
-   "8",
-   "10",
-   "7"
-  ],
-  "answer": "9",
-  "hint": "7から 2つ かぞえよう。"
- },
- {
-  "id": "g1-math-a02", "cat": "計算",
-  "grade": 1,
-  "subject": "算数",
-  "type": "choice",
-  "question": "10 － 4 は？",
-  "choices": [
-   "6",
-   "5",
-   "7",
-   "4"
-  ],
-  "answer": "6",
-  "hint": "10から 4つ とってみよう。"
- },
- {
-  "id": "g1-math-a03", "cat": "単位・量",
-  "grade": 1,
-  "subject": "算数",
-  "type": "choice",
-  "question": "とけいの みじかい はりが 3、ながい はりが 12 のときは なんじ？",
-  "choices": [
-   "3じ",
-   "12じ",
-   "4じ",
-   "3じはん"
-  ],
-  "answer": "3じ",
-  "hint": "みじかい はりが じかんを あらわすよ。"
- }
-]);
