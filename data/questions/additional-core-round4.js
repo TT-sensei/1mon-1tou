@@ -7,100 +7,170 @@ const ROUND4_QUESTIONS = [
     "grade": 1,
     "subject": "国語",
     "cat": "ことば",
-    "type": "text",
-    "question": "「はな」のように、ものの名前を表す言葉を何という？",
-    "answer": "ものの名前を表す言葉",
-    "explanation": "答えは「ものの名前を表す言葉」。ことばの基礎として、くり返し確かめよう。"
+    "type": "choice",
+    "question": "「りんご」は どんな もの？",
+    "choices": [
+      "いろ",
+      "たべもの",
+      "どうぶつ",
+      "のりもの"
+    ],
+    "answer": "たべもの",
+    "explanation": "りんごは たべるものだよ。",
+    "hint": "あまくて たべられるよ。"
   },
   {
     "id": "g1-round4-japanese-002",
     "grade": 1,
     "subject": "国語",
     "cat": "ことば",
-    "type": "text",
-    "question": "「赤い花」の「赤い」は、花のどんなことを表している？",
-    "answer": "色",
-    "explanation": "答えは「色」。ことばの基礎として、くり返し確かめよう。"
+    "type": "choice",
+    "question": "「あかい はな」の「あかい」は なにを あらわす？",
+    "choices": [
+      "あじ",
+      "おおきさ",
+      "いろ",
+      "おと"
+    ],
+    "answer": "いろ",
+    "explanation": "「あかい」は はなの いろを あらわすよ。",
+    "hint": "めで みえる ようすだよ。"
   },
   {
     "id": "g1-round4-math-003",
     "grade": 1,
     "subject": "算数",
-    "cat": "たし算",
-    "type": "text",
-    "question": "8＋5の答えは？",
-    "answer": "13",
-    "explanation": "答えは「13」。たし算の基礎として、くり返し確かめよう。"
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "8＋6は いくつ？",
+    "choices": [
+      "14",
+      "16",
+      "17",
+      "24"
+    ],
+    "answer": "14",
+    "explanation": "8に2をたすと10。のこりの4をたすと14だよ。",
+    "hint": "8にいくつたすと10になるかな。"
   },
   {
     "id": "g1-round4-math-004",
     "grade": 1,
     "subject": "算数",
-    "cat": "ひき算",
-    "type": "text",
-    "question": "14－6の答えは？",
-    "answer": "8",
-    "explanation": "答えは「8」。ひき算の基礎として、くり返し確かめよう。"
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "14－7は いくつ？",
+    "choices": [
+      "5",
+      "10",
+      "4",
+      "7"
+    ],
+    "answer": "7",
+    "explanation": "14から4をひくと10。さらに3をひくと7だよ。",
+    "hint": "まず14から4をひいて10にしよう。"
   },
   {
     "id": "g1-round4-math-005",
     "grade": 1,
     "subject": "算数",
     "cat": "かず",
-    "type": "text",
-    "question": "10より1大きい数は？",
+    "type": "choice",
+    "question": "10より1おおきいかずは？",
+    "choices": [
+      "8",
+      "11",
+      "20",
+      "14"
+    ],
     "answer": "11",
-    "explanation": "答えは「11」。かずの基礎として、くり返し確かめよう。"
+    "explanation": "10のつぎのかずは11だよ。",
+    "hint": "10から1つすすもう。"
   },
   {
     "id": "g1-round4-math-006",
     "grade": 1,
     "subject": "算数",
     "cat": "かず",
-    "type": "text",
-    "question": "一の位が7、十の位が2の数は？",
+    "type": "choice",
+    "question": "じゅうのくらいが2、いちのくらいが7のかずは？",
+    "choices": [
+      "72",
+      "27",
+      "17",
+      "24"
+    ],
     "answer": "27",
-    "explanation": "答えは「27」。かずの基礎として、くり返し確かめよう。"
+    "explanation": "10が2つと1が7つで27だよ。",
+    "hint": "じゅうのくらいからかんがえよう。"
   },
   {
     "id": "g1-round4-life-007",
     "grade": 1,
     "subject": "生活",
-    "cat": "季節",
-    "type": "text",
-    "question": "春に咲く花の一つは？",
-    "answer": "さくら",
-    "explanation": "答えは「さくら」。季節の基礎として、くり返し確かめよう。"
+    "cat": "きせつ",
+    "type": "choice",
+    "question": "はるに なく うぐいすの こえは どれ？",
+    "choices": [
+      "ワンワン",
+      "ニャーニャー",
+      "モーモー",
+      "ホーホケキョ"
+    ],
+    "answer": "ホーホケキョ",
+    "explanation": "うぐいすは はるに 「ホーホケキョ」と なくよ。",
+    "hint": "はるの とりの こえだよ。"
   },
   {
     "id": "g1-round4-life-008",
     "grade": 1,
     "subject": "生活",
-    "cat": "安全",
-    "type": "text",
-    "question": "道路を歩くとき、歩道がある場合はどこを歩く？",
-    "answer": "歩道",
-    "explanation": "答えは「歩道」。安全の基礎として、くり返し確かめよう。"
+    "cat": "あんぜん",
+    "type": "choice",
+    "question": "ほどうが ある みちでは、どこを あるく？",
+    "choices": [
+      "ほどう",
+      "しゃどう",
+      "みちの まんなか",
+      "せんろ"
+    ],
+    "answer": "ほどう",
+    "explanation": "ほどうは ひとが あるくための ところだよ。",
+    "hint": "くるまの とおらない ところだよ。"
   },
   {
     "id": "g1-round4-life-009",
     "grade": 1,
     "subject": "生活",
-    "cat": "生き物",
-    "type": "text",
-    "question": "アサガオの種をまいたあと、芽が出るために必要なものの一つは？",
-    "answer": "水",
-    "explanation": "答えは「水」。生き物の基礎として、くり返し確かめよう。"
+    "cat": "いきもの",
+    "type": "choice",
+    "question": "あさがおの めが でるのに ひつようなのは どれ？",
+    "choices": [
+      "はな",
+      "みず",
+      "はっぱ",
+      "ゆき"
+    ],
+    "answer": "みず",
+    "explanation": "たねは みずを もらうと めを だしやすく なるよ。",
+    "hint": "つちを しめらせるものだよ。"
   },
   {
     "id": "g1-round4-life-010",
     "grade": 1,
     "subject": "生活",
-    "cat": "学校生活",
-    "type": "text",
-    "question": "友達のものを借りるとき、先に何をする？",
-    "answer": "ことわりを言う",
-    "explanation": "答えは「ことわりを言う」。学校生活の基礎として、くり返し確かめよう。"
+    "cat": "がっこうとまち",
+    "type": "choice",
+    "question": "ともだちの ものを かりるとき、まず どうする？",
+    "choices": [
+      "だまって とる",
+      "かくす",
+      "かしてと ことわる",
+      "なげる"
+    ],
+    "answer": "かしてと ことわる",
+    "explanation": "ことわってから かりると、ともだちも あんしんするよ。",
+    "hint": "あいてに きいてから つかおう。"
   },
   {
     "id": "g2-round4-japanese-011",

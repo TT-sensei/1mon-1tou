@@ -6,101 +6,171 @@ const ROUND3_QUESTIONS = [
     "id": "g1-round3-japanese-001",
     "grade": 1,
     "subject": "国語",
-    "cat": "ことば",
-    "type": "text",
-    "question": "「あ・い・う・え・お」のように、一つ一つの音を表す文字を何という？",
-    "answer": "ひらがな",
-    "explanation": "答えは「ひらがな」。ことばの基礎として、くり返し確かめよう。"
+    "cat": "ひらがな",
+    "type": "choice",
+    "question": "つぎの うち、ひらがなは どれ？",
+    "choices": [
+      "ア",
+      "1",
+      "○",
+      "あ"
+    ],
+    "answer": "あ",
+    "explanation": "「あ」は ひらがなだよ。「ア」は かたかなだよ。",
+    "hint": "まるい かたちの もじを さがそう。"
   },
   {
     "id": "g1-round3-japanese-002",
     "grade": 1,
     "subject": "国語",
     "cat": "ことば",
-    "type": "text",
-    "question": "「ねこが ねる。」の文で、動きを表す言葉は？",
-    "answer": "ねる",
-    "explanation": "答えは「ねる」。ことばの基礎として、くり返し確かめよう。"
+    "type": "choice",
+    "question": "「いぬが はしる。」で、どうするを あらわす ことばは？",
+    "choices": [
+      "はしる",
+      "いぬ",
+      "が",
+      "いぬが"
+    ],
+    "answer": "はしる",
+    "explanation": "「はしる」が どうするを あらわすよ。",
+    "hint": "いぬが なにを するか みよう。"
   },
   {
     "id": "g1-round3-math-003",
     "grade": 1,
     "subject": "算数",
     "cat": "かたち",
-    "type": "text",
-    "question": "円の形をした図形を何という？",
-    "answer": "円",
-    "explanation": "答えは「円」。かたちの基礎として、くり返し確かめよう。"
+    "type": "choice",
+    "question": "○のかたちをなんという？",
+    "choices": [
+      "まる",
+      "ほん",
+      "はこ",
+      "さんかく"
+    ],
+    "answer": "まる",
+    "explanation": "○はまるというかたちだよ。",
+    "hint": "かどがないかたちだよ。"
   },
   {
     "id": "g1-round3-math-004",
     "grade": 1,
     "subject": "算数",
     "cat": "かたち",
-    "type": "text",
-    "question": "四角形の頂点はいくつ？",
-    "answer": "4つ",
-    "explanation": "答えは「4つ」。かたちの基礎として、くり返し確かめよう。"
+    "type": "choice",
+    "question": "まるのかどはいくつ？",
+    "choices": [
+      "2つ",
+      "4つ",
+      "0つ",
+      "3つ"
+    ],
+    "answer": "0つ",
+    "explanation": "まるにはかどがないので0つだよ。",
+    "hint": "かどをさがしてみよう。"
   },
   {
     "id": "g1-round3-math-005",
     "grade": 1,
     "subject": "算数",
     "cat": "かず",
-    "type": "text",
-    "question": "20は10がいくつ集まった数？",
-    "answer": "2",
-    "explanation": "答えは「10が2つ」。かずの基礎として、くり返し確かめよう。"
+    "type": "choice",
+    "question": "30は10がいくつあつまったかず？",
+    "choices": [
+      "2",
+      "4",
+      "3",
+      "13"
+    ],
+    "answer": "3",
+    "explanation": "10が3つで30になるよ。",
+    "hint": "10、20、30とかぞえよう。"
   },
   {
     "id": "g1-round3-math-006",
     "grade": 1,
     "subject": "算数",
     "cat": "とけい",
-    "type": "text",
-    "question": "時計の長い針が12、短い針が3を指す時刻は？",
-    "answer": "3時",
-    "explanation": "答えは「3時」。とけいの基礎として、くり返し確かめよう。"
+    "type": "choice",
+    "question": "みじかいはりが12、ながいはりが12。なんじ？",
+    "choices": [
+      "12じはん",
+      "12じ",
+      "6じ",
+      "1じ"
+    ],
+    "answer": "12じ",
+    "explanation": "ながいはりもみじかいはりも12。12じだよ。",
+    "hint": "りょうほうのはりをみよう。"
   },
   {
     "id": "g1-round3-life-007",
     "grade": 1,
     "subject": "生活",
-    "cat": "学校生活",
-    "type": "text",
-    "question": "学校で使う道具を使い終わったら、どうする？",
-    "answer": "もとの場所に片付ける",
-    "explanation": "答えは「もとの場所に片付ける」。学校生活の基礎として、くり返し確かめよう。"
+    "cat": "がっこうとまち",
+    "type": "choice",
+    "question": "ボールを つかった あとは、どうする？",
+    "choices": [
+      "そのまま おいておく",
+      "かくす",
+      "もって かえる",
+      "もとの ばしょに かたづける"
+    ],
+    "answer": "もとの ばしょに かたづける",
+    "explanation": "かたづけておくと、つぎに つかう ひとが すぐに みつけられるよ。",
+    "hint": "つぎの ひとの ことを かんがえよう。"
   },
   {
     "id": "g1-round3-life-008",
     "grade": 1,
     "subject": "生活",
-    "cat": "自然と季節",
-    "type": "text",
-    "question": "秋に葉の色が変わり、地面に落ちる木を何という？",
-    "answer": "落葉樹",
-    "explanation": "答えは「落葉樹」。自然と季節の基礎として、くり返し確かめよう。"
+    "cat": "きせつ",
+    "type": "choice",
+    "question": "あきに さく コスモスの はなの いろは どれ？",
+    "choices": [
+      "ピンクや しろ",
+      "くろ",
+      "あおだけ",
+      "みどりだけ"
+    ],
+    "answer": "ピンクや しろ",
+    "explanation": "コスモスは あきに ピンクや しろの はなが さくよ。",
+    "hint": "あきの はなばたけで みる はなだよ。"
   },
   {
     "id": "g1-round3-life-009",
     "grade": 1,
     "subject": "生活",
-    "cat": "生き物",
-    "type": "text",
-    "question": "生きものを観察するとき、むやみにしてはいけないことは？",
-    "answer": "傷つけること",
-    "explanation": "答えは「傷つけること」。生き物の基礎として、くり返し確かめよう。"
+    "cat": "いきもの",
+    "type": "choice",
+    "question": "いきものを みるとき、してはいけないのは どれ？",
+    "choices": [
+      "そっと みる",
+      "きずつける",
+      "はなれて みる",
+      "えに かく"
+    ],
+    "answer": "きずつける",
+    "explanation": "いきものを きずつけると、いたい おもいを させてしまうよ。",
+    "hint": "やさしく みる ほうを えらぼう。"
   },
   {
     "id": "g1-round3-life-010",
     "grade": 1,
     "subject": "生活",
-    "cat": "安全",
-    "type": "text",
-    "question": "知らない人に声をかけられたとき、どうする？",
-    "answer": "近くの大人に知らせる",
-    "explanation": "答えは「近くの大人に知らせる」。安全の基礎として、くり返し確かめよう。"
+    "cat": "あんぜん",
+    "type": "choice",
+    "question": "しらない ひとが こわいと おもったら、だれに しらせる？",
+    "choices": [
+      "しらない ひと",
+      "ともだちだけ",
+      "ちかくのおとな",
+      "だれにも しらせない"
+    ],
+    "answer": "ちかくのおとな",
+    "explanation": "ちかくのおとなに しらせると、たすけてもらえるよ。",
+    "hint": "せんせいや おみせの ひとに いおう。"
   },
   {
     "id": "g2-round3-japanese-011",

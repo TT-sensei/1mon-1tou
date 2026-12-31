@@ -6,141 +6,239 @@ const ROUND2_QUESTIONS = [
     "id": "g1-round2-math-001",
     "grade": 1,
     "subject": "算数",
-    "cat": "数の合成",
-    "type": "text",
+    "cat": "かず",
+    "type": "choice",
     "question": "8といくつで10になる？",
+    "choices": [
+      "2",
+      "0",
+      "4",
+      "1"
+    ],
     "answer": "2",
-    "explanation": "答えは「2」。数の合成の基礎として、くり返し確かめよう。"
+    "explanation": "8と2をあわせると10になるよ。",
+    "hint": "8から10までいくつかな。"
   },
   {
     "id": "g1-round2-math-002",
     "grade": 1,
     "subject": "算数",
-    "cat": "数の合成",
-    "type": "text",
+    "cat": "かず",
+    "type": "choice",
     "question": "6といくつで10になる？",
+    "choices": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
     "answer": "4",
-    "explanation": "答えは「4」。数の合成の基礎として、くり返し確かめよう。"
+    "explanation": "6と4をあわせると10になるよ。",
+    "hint": "6から10までいくつかな。"
   },
   {
     "id": "g1-round2-math-003",
     "grade": 1,
     "subject": "算数",
-    "cat": "数のしくみ",
-    "type": "text",
-    "question": "14の十のくらいの数字は？",
+    "cat": "かず",
+    "type": "choice",
+    "question": "14のじゅうのくらいのかずは？",
+    "choices": [
+      "4",
+      "11",
+      "3",
+      "1"
+    ],
     "answer": "1",
-    "explanation": "答えは「1」。数のしくみの基礎として、くり返し確かめよう。"
+    "explanation": "14は10が1つと1が4つ。じゅうのくらいは1だよ。",
+    "hint": "ひだりのかずをみよう。"
   },
   {
     "id": "g1-round2-math-004",
     "grade": 1,
     "subject": "算数",
-    "cat": "数のしくみ",
-    "type": "text",
-    "question": "18の一のくらいの数字は？",
+    "cat": "かず",
+    "type": "choice",
+    "question": "18のいちのくらいのかずは？",
+    "choices": [
+      "8",
+      "7",
+      "6",
+      "10"
+    ],
     "answer": "8",
-    "explanation": "答えは「8」。数のしくみの基礎として、くり返し確かめよう。"
+    "explanation": "18は10が1つと1が8つ。いちのくらいは8だよ。",
+    "hint": "みぎのかずをみよう。"
   },
   {
     "id": "g1-round2-math-005",
     "grade": 1,
     "subject": "算数",
-    "cat": "数のしくみ",
-    "type": "text",
-    "question": "13と17では、どちらが大きい？",
+    "cat": "かず",
+    "type": "choice",
+    "question": "13と17、どちらがおおきい？",
+    "choices": [
+      "17",
+      "27",
+      "12",
+      "13"
+    ],
     "answer": "17",
-    "explanation": "答えは「17」。数のしくみの基礎として、くり返し確かめよう。"
+    "explanation": "17は13よりあとのかずでおおきいよ。",
+    "hint": "いちのくらいをくらべよう。"
   },
   {
     "id": "g1-round2-math-006",
     "grade": 1,
     "subject": "算数",
-    "cat": "計算",
-    "type": "text",
-    "question": "13－6は？",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "13－6は いくつ？",
+    "choices": [
+      "10",
+      "5",
+      "4",
+      "7"
+    ],
     "answer": "7",
-    "explanation": "答えは「7」。計算の基礎として、くり返し確かめよう。"
+    "explanation": "13から3をひくと10。さらに3をひくと7だよ。",
+    "hint": "まず13から3をひいて10にしよう。"
   },
   {
     "id": "g1-round2-math-007",
     "grade": 1,
     "subject": "算数",
-    "cat": "計算",
-    "type": "text",
-    "question": "15－6は？",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "15－6は いくつ？",
+    "choices": [
+      "6",
+      "9",
+      "19",
+      "12"
+    ],
     "answer": "9",
-    "explanation": "答えは「9」。計算の基礎として、くり返し確かめよう。"
+    "explanation": "15から5をひくと10。さらに1をひくと9だよ。",
+    "hint": "まず15から5をひいて10にしよう。"
   },
   {
     "id": "g1-round2-math-008",
     "grade": 1,
     "subject": "算数",
-    "cat": "計算",
-    "type": "text",
-    "question": "16－8は？",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "16－8は いくつ？",
+    "choices": [
+      "24",
+      "8",
+      "5",
+      "18"
+    ],
     "answer": "8",
-    "explanation": "答えは「8」。計算の基礎として、くり返し確かめよう。"
+    "explanation": "16から6をひくと10。さらに2をひくと8だよ。",
+    "hint": "まず16から6をひいて10にしよう。"
   },
   {
     "id": "g1-round2-life-001",
     "grade": 1,
     "subject": "生活",
-    "cat": "安全",
-    "type": "text",
-    "question": "道路をわたるときに歩く、人がわたるための場所は？",
-    "answer": "横断歩道",
-    "explanation": "答えは「横断歩道」。安全の基礎として、くり返し確かめよう。"
+    "cat": "あんぜん",
+    "type": "choice",
+    "question": "みちを わたる しろい しまもようの ばしょは どれ？",
+    "choices": [
+      "しゃどう",
+      "おうだんほどう",
+      "せんろ",
+      "こうてい"
+    ],
+    "answer": "おうだんほどう",
+    "explanation": "おうだんほどうを わたると、くるまの ひとにも わかりやすいよ。",
+    "hint": "しろい しまもようを さがそう。"
   },
   {
     "id": "g1-round2-life-002",
     "grade": 1,
     "subject": "生活",
-    "cat": "安全",
-    "type": "text",
-    "question": "信号が青になったときも、道路をわたる前に何を確かめる？",
-    "answer": "右と左の安全",
-    "explanation": "答えは「右と左の安全」。安全の基礎として、くり返し確かめよう。"
+    "cat": "あんぜん",
+    "type": "choice",
+    "question": "しんごうが あおでも、わたる まえに たしかめるのは どれ？",
+    "choices": [
+      "そらの いろ",
+      "くつの いろ",
+      "みぎと ひだりに くるまが こないか",
+      "かばんの おもさ"
+    ],
+    "answer": "みぎと ひだりに くるまが こないか",
+    "explanation": "あおでも くるまが くることが あるので、りょうがわを みよう。",
+    "hint": "くるまが こないか みよう。"
   },
   {
     "id": "g1-round2-life-003",
     "grade": 1,
     "subject": "生活",
-    "cat": "安全",
-    "type": "text",
-    "question": "火事や事故を見つけたとき、近くの大人に何を伝える？",
-    "answer": "場所と様子",
-    "explanation": "答えは「場所と様子」。安全の基礎として、くり返し確かめよう。"
+    "cat": "あんぜん",
+    "type": "choice",
+    "question": "かじや じこを みたら、おとなに つたえるのは どれ？",
+    "choices": [
+      "すきな たべもの",
+      "くつの サイズ",
+      "きのうの ゆめ",
+      "ばしょと ようす"
+    ],
+    "answer": "ばしょと ようす",
+    "explanation": "ばしょと ようすを つたえると、おとなが すぐに たすけに いけるよ。",
+    "hint": "どこで なにが あったか つたえよう。"
   },
   {
     "id": "g1-round2-life-004",
     "grade": 1,
     "subject": "生活",
-    "cat": "植物",
-    "type": "text",
-    "question": "植物に水をあげるとき、どこに水をかける？",
-    "answer": "土",
-    "explanation": "答えは「土」。植物の基礎として、くり返し確かめよう。"
+    "cat": "いきもの",
+    "type": "choice",
+    "question": "しょくぶつに みずを あげるとき、どこに かける？",
+    "choices": [
+      "つち",
+      "はなだけ",
+      "はだけ",
+      "そら"
+    ],
+    "answer": "つち",
+    "explanation": "つちに かけると、ねが みずを すえるよ。",
+    "hint": "じめんの ところに かけよう。"
   },
   {
     "id": "g1-round2-life-005",
     "grade": 1,
     "subject": "生活",
-    "cat": "生きもの",
-    "type": "text",
-    "question": "生きものをつかまえたあと、観察が終わったらどうする？",
-    "answer": "もとの場所に返す",
-    "explanation": "答えは「もとの場所に返す」。生きものの基礎として、くり返し確かめよう。"
+    "cat": "いきもの",
+    "type": "choice",
+    "question": "いきものを みおわったら、どうする？",
+    "choices": [
+      "すてる",
+      "もとの ばしょに かえす",
+      "みずに いれたままに する",
+      "いえに もってかえる"
+    ],
+    "answer": "もとの ばしょに かえす",
+    "explanation": "もとの ばしょに かえすと、いきものが あんしんして くらせるよ。",
+    "hint": "みつけた ところへ もどそう。"
   },
   {
     "id": "g1-round2-life-006",
     "grade": 1,
     "subject": "生活",
-    "cat": "季節",
-    "type": "text",
-    "question": "春にさく桜の花が終わったあと、木にできるものは？",
-    "answer": "葉",
-    "explanation": "答えは「葉」。季節の基礎として、くり返し確かめよう。"
+    "cat": "きせつ",
+    "type": "choice",
+    "question": "さくらの はなが おわった あと、きに ふえるものは どれ？",
+    "choices": [
+      "ゆき",
+      "どんぐり",
+      "はっぱ",
+      "せみ"
+    ],
+    "answer": "はっぱ",
+    "explanation": "はなが おわると、さくらの きに みどりの はが ふえるよ。",
+    "hint": "みどりいろの ぶぶんだよ。"
   },
   {
     "id": "g2-round2-japanese-001",
