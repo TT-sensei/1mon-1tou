@@ -3,12 +3,108 @@
 window.QUESTION_BANK_EXTRA = window.QUESTION_BANK_EXTRA || {};
 
 window.QUESTION_BANK_EXTRA['1-math'] = [
-  { id: 'g1-math-type-001', grade: 1, subject: '算数', cat: '計算', type: 'choice', question: '8 + 5 は いくつ？', answer: '13', choices: ['11', '15', '12', '13'], hint: '8に 2を たして 10にしてから、のこりを たそう。', explanation: '8に 2を たすと 10。5のうち のこりの 3を たすと 13になるよ。' },
-  { id: 'g1-math-type-002', grade: 1, subject: '算数', cat: '計算', type: 'choice', question: '14 - 6 は いくつ？', answer: '8', choices: ['10', '8', '6', '7'], hint: '14から 4を ひいて 10にしてみよう。', explanation: '14から 4を ひくと 10。さらに 2を ひくと 8になるよ。' },
-  { id: 'g1-math-type-003', grade: 1, subject: '算数', cat: '計算', type: 'choice', question: '3 + 4 + 2 は いくつ？', answer: '9', choices: ['9', '11', '7', '8'], hint: 'たしやすい ところから じゅんに たそう。', explanation: '3と4で7。7に2を たすと 9だよ。' },
-  { id: 'g1-math-type-004', grade: 1, subject: '算数', cat: '計算', type: 'choice', question: '6 + □ = 10。□に 入る 数は？', answer: '4', choices: ['2', '3', '4', '6'], hint: '6から 10まで、いくつ ふえるか かぞえよう。', explanation: '6に4を たすと 10になるので、□は4だよ。' },
-  { id: 'g1-math-type-005', grade: 1, subject: '算数', cat: '計算', type: 'choice', question: '赤い おりがみが 5まい、青い おりがみが 3まい。あわせて 何まい？', answer: '8', choices: ['10', '7', '2', '8'], hint: '赤と青の まい数を あわせよう。', explanation: '5 + 3 = 8。おりがみは あわせて 8まいだよ。' },
-  { id: 'g1-math-type-006', grade: 1, subject: '算数', cat: '計算', type: 'choice', question: '15は、10と いくつを あわせた 数？', answer: '5', choices: ['5', '10', '4', '3'], hint: '15を 10と いくつに 分けられるかな。', explanation: '15から10を ひくと5。だから 15は10と5を あわせた数だよ。' }
+  {
+    "id": "g1-math-type-001",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "8＋5は いくつ？",
+    "choices": [
+      "12",
+      "11",
+      "13",
+      "14"
+    ],
+    "answer": "13",
+    "explanation": "8に2をたすと10。のこりの3をたすと13だよ。",
+    "hint": "8にいくつたすと10になるかな。"
+  },
+  {
+    "id": "g1-math-type-002",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "14－6は いくつ？",
+    "choices": [
+      "8",
+      "10",
+      "9",
+      "7"
+    ],
+    "answer": "8",
+    "explanation": "14から4をひくと10。さらに2をひくと8だよ。",
+    "hint": "まず14から4をひいて10にしよう。"
+  },
+  {
+    "id": "g1-math-type-003",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "3＋4＋2は いくつ？",
+    "choices": [
+      "11",
+      "9",
+      "6",
+      "7"
+    ],
+    "answer": "9",
+    "explanation": "3と4で7。7に2をたすと9だよ。",
+    "hint": "まえからじゅんにたそう。"
+  },
+  {
+    "id": "g1-math-type-004",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "けいさん",
+    "type": "choice",
+    "question": "6＋□＝10。□にはいるかずは？",
+    "choices": [
+      "14",
+      "2",
+      "7",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "6に4をたすと10。□は4だよ。",
+    "hint": "6から10までいくつかな。"
+  },
+  {
+    "id": "g1-math-type-005",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "おりがみあか5まい、あお3まい。あわせてなんまい？",
+    "choices": [
+      "5まい",
+      "8まい",
+      "11まい",
+      "18まい"
+    ],
+    "answer": "8まい",
+    "explanation": "5＋3＝8。あわせて8まいだよ。",
+    "hint": "あかとあおをあわせよう。"
+  },
+  {
+    "id": "g1-math-type-006",
+    "grade": 1,
+    "subject": "算数",
+    "cat": "かず",
+    "type": "choice",
+    "question": "15は10といくつをあわせたかず？",
+    "choices": [
+      "5",
+      "2",
+      "8",
+      "25"
+    ],
+    "answer": "5",
+    "explanation": "15から10をひくと5。15は10と5だよ。",
+    "hint": "15を10とのこりにわけよう。"
+  }
 ];
 
 window.QUESTION_BANK_EXTRA['2-math'] = [
