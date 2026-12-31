@@ -1,129 +1,1347 @@
-// 小学2年・国語｜4たく
+// 小学2年・国語｜4たく（2026-12-31 ひらがな中心に作り直し）
 window.QUESTION_BANK = window.QUESTION_BANK || {};
 window.QUESTION_BANK['2-japanese'] = [
-{id:'g2-jp-001', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「春」の よみかたは どれ？',choices:['はる','なつ','あき','ふゆ'],answer:'はる',hint:'あたたかく なって、さくらが さく きせつだよ。'},
-{id:'g2-jp-002', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「学校」の よみかたは どれ？',choices:['がっこう','がくこう','かっこう','がこう'],answer:'がっこう',hint:'みんなが べんきょうする ところだよ。'},
-{id:'g2-jp-003', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「大きい」の はんたいの ことばは？',choices:['小さい','長い','高い','早い'],answer:'小さい',hint:'ものの おおきさを くらべてみよう。'},
-{id:'g2-jp-004', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「あつい」の はんたいの ことばは？',choices:['さむい','あかい','ながい','おもい'],answer:'さむい',hint:'きおんが ひくい ときは どんな かんじかな？'},
-{id:'g2-jp-005', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「走る」の よみかたは どれ？',choices:['はしる','はいる','はねる','はじる'],answer:'はしる',hint:'足を つかって はやく すすむ ことだよ。'},
-{id:'g2-jp-006', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「犬」の ぶしゅを つくる もじは どれ？',choices:['いぬ','ねこ','とり','うま'],answer:'いぬ',hint:'「犬」は どうぶつの なまえだよ。'},
-{id:'g2-jp-007', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「青い空」の「空」は どれ？',choices:['青い','空','あお','い'],answer:'空',hint:'そらの ことを あらわす もじだよ。'},
-{id:'g2-jp-008', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「きょうは あめです。」の てんきは？',choices:['あめ','はれ','ゆき','くもり'],answer:'あめ',hint:'ぶんの なかの てんきを よんでみよう。'},
-{id:'g2-jp-009', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「上」の はんたいの もじは？',choices:['下','左','右','中'],answer:'下',hint:'うえの はんたいだよ。'},
-{id:'g2-jp-010', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「右」の はんたいは どれ？',choices:['左','上','下','前'],answer:'左',hint:'みぎと ひだりを くらべよう。'},
-{id:'g2-jp-011', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「友だち」の「友」の よみかたは？',choices:['とも','ゆう','たも','ともだ'],answer:'とも',hint:'「ともだち」と よんでみよう。'},
-{id:'g2-jp-012', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「二つ」の よみかたは？',choices:['ふたつ','につ','にこ','ふつ'],answer:'ふたつ',hint:'1つ、2つと かぞえる ときの よみかただよ。'},
-{id:'g2-jp-013', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「七日」の よみかたは どれ？',choices:['なのか','ななにち','しちか','なのにち'],answer:'なのか',hint:'カレンダーで つかう よみかただよ。'},
-{id:'g2-jp-014', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「学校へ 行く。」の「へ」と おなじ はたらきを する ものは？',choices:['公園へ 行く。','本を よむ。','水が ある。','花は 赤い。'],answer:'公園へ 行く。',hint:'どこへ 行くかを あらわしているよ。'},
-{id:'g2-jp-015', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「りんごを 食べる。」で、食べるものは？',choices:['りんご','食べる','を','する'],answer:'りんご',hint:'「何を 食べる？」と かんがえてみよう。'},
-{id:'g2-jp-016', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「大きな くるま」の「大きな」は どんな ことば？',choices:['くるまの ようす','くるまの なまえ','人の なまえ','ばしょの なまえ'],answer:'くるまの ようす',hint:'くるまが どんな くるまかを せつめいしているよ。'},
-{id:'g2-jp-017', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「早く 走る」の「早く」は どんな ことば？',choices:['走りかたの ようす','どうぶつの なまえ','ばしょ','ものの なまえ'],answer:'走りかたの ようす',hint:'どんな ふうに 走るかを あらわしているよ。'},
-{id:'g2-jp-018', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「お日さま」の いみは どれ？',choices:['たいよう','つき','ほし','あめ'],answer:'たいよう',hint:'ひるの そらで ひかっているよ。'},
-{id:'g2-jp-019', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「元気」の はんたいに ちかい ことばは？',choices:['びょうき','げんき','じょうぶ','たのしい'],answer:'びょうき',hint:'からだの ちょうしを かんがえてみよう。'},
-{id:'g2-jp-020', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「うれしい」の にている ことばは？',choices:['たのしい','かなしい','こわい','さむい'],answer:'たのしい',hint:'こころが よろこんでいる ときの ことばだよ。'},
-{id:'g2-jp-021', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「赤い 花が さいた。」で、さいたものは？',choices:['花','赤い','さいた','なし'],answer:'花',hint:'「何が さいた？」と たずねてみよう。'},
-{id:'g2-jp-022', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「本を 読む。」の「本」の よみかたは？',choices:['ほん','もと','ぼん','ほ'],answer:'ほん',hint:'ものがたりなどを よむ ものだよ。'},
-{id:'g2-jp-023', cat:'その他',grade:2,subject:'国語',type:'choice',question:'「月曜日」の つぎの 曜日は？',choices:['火曜日','水曜日','日曜日','土曜日'],answer:'火曜日',hint:'月・火・水…の じゅんばんだよ。'},
-{id:'g2-jp-024', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「朝」の はんたいに ちかい ことばは？',choices:['夜','昼','春','冬'],answer:'夜',hint:'ねる じかんを かんがえてみよう。'},
-{id:'g2-jp-025', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「大きい 犬」の「犬」を くわしく している ことばは？',choices:['大きい','犬','の','している'],answer:'大きい',hint:'犬が どんな すがたかを せつめいしているよ。'},
-{id:'g2-jp-026', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「空を 見る。」で、見る ものは？',choices:['空','見る','を','人'],answer:'空',hint:'「何を 見る？」と たずねよう。'},
-{id:'g2-jp-027', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「三人」の よみかたは？',choices:['さんにん','さんじん','みたり','さんり'],answer:'さんにん',hint:'人を かぞえる ときの よみかただよ。'},
-{id:'g2-jp-028', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「名前」の よみかたは？',choices:['なまえ','めいまえ','なまな','なまい'],answer:'なまえ',hint:'人や ものを よぶ ときの なまえだよ。'},
-{id:'g2-jp-029', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「黄色い ぼうし」で、いろを あらわす ことばは？',choices:['黄色い','ぼうし','で','い'],answer:'黄色い',hint:'どんな いろかを あらわしているよ。'},
-{id:'g2-jp-030', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「今日は 晴れです。」の「晴れ」の よみかたは？',choices:['はれ','くもり','あめ','ゆき'],answer:'はれ',hint:'たいようが でている てんきだよ。'},
-{id:'g2-jp-n01', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「雨が やんだので、みんな そとに 出た。」で、みんなが そとに 出たのは なぜ？',choices:['せんせいが よんだから','夜に なったから','雨が ふったから','雨が やんだから'],answer:'雨が やんだから',hint:'「ので」の 前が 理由を あらわすよ。'},
-{id:'g2-jp-n02', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「さくらは 走って 学校へ 行った。」で、さくらは どうやって 行った？',choices:['自てん車で','歩いて','走って','車で'],answer:'走って',hint:'文の中の うごき方を 見よう。'},
-{id:'g2-jp-n03', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「兄は ねつが あるので、学校を 休んだ。」で、休んだ 理由は？',choices:['雨だから','ねむいから','用事が あるから','ねつが あるから'],answer:'ねつが あるから',hint:'理由は「ので」の 前に あるよ。'},
-{id:'g2-jp-n04', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「池には かえるが たくさん いた。」で、かえるが いた 所は？',choices:['川','海','池','山'],answer:'池',hint:'場所を あらわす ことばを さがそう。'},
-{id:'g2-jp-n05', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「母が 作った ケーキは あまくて おいしかった。」で、おいしかったのは 何？',choices:['ケーキ','パン','クッキー','ジュース'],answer:'ケーキ',hint:'「は」の 前の ことばに 注目しよう。'},
-{id:'g2-jp-n06', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「とりが 木の えだに とまった。」で、とまった 所は？',choices:['じめん','木の えだ','そら','屋ね'],answer:'木の えだ',hint:'「に」の 前が 場所だよ。'},
-{id:'g2-jp-n07', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「ぼくは 毎あさ 六時に 起きる。」で、起きる じこくは？',choices:['六時','五時','七時','八時'],answer:'六時',hint:'数字の ある所を よく 読もう。'},
-{id:'g2-jp-n08', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「雨の 日は、かさを さして 行く。」で、雨の 日に つかうものは？',choices:['かさ','ぼうし','マフラー','てぶくろ'],answer:'かさ',hint:'文の中の 道具を さがそう。'},
-{id:'g2-jp-n09', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「妹は えを かくのが 上手だ。」で、上手なのは だれ？',choices:['兄','姉','妹','ぼく'],answer:'妹',hint:'文の はじめの 人に 注目しよう。'},
-{id:'g2-jp-n10', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「さかなが 川を 上へ およいだ。」で、およいだ 方こうは？',choices:['下','左','上','右'],answer:'上',hint:'方こうを あらわす ことばだよ。'},
-{id:'g2-jp-n11', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「先生の 話を よく 聞いた。」で、聞いたのは 何？',choices:['音がく','友だちの うた','雨の 音','先生の 話'],answer:'先生の 話',hint:'「を」の 前を 見よう。'},
-{id:'g2-jp-n12', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「雪が ふったので、道が 白くなった。」で、白くなったのは 何？',choices:['空','道','川','山'],answer:'道',hint:'「が」の 前の ことばだよ。'},
-{id:'g2-jp-n13', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「友だちと 公園で サッカーを した。」で、サッカーを した 場所は？',choices:['学校','家','公園','海'],answer:'公園',hint:'「で」の 前が 場所だよ。'},
-{id:'g2-jp-n14', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「ねこは 日なたで ねむそうに していた。」で、ねこが いた 所は？',choices:['日なた','家の中','木の上','日かげ'],answer:'日なた',hint:'場所を あらわす ことばを さがそう。'},
-{id:'g2-jp-n15', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「天気」の 読み方は？',choices:['てんぎ','てんけ','あまき','てんき'],answer:'てんき',hint:'空の ようすを あらわす ことばだよ。'},
-{id:'g2-jp-n16', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「元気」の「元」の 読み方で 入るのは？',choices:['がん','げん','もと','げんき全体'],answer:'げん',hint:'「げんき」と 読むときの「元」だよ。'},
-{id:'g2-jp-n17', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「花や」の「花」の 部首は？',choices:['うかんむり','きへん','たけかんむり','くさかんむり'],answer:'くさかんむり',hint:'草や 花に かんけいする 部首だよ。'},
-{id:'g2-jp-n19', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「学校」の「校」の 読み方は？',choices:['きょう','がく','こう','こ'],answer:'こう',hint:'「がっこう」の「こう」だよ。'},
-{id:'g2-jp-n20', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「海」の 音読みは？',choices:['かいすい','わた','うみ','カイ'],answer:'カイ',hint:'音読みは もとの 中国の 読み方に 近い読みだよ。'},
-{id:'g2-jp-n21', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「明るい」の 反対の ことばは？',choices:['暗い','重い','寒い','早い'],answer:'暗い',hint:'明るさの 反対だよ。'},
-{id:'g2-jp-n22', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「始まる」の 反対の ことばは？',choices:['止まる','終わる','回る','集まる'],answer:'終わる',hint:'「始まり」と「終わり」は 反対だよ。'},
-{id:'g2-jp-n23', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「にぎやか」に 近い いみの ことばは？',choices:['しずか','さわがしい','くらい','さびしい'],answer:'さわがしい',hint:'人が 多くて 元気な ようすだよ。'},
-{id:'g2-jp-n24', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「ゆっくり」の 反対に 近い ことばは？',choices:['はやく','すぐに ではなく','そっと','しずかに'],answer:'はやく',hint:'速さの ようすを あらわす ことばだよ。'},
-{id:'g2-jp-n25', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「弟は 雨の 日に かさを わすれた。」で、わすれたのは だれ？',choices:['ぼく','姉','兄','弟'],answer:'弟',hint:'文の はじめの 人に 注目しよう。'},
-{id:'g2-jp-n26', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「大きな 犬が 庭を 走り回った。」で、走り回った 所は？',choices:['川','公園','庭','山'],answer:'庭',hint:'場所を あらわす ことばだよ。'},
-{id:'g2-jp-n27', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「寒いので、まどを 閉めた。」で、まどを 閉めた 理由は？',choices:['うるさいから','暑いから','暗いから','寒いから'],answer:'寒いから',hint:'「ので」の 前が 理由だよ。'},
-{id:'g2-jp-n28', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「鳥が 空高く 飛んでいった。」で、飛んだ 方こうは？',choices:['下へ','横へ','空高く 上へ','後ろへ'],answer:'空高く 上へ',hint:'ようすを あらわす ことばを 見よう。'},
-{id:'g2-jp-n29', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「祖母の 家は 山の 近くに ある。」で、家が ある 所は？',choices:['山の 近く','海の 近く','町の 中','川の 中'],answer:'山の 近く',hint:'「に」の 前が 場所だよ。'},
-{id:'g2-jp-n30', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「春に なると、花が たくさん 咲く。」で、花が 咲く 季節は？',choices:['夏','春','冬','秋'],answer:'春',hint:'文の はじめの 季節の ことばだよ。'},
-{id:'g2-jp-n31', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「カメは ゆっくり 歩く。」で、歩く ようすは？',choices:['ゆっくり','元気に','はやく','上手に'],answer:'ゆっくり',hint:'ようすを あらわす ことばだよ。'},
-{id:'g2-jp-n32', cat:'よみとり',grade:2,subject:'国語',type:'choice',question:'「夕方、兄が 自転車で 帰ってきた。」で、帰ってきた じこくは？',choices:['夕方','朝','夜中','昼'],answer:'夕方',hint:'時間の ことばを さがそう。'},
-{id:'g2-jp-n33', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「強風」の「強」の 読み方は？',choices:['つよ','ごう','きょう','き'],answer:'きょう',hint:'「きょう風」と 読むよ。'},
-{id:'g2-jp-n34', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「遠足」の「遠」の 読み方は？',choices:['とお','え','えん','おん'],answer:'えん',hint:'「えん足」と 読むよ。'},
-{id:'g2-jp-n35', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「冬休み」の「冬」の 音読みは？',choices:['ふゆ','ドン','とうき','トウ'],answer:'トウ',hint:'音読みは「トウ」だよ。'},
-{id:'g2-jp-n36', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「歌う」の 読み方で 正しいのは？',choices:['かう','うたう','うだう','しょうか'],answer:'うたう',hint:'「歌」は「うた」と 読むよ。'},
-{id:'g2-jp-n37', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「売る」の 反対の 意味の ことばは？',choices:['作る','見る','買う','聞く'],answer:'買う',hint:'「売る⇔買う」だよ。'},
-{id:'g2-jp-n38', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「思う」の「思」の 部首は？',choices:['心（したごころ）','手','目','言'],answer:'心（したごころ）',hint:'気持ちに 関わる 部首だよ。'},
-{id:'g2-jp-n39', cat:'漢字',grade:2,subject:'国語',type:'choice',question:'「明るい」の「明」の へんと つくりは？',choices:['山と川','日と日','月と月','日と月'],answer:'日と月',hint:'「明」は 日と 月で できているよ。'},
-{id:'g2-jp-n41', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「重い」の 反対の ことばは？',choices:['厚い','固い','強い','軽い'],answer:'軽い',hint:'持ち上げた ときの ようすだよ。'},
-{id:'g2-jp-n42', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「短い」の 反対の ことばは？',choices:['細い','広い','太い','長い'],answer:'長い',hint:'長さの 反対だよ。'},
-{id:'g2-jp-n43', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「入る」の 反対の ことばは？',choices:['閉まる','開く','出る','立つ'],answer:'出る',hint:'「入る⇔出る」だよ。'},
-{id:'g2-jp-n44', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「安全」の 反対に 近い ことばは？',choices:['丈夫な物','丈夫','安心','危険'],answer:'危険',hint:'「安全」の 反対は「危険」だよ。'},
-{id:'g2-jp-n45', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「せっかく」の 使い方が 正しいのは？',choices:['せっかく 来たのに 雨だった','せっかく 速く 走った','せっかく 赤い 花','せっかく 大きい 山'],answer:'せっかく 来たのに 雨だった',hint:'「せっかく〜のに」の 形で 使うよ。'},
-{id:'g2-jp-n46', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「とつぜん」の 意味は？',choices:['いつも','急に 思いがけなく','必ず','ゆっくり'],answer:'急に 思いがけなく',hint:'「突然」は 急な 出来事だよ。'},
-{id:'g2-jp-n47', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「元気」の 反対に 近い 表現は？',choices:['明るい','疲れている','強い','丈夫'],answer:'疲れている',hint:'元気が ない ようすだよ。'},
-{id:'g2-jp-n48', cat:'ことば',grade:2,subject:'国語',type:'choice',question:'「まっくら」に 近い 意味は？',choices:['とても 暗い','とても 速い','とても 静か','とても 明るい'],answer:'とても 暗い',hint:'「真っ暗」は 強調の 表現だよ。'}
+  {
+    "id": "g2-jp-001",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「春に なると さくらが さく。」の「春」の よみかたは？",
+    "choices": [
+      "あき",
+      "なつ",
+      "ふゆ",
+      "はる"
+    ],
+    "answer": "はる",
+    "explanation": "さくらが さく きせつは「はる」だよ。",
+    "hint": "あたたかく なって さくらが さく きせつだよ。"
+  },
+  {
+    "id": "g2-jp-002",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「学校へ いく。」の「学校」の よみかたは？",
+    "choices": [
+      "がくこう",
+      "がこう",
+      "かっこう",
+      "がっこう"
+    ],
+    "answer": "がっこう",
+    "explanation": "みんなで べんきょうする ところは「がっこう」だよ。",
+    "hint": "せんせいや ともだちと べんきょうする ところだよ。"
+  },
+  {
+    "id": "g2-jp-003",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「大きい」の はんたいの ことばは？",
+    "choices": [
+      "ながい",
+      "たかい",
+      "ちいさい",
+      "はやい"
+    ],
+    "answer": "ちいさい",
+    "explanation": "おおきいの はんたいは「ちいさい」だよ。",
+    "hint": "ものの おおきさを くらべてみよう。"
+  },
+  {
+    "id": "g2-jp-004",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「あつい」の はんたいの ことばは？",
+    "choices": [
+      "おもい",
+      "あかい",
+      "ながい",
+      "さむい"
+    ],
+    "answer": "さむい",
+    "explanation": "あついの はんたいは「さむい」だよ。",
+    "hint": "ゆきの ひは どんな かんじかな。"
+  },
+  {
+    "id": "g2-jp-005",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「はやく 走る。」の「走る」の よみかたは？",
+    "choices": [
+      "はいる",
+      "あるく",
+      "はねる",
+      "はしる"
+    ],
+    "answer": "はしる",
+    "explanation": "あしを はやく うごかすのは「はしる」だよ。",
+    "hint": "うんどうかいで する うごきだよ。"
+  },
+  {
+    "id": "g2-jp-006",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「犬が はしる。」の「犬」の よみかたは？",
+    "choices": [
+      "ねこ",
+      "いぬ",
+      "とり",
+      "うま"
+    ],
+    "answer": "いぬ",
+    "explanation": "わんわんと なく どうぶつは「いぬ」だよ。",
+    "hint": "わんわんと なく どうぶつだよ。"
+  },
+  {
+    "id": "g2-jp-007",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「あおい そら」で、そらを あらわす ことばは？",
+    "choices": [
+      "そら",
+      "あおい",
+      "はな",
+      "き"
+    ],
+    "answer": "そら",
+    "explanation": "そらの ことを あらわすのは「そら」だよ。",
+    "hint": "うえを みると ひろがっている ところだよ。"
+  },
+  {
+    "id": "g2-jp-008",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「きょうは あめです。」の てんきは？",
+    "choices": [
+      "ゆき",
+      "あめ",
+      "くもり",
+      "はれ"
+    ],
+    "answer": "あめ",
+    "explanation": "ぶんに「あめです」と かいてあるよ。",
+    "hint": "ぶんの なかの てんきを よんでみよう。"
+  },
+  {
+    "id": "g2-jp-009",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「上」の はんたいの ことばは？",
+    "choices": [
+      "なか",
+      "ひだり",
+      "みぎ",
+      "した"
+    ],
+    "answer": "した",
+    "explanation": "うえの はんたいは「した」だよ。",
+    "hint": "うえと はんたいの むきだよ。"
+  },
+  {
+    "id": "g2-jp-010",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「右」の はんたいの ことばは？",
+    "choices": [
+      "うえ",
+      "ひだり",
+      "まえ",
+      "した"
+    ],
+    "answer": "ひだり",
+    "explanation": "みぎの はんたいは「ひだり」だよ。",
+    "hint": "みぎてと はんたいの ては どちらかな。"
+  },
+  {
+    "id": "g2-jp-011",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「友だちと あそぶ。」の「友」の よみかたは？",
+    "choices": [
+      "たも",
+      "とも",
+      "ゆう",
+      "ともだ"
+    ],
+    "answer": "とも",
+    "explanation": "「ともだち」の はじめは「とも」と よむよ。",
+    "hint": "いっしょに あそぶ なかよしの ことだよ。"
+  },
+  {
+    "id": "g2-jp-012",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「二つ」の よみかたは どれ？",
+    "choices": [
+      "ふつ",
+      "ふたつ",
+      "につ",
+      "にこ"
+    ],
+    "answer": "ふたつ",
+    "explanation": "ひとつ、ふたつと かぞえるよ。",
+    "hint": "ひとつの つぎの かずだよ。"
+  },
+  {
+    "id": "g2-jp-013",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「七日」の よみかたは どれ？",
+    "choices": [
+      "なのにち",
+      "しちか",
+      "ななにち",
+      "なのか"
+    ],
+    "answer": "なのか",
+    "explanation": "ついたち、ふつか、…なのかと よむよ。",
+    "hint": "カレンダーの ひづけの よみかただよ。"
+  },
+  {
+    "id": "g2-jp-014",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ぶん",
+    "type": "choice",
+    "question": "「がっこうへ いく。」と おなじ「へ」の つかいかたは？",
+    "choices": [
+      "ほんを よむ。",
+      "はなは あかい。",
+      "こうえんへ いく。",
+      "みずが ある。"
+    ],
+    "answer": "こうえんへ いく。",
+    "explanation": "どこへ いくかを あらわす「へ」だよ。",
+    "hint": "どこへ いくかを いっている ぶんを さがそう。"
+  },
+  {
+    "id": "g2-jp-015",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「りんごを たべる。」で、たべるものは？",
+    "choices": [
+      "おいしい",
+      "りんご",
+      "たべる",
+      "あかい"
+    ],
+    "answer": "りんご",
+    "explanation": "「なにを たべる？」と きくと「りんご」だよ。",
+    "hint": "「なにを」と たずねてみよう。"
+  },
+  {
+    "id": "g2-jp-016",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「おおきな くるま」の「おおきな」は なにを あらわす？",
+    "choices": [
+      "ひとの なまえ",
+      "くるまの ようす",
+      "くるまの なまえ",
+      "ばしょの なまえ"
+    ],
+    "answer": "くるまの ようす",
+    "explanation": "くるまが どんな ようすかを いっているよ。",
+    "hint": "くるまが どんな くるまかを みてみよう。"
+  },
+  {
+    "id": "g2-jp-017",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「はやく はしる」の「はやく」は なにを あらわす？",
+    "choices": [
+      "どうぶつの なまえ",
+      "ものの なまえ",
+      "ばしょの なまえ",
+      "はしりかたの ようす"
+    ],
+    "answer": "はしりかたの ようす",
+    "explanation": "どんな ふうに はしるかを いっているよ。",
+    "hint": "はしる ようすを あらわしているよ。"
+  },
+  {
+    "id": "g2-jp-018",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「おひさま」の いみは どれ？",
+    "choices": [
+      "つき",
+      "ほし",
+      "あめ",
+      "たいよう"
+    ],
+    "answer": "たいよう",
+    "explanation": "ひるの そらで ひかるのは「たいよう」だよ。",
+    "hint": "ひるの そらで ひかっているよ。"
+  },
+  {
+    "id": "g2-jp-019",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「げんき」の はんたいに ちかい ことばは？",
+    "choices": [
+      "たのしい",
+      "びょうき",
+      "あかるい",
+      "じょうぶ"
+    ],
+    "answer": "びょうき",
+    "explanation": "げんきで ない ときは「びょうき」の ときだよ。",
+    "hint": "からだの ちょうしが わるい ときだよ。"
+  },
+  {
+    "id": "g2-jp-020",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「うれしい」に にている ことばは？",
+    "choices": [
+      "さむい",
+      "たのしい",
+      "かなしい",
+      "こわい"
+    ],
+    "answer": "たのしい",
+    "explanation": "うれしい ときは こころが「たのしい」かんじだよ。",
+    "hint": "こころが よろこんでいる ときの ことばだよ。"
+  },
+  {
+    "id": "g2-jp-021",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「あかい はなが さいた。」で、さいたものは？",
+    "choices": [
+      "にわ",
+      "はな",
+      "さいた",
+      "あかい"
+    ],
+    "answer": "はな",
+    "explanation": "「なにが さいた？」と きくと「はな」だよ。",
+    "hint": "「なにが さいた？」と たずねてみよう。"
+  },
+  {
+    "id": "g2-jp-022",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「本を よむ。」の「本」の よみかたは？",
+    "choices": [
+      "ほん",
+      "ほ",
+      "ぼん",
+      "もと"
+    ],
+    "answer": "ほん",
+    "explanation": "ものがたりが かいてあるものは「ほん」だよ。",
+    "hint": "ものがたりなどを よむものだよ。"
+  },
+  {
+    "id": "g2-jp-023",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「月曜日」の つぎの ひは どれ？",
+    "choices": [
+      "にちようび",
+      "かようび",
+      "すいようび",
+      "どようび"
+    ],
+    "answer": "かようび",
+    "explanation": "げつようびの つぎは「かようび」だよ。",
+    "hint": "げつ、か、すい…の じゅんばんだよ。"
+  },
+  {
+    "id": "g2-jp-024",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「朝」の はんたいに ちかい ことばは？",
+    "choices": [
+      "はる",
+      "ふゆ",
+      "ひる",
+      "よる"
+    ],
+    "answer": "よる",
+    "explanation": "あさの はんたいは「よる」だよ。",
+    "hint": "ねる じかんを かんがえてみよう。"
+  },
+  {
+    "id": "g2-jp-025",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「おおきい いぬ」で、いぬの ようすを いう ことばは？",
+    "choices": [
+      "いぬ",
+      "はしる",
+      "おおきい",
+      "ねる"
+    ],
+    "answer": "おおきい",
+    "explanation": "いぬが どんな すがたかを いっているよ。",
+    "hint": "いぬの すがたを あらわす ことばだよ。"
+  },
+  {
+    "id": "g2-jp-026",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「そらを みる。」で、みるものは？",
+    "choices": [
+      "みる",
+      "あおい",
+      "そら",
+      "ひろい"
+    ],
+    "answer": "そら",
+    "explanation": "「なにを みる？」と きくと「そら」だよ。",
+    "hint": "「なにを みる？」と たずねよう。"
+  },
+  {
+    "id": "g2-jp-027",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「三人」の よみかたは どれ？",
+    "choices": [
+      "さんり",
+      "さんじん",
+      "さんにん",
+      "みたり"
+    ],
+    "answer": "さんにん",
+    "explanation": "ひとを かぞえるときは「さんにん」と よむよ。",
+    "hint": "ひとを かぞえるときの よみかただよ。"
+  },
+  {
+    "id": "g2-jp-028",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「名前」の よみかたは どれ？",
+    "choices": [
+      "なまえ",
+      "なまな",
+      "なまい",
+      "めいまえ"
+    ],
+    "answer": "なまえ",
+    "explanation": "ひとを よぶときの なまえは「なまえ」と よむよ。",
+    "hint": "ひとや ものを よぶときに つかうよ。"
+  },
+  {
+    "id": "g2-jp-029",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「きいろい ぼうし」で、いろを あらわす ことばは？",
+    "choices": [
+      "かぶる",
+      "ぼうし",
+      "おおきい",
+      "きいろい"
+    ],
+    "answer": "きいろい",
+    "explanation": "ぼうしの いろを いっているのは「きいろい」だよ。",
+    "hint": "どんな いろかを あらわしているよ。"
+  },
+  {
+    "id": "g2-jp-030",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「きょうは 晴れです。」の「晴れ」の よみかたは？",
+    "choices": [
+      "あめ",
+      "はれ",
+      "ゆき",
+      "くもり"
+    ],
+    "answer": "はれ",
+    "explanation": "たいようが でる てんきは「はれ」だよ。",
+    "hint": "たいようが でている てんきだよ。"
+  },
+  {
+    "id": "g2-jp-n01",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「あめが やんだので、みんな そとに でた。」なぜ でた？",
+    "choices": [
+      "あめが やんだから",
+      "せんせいが よんだから",
+      "あめが ふったから",
+      "よるに なったから"
+    ],
+    "answer": "あめが やんだから",
+    "explanation": "「ので」の まえに わけが かいてあるよ。",
+    "hint": "「ので」の まえを よんでみよう。"
+  },
+  {
+    "id": "g2-jp-n02",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「さくらは はしって がっこうへ いった。」どうやって いった？",
+    "choices": [
+      "じてんしゃで",
+      "あるいて",
+      "くるまで",
+      "はしって"
+    ],
+    "answer": "はしって",
+    "explanation": "ぶんに「はしって」と かいてあるよ。",
+    "hint": "ぶんの なかの うごきかたを みよう。"
+  },
+  {
+    "id": "g2-jp-n03",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「あには ねつが あるので、がっこうを やすんだ。」わけは？",
+    "choices": [
+      "ねつが あるから",
+      "あめだから",
+      "ねむいから",
+      "ようじが あるから"
+    ],
+    "answer": "ねつが あるから",
+    "explanation": "「ので」の まえに わけが あるよ。",
+    "hint": "わけは「ので」の まえに あるよ。"
+  },
+  {
+    "id": "g2-jp-n04",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「いけには かえるが たくさん いた。」かえるが いた ところは？",
+    "choices": [
+      "やま",
+      "かわ",
+      "うみ",
+      "いけ"
+    ],
+    "answer": "いけ",
+    "explanation": "ぶんの はじめに「いけには」と あるよ。",
+    "hint": "ばしょを あらわす ことばを さがそう。"
+  },
+  {
+    "id": "g2-jp-n05",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「ははの ケーキは あまくて おいしかった。」おいしかったのは？",
+    "choices": [
+      "ケーキ",
+      "パン",
+      "クッキー",
+      "ジュース"
+    ],
+    "answer": "ケーキ",
+    "explanation": "おいしかったのは「ケーキ」だよ。",
+    "hint": "「は」の まえの ことばに ちゅうもくしよう。"
+  },
+  {
+    "id": "g2-jp-n06",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「とりが きの えだに とまった。」とまった ところは？",
+    "choices": [
+      "そら",
+      "やね",
+      "きの えだ",
+      "じめん"
+    ],
+    "answer": "きの えだ",
+    "explanation": "とまったのは「きの えだ」だよ。",
+    "hint": "「に」の まえが ばしょだよ。"
+  },
+  {
+    "id": "g2-jp-n07",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「ぼくは まいあさ 6じに おきる。」おきる じこくは？",
+    "choices": [
+      "5じ",
+      "8じ",
+      "6じ",
+      "7じ"
+    ],
+    "answer": "6じ",
+    "explanation": "ぶんに「6じに おきる」と あるよ。",
+    "hint": "すうじの ある ところを よく よもう。"
+  },
+  {
+    "id": "g2-jp-n08",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「あめの ひは、かさを さして いく。」つかうものは？",
+    "choices": [
+      "ぼうし",
+      "マフラー",
+      "てぶくろ",
+      "かさ"
+    ],
+    "answer": "かさ",
+    "explanation": "あめの ひに さすのは「かさ」だよ。",
+    "hint": "ぶんの なかの どうぐを さがそう。"
+  },
+  {
+    "id": "g2-jp-n09",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「いもうとは えを かくのが じょうずだ。」じょうずなのは だれ？",
+    "choices": [
+      "ぼく",
+      "あに",
+      "いもうと",
+      "あね"
+    ],
+    "answer": "いもうと",
+    "explanation": "えが じょうずなのは「いもうと」だよ。",
+    "hint": "ぶんの はじめの ひとを みよう。"
+  },
+  {
+    "id": "g2-jp-n10",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「さかなが かわを うえへ およいだ。」およいだ むきは？",
+    "choices": [
+      "した",
+      "みぎ",
+      "うえ",
+      "ひだり"
+    ],
+    "answer": "うえ",
+    "explanation": "「うえへ およいだ」と かいてあるよ。",
+    "hint": "むきを あらわす ことばを さがそう。"
+  },
+  {
+    "id": "g2-jp-n11",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「せんせいの はなしを よく きいた。」きいたのは なに？",
+    "choices": [
+      "せんせいの はなし",
+      "おんがく",
+      "ともだちの うた",
+      "あめの おと"
+    ],
+    "answer": "せんせいの はなし",
+    "explanation": "きいたのは「せんせいの はなし」だよ。",
+    "hint": "「を」の まえを みよう。"
+  },
+  {
+    "id": "g2-jp-n12",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「ゆきが ふったので、みちが しろく なった。」しろく なったのは？",
+    "choices": [
+      "そら",
+      "かわ",
+      "やま",
+      "みち"
+    ],
+    "answer": "みち",
+    "explanation": "しろく なったのは「みち」だよ。",
+    "hint": "「が」の まえの ことばを みよう。"
+  },
+  {
+    "id": "g2-jp-n13",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「ともだちと こうえんで サッカーを した。」ばしょは どこ？",
+    "choices": [
+      "こうえん",
+      "いえ",
+      "がっこう",
+      "うみ"
+    ],
+    "answer": "こうえん",
+    "explanation": "サッカーを したのは「こうえん」だよ。",
+    "hint": "「で」の まえが ばしょだよ。"
+  },
+  {
+    "id": "g2-jp-n14",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「ねこは ひなたで ねむそうに していた。」ねこが いた ところは？",
+    "choices": [
+      "いえの なか",
+      "きの うえ",
+      "ひかげ",
+      "ひなた"
+    ],
+    "answer": "ひなた",
+    "explanation": "ねこが いたのは「ひなた」だよ。",
+    "hint": "ばしょを あらわす ことばを さがそう。"
+  },
+  {
+    "id": "g2-jp-n15",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「天気」の よみかたは どれ？",
+    "choices": [
+      "てんぎ",
+      "てんけ",
+      "あまき",
+      "てんき"
+    ],
+    "answer": "てんき",
+    "explanation": "はれや あめなど そらの ようすは「てんき」だよ。",
+    "hint": "そらの ようすを あらわす ことばだよ。"
+  },
+  {
+    "id": "g2-jp-n16",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「元気」の「元」の よみかたは？",
+    "choices": [
+      "がん",
+      "もと",
+      "き",
+      "げん"
+    ],
+    "answer": "げん",
+    "explanation": "「げんき」の はじめは「げん」と よむよ。",
+    "hint": "からだの ちょうしが よい ようすの ことばだよ。"
+  },
+  {
+    "id": "g2-jp-n17",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「花やさん」の「花」の よみかたは？",
+    "choices": [
+      "はな",
+      "は",
+      "け",
+      "か"
+    ],
+    "answer": "はな",
+    "explanation": "「はなやさん」の はじめは「はな」と よむよ。",
+    "hint": "さくらや チューリップの ことだよ。"
+  },
+  {
+    "id": "g2-jp-n19",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「学校」の「校」の よみかたは？",
+    "choices": [
+      "こ",
+      "こう",
+      "がく",
+      "きょう"
+    ],
+    "answer": "こう",
+    "explanation": "「がっこう」の おわりは「こう」と よむよ。",
+    "hint": "みんなで べんきょうする ところの ことばだよ。"
+  },
+  {
+    "id": "g2-jp-n20",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「海で およぐ。」の「海」の よみかたは？",
+    "choices": [
+      "かい",
+      "わた",
+      "うみ",
+      "うに"
+    ],
+    "answer": "うみ",
+    "explanation": "およいだり さかなが いたりする ところは「うみ」だよ。",
+    "hint": "さかなが たくさん いる ところだよ。"
+  },
+  {
+    "id": "g2-jp-n21",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「あかるい」の はんたいの ことばは？",
+    "choices": [
+      "はやい",
+      "くらい",
+      "さむい",
+      "おもい"
+    ],
+    "answer": "くらい",
+    "explanation": "あかるいの はんたいは「くらい」だよ。",
+    "hint": "あかるさの はんたいだよ。"
+  },
+  {
+    "id": "g2-jp-n22",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「はじまる」の はんたいの ことばは？",
+    "choices": [
+      "あつまる",
+      "とまる",
+      "まわる",
+      "おわる"
+    ],
+    "answer": "おわる",
+    "explanation": "はじまるの はんたいは「おわる」だよ。",
+    "hint": "はじめと おわりを かんがえよう。"
+  },
+  {
+    "id": "g2-jp-n23",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「にぎやか」に にている ことばは？",
+    "choices": [
+      "さびしい",
+      "さわがしい",
+      "しずか",
+      "くらい"
+    ],
+    "answer": "さわがしい",
+    "explanation": "ひとが おおくて げんきな ようすだよ。",
+    "hint": "ひとが おおい ときの ようすだよ。"
+  },
+  {
+    "id": "g2-jp-n24",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「ゆっくり」の はんたいに ちかい ことばは？",
+    "choices": [
+      "のんびり",
+      "しずかに",
+      "そっと",
+      "はやく"
+    ],
+    "answer": "はやく",
+    "explanation": "ゆっくりの はんたいは「はやく」だよ。",
+    "hint": "はやさの ようすを かんがえよう。"
+  },
+  {
+    "id": "g2-jp-n25",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「おとうとは あめの ひに かさを わすれた。」わすれたのは だれ？",
+    "choices": [
+      "あね",
+      "おとうと",
+      "あに",
+      "ぼく"
+    ],
+    "answer": "おとうと",
+    "explanation": "かさを わすれたのは「おとうと」だよ。",
+    "hint": "ぶんの はじめの ひとを みよう。"
+  },
+  {
+    "id": "g2-jp-n26",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「おおきな いぬが にわを はしりまわった。」ばしょは どこ？",
+    "choices": [
+      "かわ",
+      "こうえん",
+      "やま",
+      "にわ"
+    ],
+    "answer": "にわ",
+    "explanation": "はしりまわったのは「にわ」だよ。",
+    "hint": "ばしょを あらわす ことばを さがそう。"
+  },
+  {
+    "id": "g2-jp-n27",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「さむいので、まどを しめた。」わけは どれ？",
+    "choices": [
+      "くらいから",
+      "さむいから",
+      "あついから",
+      "うるさいから"
+    ],
+    "answer": "さむいから",
+    "explanation": "「ので」の まえに わけが あるよ。",
+    "hint": "「ので」の まえを よんでみよう。"
+  },
+  {
+    "id": "g2-jp-n28",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「とりが そらたかく とんでいった。」とんだ むきは？",
+    "choices": [
+      "したへ",
+      "そらたかく うえへ",
+      "よこへ",
+      "うしろへ"
+    ],
+    "answer": "そらたかく うえへ",
+    "explanation": "「そらたかく」と かいてあるよ。",
+    "hint": "ようすを あらわす ことばを みよう。"
+  },
+  {
+    "id": "g2-jp-n29",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「おばあちゃんの いえは やまの ちかくに ある。」どこに ある？",
+    "choices": [
+      "やまの ちかく",
+      "うみの ちかく",
+      "かわの なか",
+      "まちの なか"
+    ],
+    "answer": "やまの ちかく",
+    "explanation": "いえは「やまの ちかく」に あるよ。",
+    "hint": "「に」の まえが ばしょだよ。"
+  },
+  {
+    "id": "g2-jp-n30",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「はるに なると、はなが たくさん さく。」はなが さく きせつは？",
+    "choices": [
+      "ふゆ",
+      "あき",
+      "なつ",
+      "はる"
+    ],
+    "answer": "はる",
+    "explanation": "ぶんの はじめに「はるに なると」と あるよ。",
+    "hint": "ぶんの はじめの きせつの ことばだよ。"
+  },
+  {
+    "id": "g2-jp-n31",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「カメは ゆっくり あるく。」あるく ようすは？",
+    "choices": [
+      "じょうずに",
+      "ゆっくり",
+      "げんきに",
+      "はやく"
+    ],
+    "answer": "ゆっくり",
+    "explanation": "「ゆっくり あるく」と かいてあるよ。",
+    "hint": "ようすを あらわす ことばを さがそう。"
+  },
+  {
+    "id": "g2-jp-n32",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「ゆうがた、あにが じてんしゃで かえってきた。」いつ かえった？",
+    "choices": [
+      "ゆうがた",
+      "ひる",
+      "よなか",
+      "あさ"
+    ],
+    "answer": "ゆうがた",
+    "explanation": "ぶんの はじめに「ゆうがた」と あるよ。",
+    "hint": "じかんの ことばを さがそう。"
+  },
+  {
+    "id": "g2-jp-n33",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「強い かぜが ふく。」の「強い」の よみかたは？",
+    "choices": [
+      "ごう",
+      "きょう",
+      "つよい",
+      "よわい"
+    ],
+    "answer": "つよい",
+    "explanation": "ちからが ある ようすは「つよい」と よむよ。",
+    "hint": "よわいの はんたいの ようすだよ。"
+  },
+  {
+    "id": "g2-jp-n34",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「あしたは 遠足です。」の「遠足」の よみかたは？",
+    "choices": [
+      "とおあし",
+      "えんあし",
+      "えんそく",
+      "おんそく"
+    ],
+    "answer": "えんそく",
+    "explanation": "みんなで でかける ぎょうじは「えんそく」だよ。",
+    "hint": "みんなで でかける たのしい ひだよ。"
+  },
+  {
+    "id": "g2-jp-n35",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「冬休み」の よみかたは どれ？",
+    "choices": [
+      "とうきゅう",
+      "ふゆやすみ",
+      "ふゆきゅう",
+      "とうやすみ"
+    ],
+    "answer": "ふゆやすみ",
+    "explanation": "ふゆの やすみは「ふゆやすみ」と よむよ。",
+    "hint": "おしょうがつの ある きせつの やすみだよ。"
+  },
+  {
+    "id": "g2-jp-n36",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「みんなで 歌う。」の「歌う」の よみかたは？",
+    "choices": [
+      "かう",
+      "うたう",
+      "うだう",
+      "うた"
+    ],
+    "answer": "うたう",
+    "explanation": "こえに だして きょくを うたうよ。",
+    "hint": "おんがくの じかんに する ことだよ。"
+  },
+  {
+    "id": "g2-jp-n37",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「うる」の はんたいの ことばは？",
+    "choices": [
+      "かう",
+      "きく",
+      "みる",
+      "つくる"
+    ],
+    "answer": "かう",
+    "explanation": "うるの はんたいは「かう」だよ。",
+    "hint": "おみせで ものを てに いれる ことだよ。"
+  },
+  {
+    "id": "g2-jp-n38",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「ともだちの ことを 思う。」の「思う」の よみかたは？",
+    "choices": [
+      "おもう",
+      "しう",
+      "おうも",
+      "おも"
+    ],
+    "answer": "おもう",
+    "explanation": "こころの なかで かんがえるのは「おもう」だよ。",
+    "hint": "こころの なかで かんがえる ことだよ。"
+  },
+  {
+    "id": "g2-jp-n39",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「明るい へや」の「明るい」の よみかたは？",
+    "choices": [
+      "あかる",
+      "みょうるい",
+      "あかるい",
+      "めいるい"
+    ],
+    "answer": "あかるい",
+    "explanation": "ひかりが ある へやは「あかるい」と よむよ。",
+    "hint": "くらい へやの はんたいだよ。"
+  },
+  {
+    "id": "g2-jp-n41",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「おもい」の はんたいの ことばは？",
+    "choices": [
+      "あつい",
+      "かたい",
+      "かるい",
+      "つよい"
+    ],
+    "answer": "かるい",
+    "explanation": "おもいの はんたいは「かるい」だよ。",
+    "hint": "もちあげた ときの ようすだよ。"
+  },
+  {
+    "id": "g2-jp-n42",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「みじかい」の はんたいの ことばは？",
+    "choices": [
+      "ながい",
+      "ひろい",
+      "ふとい",
+      "ほそい"
+    ],
+    "answer": "ながい",
+    "explanation": "みじかいの はんたいは「ながい」だよ。",
+    "hint": "ながさの はんたいだよ。"
+  },
+  {
+    "id": "g2-jp-n43",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「はいる」の はんたいの ことばは？",
+    "choices": [
+      "でる",
+      "たつ",
+      "あく",
+      "しまる"
+    ],
+    "answer": "でる",
+    "explanation": "はいるの はんたいは「でる」だよ。",
+    "hint": "なかに はいったら、つぎは どうするかな。"
+  },
+  {
+    "id": "g2-jp-n44",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「ひろい」の はんたいの ことばは？",
+    "choices": [
+      "たかい",
+      "ふとい",
+      "せまい",
+      "はやい"
+    ],
+    "answer": "せまい",
+    "explanation": "ひろいの はんたいは「せまい」だよ。",
+    "hint": "へやの ひろさを かんがえよう。"
+  },
+  {
+    "id": "g2-jp-n45",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「せっかく」の つかいかたで あっているのは？",
+    "choices": [
+      "せっかく あかい はな。",
+      "せっかく きたのに あめだった。",
+      "せっかく おおきい やま。",
+      "せっかく はやく はしった。"
+    ],
+    "answer": "せっかく きたのに あめだった。",
+    "explanation": "「せっかく〜のに」と つかうよ。",
+    "hint": "がんばって したのに、という きもちだよ。"
+  },
+  {
+    "id": "g2-jp-n46",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「とつぜん」の いみは どれ？",
+    "choices": [
+      "きゅうに おこること",
+      "ゆっくり すすむこと",
+      "かならず あること",
+      "いつも あること"
+    ],
+    "answer": "きゅうに おこること",
+    "explanation": "とつぜんは「きゅうに おこること」だよ。",
+    "hint": "おどろくような はやさで おこるよ。"
+  },
+  {
+    "id": "g2-jp-n47",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「げんきが ない」ようすに ちかいのは？",
+    "choices": [
+      "あかるい",
+      "つよい",
+      "つかれている",
+      "じょうぶ"
+    ],
+    "answer": "つかれている",
+    "explanation": "げんきが ない ときは「つかれている」ようすだよ。",
+    "hint": "からだが だるい ときの ようすだよ。"
+  },
+  {
+    "id": "g2-jp-n48",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「まっくら」に にている いみは？",
+    "choices": [
+      "とても しずか",
+      "とても あかるい",
+      "とても はやい",
+      "とても くらい"
+    ],
+    "answer": "とても くらい",
+    "explanation": "まっくらは「とても くらい」ことだよ。",
+    "hint": "ひかりが まったく ない ようすだよ。"
+  },
+  {
+    "id": "g2-japanese-a01",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「元気」の よみかたは どれ？",
+    "choices": [
+      "もとき",
+      "げんぎ",
+      "がんき",
+      "げんき"
+    ],
+    "answer": "げんき",
+    "explanation": "からだの ちょうしが よい ようすは「げんき」だよ。",
+    "hint": "あさから あかるく うごける ようすだよ。"
+  },
+  {
+    "id": "g2-japanese-a02",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「まえ」の はんたいの ことばは？",
+    "choices": [
+      "うえ",
+      "なか",
+      "うしろ",
+      "ひだり"
+    ],
+    "answer": "うしろ",
+    "explanation": "まえの はんたいは「うしろ」だよ。",
+    "hint": "まえと はんたいの むきだよ。"
+  },
+  {
+    "id": "g2-japanese-a03",
+    "grade": 2,
+    "subject": "国語",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「火山が みえる。」の「火山」の よみかたは？",
+    "choices": [
+      "ひやま",
+      "かやま",
+      "かざん",
+      "ひさん"
+    ],
+    "answer": "かざん",
+    "explanation": "ひを ふく やまは「かざん」と よむよ。",
+    "hint": "ひを ふく やまの ことだよ。"
+  }
 ];
-
-// 追加問題（2026-11-01 点検での拡充）
-window.QUESTION_BANK['2-japanese'] = window.QUESTION_BANK['2-japanese'].concat([
- {
-  "id": "g2-japanese-a01", "cat": "漢字",
-  "grade": 2,
-  "subject": "国語",
-  "type": "choice",
-  "question": "「元気」の読み方は？",
-  "choices": [
-   "げんき",
-   "がんき",
-   "げんぎ",
-   "もとき"
-  ],
-  "answer": "げんき",
-  "hint": "からだの ちょうしが よい ようすだよ。"
- },
- {
-  "id": "g2-japanese-a02", "cat": "ことば",
-  "grade": 2,
-  "subject": "国語",
-  "type": "choice",
-  "question": "「上」の はんたいの いみの ことばは？",
-  "choices": [
-   "下",
-   "中",
-   "左",
-   "右"
-  ],
-  "answer": "下",
-  "hint": "上と下は、はんたいの いみだよ。"
- },
- {
-  "id": "g2-japanese-a03", "cat": "漢字",
-  "grade": 2,
-  "subject": "国語",
-  "type": "choice",
-  "question": "「火山」の「山」の読み方は？",
-  "choices": [
-   "ざん",
-   "やま",
-   "たん",
-   "さんま"
-  ],
-  "answer": "ざん",
-  "hint": "「かざん」と読むよ。"
- }
-]);
