@@ -108,12 +108,108 @@ window.QUESTION_BANK_EXTRA['1-math'] = [
 ];
 
 window.QUESTION_BANK_EXTRA['2-math'] = [
-  { id: 'g2-math-type-001', grade: 2, subject: '算数', cat: '計算', type: 'choice', question: '47 + 28 は いくつ？', answer: '75', choices: ['57', '74', '65', '75'], hint: '一のくらいから たして、くり上がりに 気をつけよう。', explanation: '7 + 8 = 15。十のくらいに1を くり上げて、40 + 20 + 10 + 5 = 75だよ。' },
-  { id: 'g2-math-type-002', grade: 2, subject: '算数', cat: '計算', type: 'choice', question: '83 - 46 は いくつ？', answer: '37', choices: ['43', '37', '73', '47'], hint: '一のくらいで ひけないときは、十のくらいから くり下げよう。', explanation: '83を 70と13に 分けると、13 - 6 = 7、70 - 40 = 30。あわせて37だよ。' },
-  { id: 'g2-math-type-003', grade: 2, subject: '算数', cat: '計算', type: 'choice', question: '7 × 3 は いくつ？', answer: '21', choices: ['21', '10', '24', '12'], hint: '7を 3回 たすことと 同じだよ。', explanation: '7 + 7 + 7 = 21。だから 7 × 3 = 21だよ。' },
-  { id: 'g2-math-type-004', grade: 2, subject: '算数', cat: '計算', type: 'choice', question: '5 × 6 は いくつ？', answer: '30', choices: ['35', '25', '30', '11'], hint: '5のだんを 思い出そう。', explanation: '5を 6回 たすと 30。5 × 6 = 30だよ。' },
-  { id: 'g2-math-type-005', grade: 2, subject: '算数', cat: '単位・量', type: 'choice', question: '1L は 何dL？', answer: '10', choices: ['10', '100', '9', '20'], hint: '1Lは 10この 1dLに 分けられるよ。', explanation: '1L = 10dL。1dLが10こ あつまると 1Lだよ。' },
-  { id: 'g2-math-type-006', grade: 2, subject: '算数', cat: '単位・量', type: 'choice', question: '2m35cm は 何cm？', answer: '235', choices: ['325', '253', '205', '235'], hint: '1mは 100cm。2mを cmに なおしてから たそう。', explanation: '2m = 200cm。200cm + 35cm = 235cmだよ。' }
+  {
+    "id": "g2-math-type-001",
+    "grade": 2,
+    "subject": "算数",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "47 ＋ 28 は いくつ？",
+    "choices": [
+      "65",
+      "85",
+      "57",
+      "75"
+    ],
+    "answer": "75",
+    "explanation": "1の くらいは 7＋8＝15で、1 くりあがるよ。こたえは 75だよ。",
+    "hint": "28を わけて、47に たしてみよう。"
+  },
+  {
+    "id": "g2-math-type-002",
+    "grade": 2,
+    "subject": "算数",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "83 － 46 は いくつ？",
+    "choices": [
+      "47",
+      "27",
+      "37",
+      "73"
+    ],
+    "answer": "37",
+    "explanation": "1の くらいが ひけないので、10を かりて ひくよ。こたえは 37だよ。",
+    "hint": "83から 46を ひくよ。くらいに きをつけよう。"
+  },
+  {
+    "id": "g2-math-type-003",
+    "grade": 2,
+    "subject": "算数",
+    "cat": "かけざん",
+    "type": "choice",
+    "question": "7 × 3 の こたえは？",
+    "choices": [
+      "14",
+      "21",
+      "28",
+      "18"
+    ],
+    "answer": "21",
+    "explanation": "7×3は、7が 3こで 21だよ。",
+    "hint": "7が 3こ あると かんがえよう。"
+  },
+  {
+    "id": "g2-math-type-004",
+    "grade": 2,
+    "subject": "算数",
+    "cat": "かけざん",
+    "type": "choice",
+    "question": "5 × 6 の こたえは？",
+    "choices": [
+      "25",
+      "30",
+      "35",
+      "24"
+    ],
+    "answer": "30",
+    "explanation": "5×6は、5が 6こで 30だよ。",
+    "hint": "5が 6こ あると かんがえよう。"
+  },
+  {
+    "id": "g2-math-type-005",
+    "grade": 2,
+    "subject": "算数",
+    "cat": "かさ",
+    "type": "choice",
+    "question": "3Lは なんdL？",
+    "choices": [
+      "30dL",
+      "3dL",
+      "13dL",
+      "300dL"
+    ],
+    "answer": "30dL",
+    "explanation": "1Lが 10dLだから、3Lは 30dLだよ。",
+    "hint": "10dLが 3こ あるよ。"
+  },
+  {
+    "id": "g2-math-type-006",
+    "grade": 2,
+    "subject": "算数",
+    "cat": "ながさ",
+    "type": "choice",
+    "question": "2m35cmは なんcm？",
+    "choices": [
+      "325cm",
+      "253cm",
+      "205cm",
+      "235cm"
+    ],
+    "answer": "235cm",
+    "explanation": "2mは 200cmだから、35cmと あわせて 235cmだよ。",
+    "hint": "2mを cmに なおそう。"
+  }
 ];
 
 window.QUESTION_BANK_EXTRA['3-math'] = [
