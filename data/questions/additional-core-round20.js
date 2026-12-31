@@ -1768,7 +1768,7 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「ちぢむ」の正しい書き方は？",
+    "question": "ふくが ちいさく なることを なんと かく？",
     "choices": [
       "ちじむ",
       "ちぢん",
@@ -1776,7 +1776,8 @@ const ROUND20_QUESTIONS = [
       "ちじん"
     ],
     "answer": "ちぢむ",
-    "explanation": "「ちぢむ」と書くよ。"
+    "explanation": "「ちぢむ」と かくよ。",
+    "hint": "てんてんの つく もじに きをつけよう。"
   },
   {
     "id": "g2-round20-japanese-112",
@@ -1832,15 +1833,16 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「わたし（　） がっこうへ いく。」に入るのは？",
+    "question": "「わたし（　）がっこうへ いく。」はいるのは？",
     "choices": [
+      "わ",
       "を",
       "へ",
-      "は",
-      "わ"
+      "は"
     ],
     "answer": "は",
-    "explanation": "「わたしは」と書くよ。音は「わ」でも「は」と書くよ。"
+    "explanation": "「わたしは」と かくよ。おとは「わ」でも「は」と かくよ。",
+    "hint": "「わたし」の あとに つくよ。"
   },
   {
     "id": "g1-round20-japanese-116",
@@ -1848,15 +1850,16 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「ほん（　） よむ。」に入るのは？",
+    "question": "「ほん（　）よむ。」はいるのは？",
     "choices": [
+      "を",
       "へ",
       "お",
-      "は",
-      "を"
+      "は"
     ],
     "answer": "を",
-    "explanation": "「ほんを」と書くよ。"
+    "explanation": "「ほんを」と かくよ。",
+    "hint": "よむものの あとに つくよ。"
   },
   {
     "id": "g1-round20-japanese-117",
@@ -1864,15 +1867,16 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「がっこう（　） いく。」に入るのは？",
+    "question": "「がっこう（　）いく。」はいるのは？",
     "choices": [
+      "を",
       "へ",
       "え",
-      "は",
-      "を"
+      "は"
     ],
     "answer": "へ",
-    "explanation": "「がっこうへ」と書くよ。音は「え」でも「へ」と書くよ。"
+    "explanation": "「がっこうへ」と かくよ。おとは「え」でも「へ」と かくよ。",
+    "hint": "いく ところの あとに つくよ。"
   },
   {
     "id": "g1-round20-japanese-118",
@@ -1880,15 +1884,16 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「おとうさん」の正しい書き方は？",
+    "question": "ちちのことを なんと かく？",
     "choices": [
+      "おとおさん",
       "おとーさん",
       "おとうさん",
-      "おとさん",
-      "おとおさん"
+      "おとさん"
     ],
     "answer": "おとうさん",
-    "explanation": "「おとうさん」と書くよ。"
+    "explanation": "「おとうさん」と かくよ。「と」の つぎは「う」だよ。",
+    "hint": "のばす おとに きをつけよう。"
   },
   {
     "id": "g2-round20-japanese-119",
@@ -1912,7 +1917,7 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「きょう」の正しい書き方は？",
+    "question": "「（　）は あめだ。」きょうに あうのは？",
     "choices": [
       "きよう",
       "きょお",
@@ -1920,7 +1925,8 @@ const ROUND20_QUESTIONS = [
       "きょう"
     ],
     "answer": "きょう",
-    "explanation": "小さい「ょ」を使って「きょう」と書くよ。"
+    "explanation": "「きょうは あめだ」と かくよ。ちいさい「ょ」を つかうよ。",
+    "hint": "ちいさい もじが あるものを さがそう。"
   },
   {
     "id": "g1-round20-japanese-121",
@@ -1928,7 +1934,7 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「きって」の正しい書き方は？",
+    "question": "てがみに はるものは なんと かく？",
     "choices": [
       "きって",
       "きつて",
@@ -1936,7 +1942,8 @@ const ROUND20_QUESTIONS = [
       "きて"
     ],
     "answer": "きって",
-    "explanation": "小さい「っ」を使って「きって」と書くよ。"
+    "explanation": "「きって」と かくよ。ちいさい「っ」を つかうよ。",
+    "hint": "ちょっと とまる おとに きをつけよう。"
   },
   {
     "id": "g2-round20-japanese-122",

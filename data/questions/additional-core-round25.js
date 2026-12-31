@@ -6,9 +6,9 @@ const ROUND25_QUESTIONS = [
     "id": "g1-round25-japanese-001",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「大人」の読み方は？",
+    "question": "『大人』の よみかたは？",
     "choices": [
       "だいじん",
       "おとな",
@@ -16,15 +16,16 @@ const ROUND25_QUESTIONS = [
       "たいじん"
     ],
     "answer": "おとな",
-    "explanation": "「大人」は「おとな」と読むよ。子どもに対して、大きくなった人だよ。"
+    "explanation": "「おとな」と よむよ。こどもより おおきく なった ひとだよ。",
+    "hint": "こどもでは ない ひとだよ。"
   },
   {
     "id": "g1-round25-japanese-002",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「上手」の読み方は？",
+    "question": "『上手』の よみかたは？",
     "choices": [
       "うえて",
       "かみて",
@@ -32,15 +33,16 @@ const ROUND25_QUESTIONS = [
       "じょうて"
     ],
     "answer": "じょうず",
-    "explanation": "「上手」の読みは「じょうず」だよ。物事をうまくできることだよ。"
+    "explanation": "「じょうず」と よむよ。うまく できることだよ。",
+    "hint": "えを かくのが うまい、の ことばだよ。"
   },
   {
     "id": "g1-round25-japanese-003",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「下手」の読み方は？",
+    "question": "『下手』の よみかたは？",
     "choices": [
       "したて",
       "げた",
@@ -48,15 +50,16 @@ const ROUND25_QUESTIONS = [
       "へた"
     ],
     "answer": "へた",
-    "explanation": "「下手」は「へた」。物事をうまくできないことだよ。"
+    "explanation": "「へた」と よむよ。うまく できないことだよ。",
+    "hint": "じょうずの はんたいだよ。"
   },
   {
     "id": "g1-round25-japanese-004",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「入口」の読み方は？",
+    "question": "『入口』の よみかたは？",
     "choices": [
       "いりぐち",
       "にゅうくち",
@@ -64,15 +67,16 @@ const ROUND25_QUESTIONS = [
       "はいりぐち"
     ],
     "answer": "いりぐち",
-    "explanation": "「入口」は「いりぐち」と読むよ。入るための所だよ。"
+    "explanation": "「いりぐち」と よむよ。なかへ はいる ところだよ。",
+    "hint": "はいるときに とおるところだよ。"
   },
   {
     "id": "g1-round25-japanese-005",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「出口」の読み方は？",
+    "question": "『出口』の よみかたは？",
     "choices": [
       "しゅつくち",
       "でぐち",
@@ -80,15 +84,16 @@ const ROUND25_QUESTIONS = [
       "だしぐち"
     ],
     "answer": "でぐち",
-    "explanation": "「出口」の読みは「でぐち」だよ。出るための所だよ。"
+    "explanation": "「でぐち」と よむよ。そとへ でるところだよ。",
+    "hint": "でるときに とおるところだよ。"
   },
   {
     "id": "g1-round25-japanese-006",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「花火」の読み方は？",
+    "question": "『花火』の よみかたは？",
     "choices": [
       "かひ",
       "はなひ",
@@ -96,15 +101,16 @@ const ROUND25_QUESTIONS = [
       "かび"
     ],
     "answer": "はなび",
-    "explanation": "「花火」は「はなび」。夜空に光って開く、きれいな火だよ。"
+    "explanation": "「はなび」と よむよ。よるの そらで ひかって ひらくものだよ。",
+    "hint": "なつの よるに みることが おおいよ。"
   },
   {
     "id": "g1-round25-japanese-007",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「小鳥」の読み方は？",
+    "question": "『小鳥』の よみかたは？",
     "choices": [
       "しょうちょう",
       "こちょう",
@@ -112,15 +118,16 @@ const ROUND25_QUESTIONS = [
       "ことり"
     ],
     "answer": "ことり",
-    "explanation": "「小鳥」は「ことり」と読むよ。小さな鳥のことだよ。"
+    "explanation": "「ことり」と よむよ。ちいさな とりのことだよ。",
+    "hint": "ちいさい とりを おもいうかべよう。"
   },
   {
     "id": "g1-round25-japanese-008",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「白鳥」の読み方は？",
+    "question": "『白鳥』の よみかたは？",
     "choices": [
       "はくちょう",
       "しろとり",
@@ -128,15 +135,16 @@ const ROUND25_QUESTIONS = [
       "びゃくちょう"
     ],
     "answer": "はくちょう",
-    "explanation": "「白鳥」の読みは「はくちょう」だよ。白くて首の長い鳥だよ。"
+    "explanation": "「はくちょう」と よむよ。しろくて くびの ながい とりだよ。",
+    "hint": "みずうみに いる しろい とりだよ。"
   },
   {
     "id": "g1-round25-japanese-009",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「手足」の読み方は？",
+    "question": "『手足』の よみかたは？",
     "choices": [
       "しゅそく",
       "てあし",
@@ -144,15 +152,16 @@ const ROUND25_QUESTIONS = [
       "しゅあし"
     ],
     "answer": "てあし",
-    "explanation": "「手足」は「てあし」。手と足のことだよ。"
+    "explanation": "「てあし」と よむよ。てと あしのことだよ。",
+    "hint": "ものを もつところと あるくところだよ。"
   },
   {
     "id": "g1-round25-japanese-010",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「足音」の読み方は？",
+    "question": "『足音』の よみかたは？",
     "choices": [
       "そくおん",
       "あしおん",
@@ -160,15 +169,16 @@ const ROUND25_QUESTIONS = [
       "そくおと"
     ],
     "answer": "あしおと",
-    "explanation": "「足音」は「あしおと」と読むよ。歩くときに足から出る音だよ。"
+    "explanation": "「あしおと」と よむよ。あるくときに あしから でる おとだよ。",
+    "hint": "あるくと きこえる おとだよ。"
   },
   {
     "id": "g1-round25-japanese-011",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「王子」の読み方は？",
+    "question": "『王子』の よみかたは？",
     "choices": [
       "おうこ",
       "わんじ",
@@ -176,15 +186,16 @@ const ROUND25_QUESTIONS = [
       "おうじ"
     ],
     "answer": "おうじ",
-    "explanation": "「王子」の読みは「おうじ」だよ。王の男の子だよ。"
+    "explanation": "「おうじ」と よむよ。おうさまの こどものことだよ。",
+    "hint": "おしろに すむ こどもだよ。"
   },
   {
     "id": "g1-round25-japanese-012",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「村人」の読み方は？",
+    "question": "『村人』の よみかたは？",
     "choices": [
       "むらびと",
       "そんじん",
@@ -192,15 +203,16 @@ const ROUND25_QUESTIONS = [
       "そんびと"
     ],
     "answer": "むらびと",
-    "explanation": "「村人」は「むらびと」。村に住む人だよ。"
+    "explanation": "「むらびと」と よむよ。むらに すむ ひとだよ。",
+    "hint": "むらで くらす ひとだよ。"
   },
   {
     "id": "g1-round25-japanese-013",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「目玉」の読み方は？",
+    "question": "『目玉』の よみかたは？",
     "choices": [
       "もくぎょく",
       "めだま",
@@ -208,15 +220,16 @@ const ROUND25_QUESTIONS = [
       "もくだま"
     ],
     "answer": "めだま",
-    "explanation": "「目玉」は「めだま」と読むよ。目の丸い部分だよ。"
+    "explanation": "「めだま」と よむよ。めの まるい ぶぶんだよ。",
+    "hint": "めの なかの まるいところだよ。"
   },
   {
     "id": "g1-round25-japanese-014",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「一人」の読み方は？",
+    "question": "『一人』の よみかたは？",
     "choices": [
       "いちにん",
       "ひとにん",
@@ -224,15 +237,16 @@ const ROUND25_QUESTIONS = [
       "いちり"
     ],
     "answer": "ひとり",
-    "explanation": "「一人」の読みは「ひとり」だよ。一人の人のことだよ。"
+    "explanation": "「ひとり」と よむよ。かずが 1にんのことだよ。",
+    "hint": "じぶん だけの ときだよ。"
   },
   {
     "id": "g1-round25-japanese-015",
     "grade": 1,
     "subject": "国語",
-    "cat": "漢字",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「二人」の読み方は？",
+    "question": "『二人』の よみかたは？",
     "choices": [
       "ににん",
       "ふたにん",
@@ -240,15 +254,16 @@ const ROUND25_QUESTIONS = [
       "ふたり"
     ],
     "answer": "ふたり",
-    "explanation": "「二人」は「ふたり」。二人の人のことだよ。"
+    "explanation": "「ふたり」と よむよ。かずが 2にんのことだよ。",
+    "hint": "ともだちと じぶんで 2にんだよ。"
   },
   {
     "id": "g1-round25-japanese-016",
     "grade": 1,
     "subject": "国語",
-    "cat": "反対語",
+    "cat": "はんたいのことば",
     "type": "choice",
-    "question": "「ぬれている」の反対の言葉はどれ？",
+    "question": "「ぬれている」の はんたいは？",
     "choices": [
       "かわいている",
       "あたたかい",
@@ -256,15 +271,16 @@ const ROUND25_QUESTIONS = [
       "うるさい"
     ],
     "answer": "かわいている",
-    "explanation": "水がついていない状態を「かわいている」と言うよ。"
+    "explanation": "みずが ついて いないと「かわいている」と いうよ。",
+    "hint": "みずが ない ようすだよ。"
   },
   {
     "id": "g1-round25-japanese-017",
     "grade": 1,
     "subject": "国語",
-    "cat": "反対語",
+    "cat": "はんたいのことば",
     "type": "choice",
-    "question": "「あつい本」の「あつい」の反対はどれ？",
+    "question": "「あつい ほん」の「あつい」の はんたいは？",
     "choices": [
       "かるい",
       "うすい",
@@ -272,7 +288,8 @@ const ROUND25_QUESTIONS = [
       "せまい"
     ],
     "answer": "うすい",
-    "explanation": "本の厚さの反対は「うすい」だよ。"
+    "explanation": "ほんの あつさの はんたいは うすいだよ。",
+    "hint": "ほんの ぶあつさを かんがえよう。"
   },
   {
     "id": "g1-round25-japanese-018",
@@ -280,7 +297,7 @@ const ROUND25_QUESTIONS = [
     "subject": "国語",
     "cat": "ことば",
     "type": "choice",
-    "question": "「たくさん」と同じような意味の言葉はどれ？",
+    "question": "「たくさん」と にた いみの ことばは？",
     "choices": [
       "すこし",
       "たまに",
@@ -288,7 +305,8 @@ const ROUND25_QUESTIONS = [
       "ゆっくり"
     ],
     "answer": "いっぱい",
-    "explanation": "「たくさん」も「いっぱい」も、数が多いことだよ。"
+    "explanation": "「たくさん」も「いっぱい」も かずが おおいことだよ。",
+    "hint": "おおい ようすの ことばだよ。"
   },
   {
     "id": "g1-round25-japanese-019",
@@ -296,47 +314,50 @@ const ROUND25_QUESTIONS = [
     "subject": "国語",
     "cat": "ことば",
     "type": "choice",
-    "question": "「どきどきする」は、どんな気持ち？",
+    "question": "「どきどきする」は どんな きもち？",
     "choices": [
-      "ねむい気持ち",
-      "おなかがすいた気持ち",
-      "つめたい気持ち",
-      "きんちょうしたり、わくわくしたりする気持ち"
+      "ねむい きもち",
+      "おなかが すいた きもち",
+      "つめたい きもち",
+      "むねが はやく うつ きもち"
     ],
-    "answer": "きんちょうしたり、わくわくしたりする気持ち",
-    "explanation": "心臓が速く打つような気持ちを表すよ。"
+    "answer": "むねが はやく うつ きもち",
+    "explanation": "うれしいときや きんちょうしたときに むねが どきどきするよ。",
+    "hint": "むねの おとを おもいうかべよう。"
   },
   {
     "id": "g1-round25-japanese-020",
     "grade": 1,
     "subject": "国語",
-    "cat": "反対語",
+    "cat": "はんたいのことば",
     "type": "choice",
-    "question": "「ひろいへや」の「ひろい」の反対はどれ？",
+    "question": "「せまい へや」の「せまい」の はんたいは？",
     "choices": [
-      "せまい",
+      "ひろい",
       "ふかい",
       "たかい",
       "おもい"
     ],
-    "answer": "せまい",
-    "explanation": "広さの反対は「せまい」だよ。"
+    "answer": "ひろい",
+    "explanation": "へやの ひろさの はんたいは ひろいだよ。",
+    "hint": "ひろさの はんたいだよ。"
   },
   {
     "id": "g1-round25-japanese-021",
     "grade": 1,
     "subject": "国語",
-    "cat": "ことわざ",
+    "cat": "ことば",
     "type": "choice",
-    "question": "「はやおきは三文の徳」は、どんな意味？",
+    "question": "「はやおき」は どんなこと？",
     "choices": [
-      "早く寝ると損をする",
-      "早起きするとよいことがある",
-      "朝はお金がもらえる",
-      "早く走ると得をする"
+      "あさ ごはんを たべること",
+      "あさ はやく おきること",
+      "よる おそく ねること",
+      "はやく はしること"
     ],
-    "answer": "早起きするとよいことがある",
-    "explanation": "早起きのよさを言ったことわざだよ。"
+    "answer": "あさ はやく おきること",
+    "explanation": "はやおきは あさ はやく おきることだよ。",
+    "hint": "あさの ことばだよ。"
   },
   {
     "id": "g1-round25-japanese-022",
@@ -344,31 +365,33 @@ const ROUND25_QUESTIONS = [
     "subject": "国語",
     "cat": "ことわざ",
     "type": "choice",
-    "question": "「ちりもつもれば山となる」は、どんな意味？",
+    "question": "「ちりも つもれば やまとなる」は どんな いみ？",
     "choices": [
-      "ごみは山に捨てる",
-      "山にはちりが多い",
-      "小さなことも集まれば大きくなる",
-      "集めると重くなるだけ"
+      "ごみは やまに すてる",
+      "やまには ちりが おおい",
+      "ちいさなことも あつまれば おおきくなる",
+      "あつめると おもくなるだけ"
     ],
-    "answer": "小さなことも集まれば大きくなる",
-    "explanation": "少しずつの積み重ねが大事だよ。"
+    "answer": "ちいさなことも あつまれば おおきくなる",
+    "explanation": "すこしずつ あつまると おおきくなる いみだよ。",
+    "hint": "ちいさなものが たくさん あつまる ようすだよ。"
   },
   {
     "id": "g1-round25-japanese-023",
     "grade": 1,
     "subject": "国語",
-    "cat": "ことわざ",
+    "cat": "ことば",
     "type": "choice",
-    "question": "「笑う門には福来る」は、どんな意味？",
+    "question": "「にこにこ」は どんな きもちの かお？",
     "choices": [
-      "笑うと門が開く",
-      "福は門から入るだけ",
-      "笑う人はお金持ち",
-      "笑いの多い家には幸せが来る"
+      "ねむい きもち",
+      "さむい きもち",
+      "おなかが すいた きもち",
+      "うれしい きもち"
     ],
-    "answer": "笑いの多い家には幸せが来る",
-    "explanation": "明るく笑うことのよさを言っているよ。"
+    "answer": "うれしい きもち",
+    "explanation": "うれしいときに にこにこ わらうよ。",
+    "hint": "わらっている かおを おもいうかべよう。"
   },
   {
     "id": "g1-round25-japanese-024",
@@ -376,15 +399,16 @@ const ROUND25_QUESTIONS = [
     "subject": "国語",
     "cat": "ことば",
     "type": "choice",
-    "question": "「耳をかたむける」は、どんなこと？",
+    "question": "「みみを かたむける」は どんなこと？",
     "choices": [
-      "注意して聞くこと",
-      "耳をさわること",
-      "聞こえないふりをすること",
-      "大きな声を出すこと"
+      "よく きくこと",
+      "みみを さわること",
+      "きこえない ふりを すること",
+      "おおきな こえを だすこと"
     ],
-    "answer": "注意して聞くこと",
-    "explanation": "よく聞こうとする様子だよ。"
+    "answer": "よく きくこと",
+    "explanation": "よく きこうと する ようすだよ。",
+    "hint": "みみで することだよ。"
   },
   {
     "id": "g1-round25-japanese-025",
@@ -392,55 +416,58 @@ const ROUND25_QUESTIONS = [
     "subject": "国語",
     "cat": "ことば",
     "type": "choice",
-    "question": "「手をかす」は、どんなこと？",
+    "question": "「てを かす」は どんなこと？",
     "choices": [
-      "手を洗うこと",
-      "手伝うこと",
-      "手を振ること",
-      "手をつなぐこと"
+      "てを あらうこと",
+      "たすけること",
+      "てを ふること",
+      "てを つなぐこと"
     ],
-    "answer": "手伝うこと",
-    "explanation": "困っている人を助けることだよ。"
+    "answer": "たすけること",
+    "explanation": "こまっている ひとを たすけることだよ。",
+    "hint": "ともだちが こまったときに することだよ。"
   },
   {
     "id": "g1-round25-japanese-026",
     "grade": 1,
     "subject": "国語",
-    "cat": "主語・述語",
+    "cat": "よみとり",
     "type": "choice",
-    "question": "「ねこが ねる。」の主語はどれ？",
+    "question": "「ねこが ねる。」ねるのは だれ？",
     "choices": [
-      "ねる",
+      "とり",
+      "うさぎ",
       "ねこ",
-      "ねこが",
-      "が ねる"
+      "いぬ"
     ],
-    "answer": "ねこが",
-    "explanation": "「何が」に当たるのが主語だよ。"
+    "answer": "ねこ",
+    "explanation": "「ねこが ねる」と あるよ。ねるのは ねこだよ。",
+    "hint": "ねる どうぶつの なまえだよ。"
   },
   {
     "id": "g1-round25-japanese-027",
     "grade": 1,
     "subject": "国語",
-    "cat": "主語・述語",
+    "cat": "よみとり",
     "type": "choice",
-    "question": "「とりが うたう。」の述語はどれ？",
+    "question": "「とりが うたう。」とりは なにを する？",
     "choices": [
-      "とりが",
-      "とり",
-      "が",
+      "とぶ",
+      "ねる",
+      "たべる",
       "うたう"
     ],
     "answer": "うたう",
-    "explanation": "「どうする」に当たるのが述語だよ。"
+    "explanation": "とりは うたうよ。ぶんに そう かいてあるよ。",
+    "hint": "ぶんの さいごを みよう。"
   },
   {
     "id": "g1-round25-japanese-028",
     "grade": 1,
     "subject": "国語",
-    "cat": "指示語",
+    "cat": "ことば",
     "type": "choice",
-    "question": "話している人の近くにある物を指す言葉はどれ？",
+    "question": "じぶんの ちかくに あるものを さす ことばは？",
     "choices": [
       "これ",
       "あれ",
@@ -448,39 +475,42 @@ const ROUND25_QUESTIONS = [
       "どれ"
     ],
     "answer": "これ",
-    "explanation": "自分の近くは「これ」と言うよ。"
+    "explanation": "じぶんの ちかくは「これ」と いうよ。",
+    "hint": "てで さわれるくらい ちかいものだよ。"
   },
   {
     "id": "g1-round25-japanese-029",
     "grade": 1,
     "subject": "国語",
-    "cat": "文のきまり",
+    "cat": "よみとり",
     "type": "choice",
-    "question": "「雨がふった。（　）家にいた。」に入る言葉はどれ？",
+    "question": "「あめが ふったので、いえに いた。」なぜ いえに いた？",
     "choices": [
-      "しかし",
-      "だから",
-      "たとえば",
-      "ところで"
+      "よるに なったから",
+      "あめが ふったから",
+      "ゆきが ふったから",
+      "かぜが つよかったから"
     ],
-    "answer": "だから",
-    "explanation": "理由と結果をつなぐ言葉だよ。"
+    "answer": "あめが ふったから",
+    "explanation": "あめが ふったので いえに いたよ。",
+    "hint": "ぶんの はじめを よもう。"
   },
   {
     "id": "g1-round25-japanese-030",
     "grade": 1,
     "subject": "国語",
-    "cat": "修飾語",
+    "cat": "ことば",
     "type": "choice",
-    "question": "「あかい りんご」で「あかい」は何をくわしくしている？",
+    "question": "「おおきな いぬ」で「おおきな」は なにの ようす？",
     "choices": [
-      "あかい",
-      "色",
-      "りんご",
-      "味"
+      "いえ",
+      "き",
+      "いぬ",
+      "ねこ"
     ],
-    "answer": "りんご",
-    "explanation": "「あかい」はりんごの様子を表しているよ。"
+    "answer": "いぬ",
+    "explanation": "「おおきな」は いぬの おおきさを あらわすよ。",
+    "hint": "「おおきな」の つぎの ことばを みよう。"
   },
   {
     "id": "g2-round25-japanese-031",
