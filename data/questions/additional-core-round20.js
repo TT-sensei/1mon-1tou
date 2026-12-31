@@ -742,33 +742,35 @@ const ROUND20_QUESTIONS = [
     "id": "g2-round20-japanese-047",
     "grade": 2,
     "subject": "国語",
-    "cat": "画数・筆順",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「山」は何画？",
+    "question": "「山に のぼる。」の「山」の よみかたは？",
     "choices": [
-      "5画",
-      "2画",
-      "3画",
-      "4画"
+      "もり",
+      "やま",
+      "かわ",
+      "さん"
     ],
-    "answer": "3画",
-    "explanation": "「山」は3画で書くよ。"
+    "answer": "やま",
+    "explanation": "たかく そびえる ところは「やま」と よむよ。",
+    "hint": "たかく そびえる ところだよ。"
   },
   {
     "id": "g2-round20-japanese-048",
     "grade": 2,
     "subject": "国語",
-    "cat": "画数・筆順",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「川」は何画？",
+    "question": "「川で あそぶ。」の「川」の よみかたは？",
     "choices": [
-      "2画",
-      "4画",
-      "5画",
-      "3画"
+      "せん",
+      "いけ",
+      "うみ",
+      "かわ"
     ],
-    "answer": "3画",
-    "explanation": "「川」は3画で書くよ。"
+    "answer": "かわ",
+    "explanation": "みずが ながれる ところは「かわ」と よむよ。",
+    "hint": "みずが ながれるところだよ。"
   },
   {
     "id": "g3-round20-japanese-049",
@@ -854,33 +856,35 @@ const ROUND20_QUESTIONS = [
     "id": "g2-round20-japanese-054",
     "grade": 2,
     "subject": "国語",
-    "cat": "画数・筆順",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「十」は、まずどちらを書く？",
+    "question": "「十こ」の よみかたは どれ？",
     "choices": [
-      "縦の線",
-      "横の線",
-      "点",
-      "はらい"
+      "じゅうこ",
+      "じゅっこ",
+      "しこ",
+      "とおこ"
     ],
-    "answer": "横の線",
-    "explanation": "「十」は横の線から書くよ。"
+    "answer": "じゅっこ",
+    "explanation": "「じゅっこ」と よむよ。",
+    "hint": "かずを かぞえるときの よみかただよ。"
   },
   {
     "id": "g2-round20-japanese-055",
     "grade": 2,
     "subject": "国語",
-    "cat": "画数・筆順",
+    "cat": "かんじ",
     "type": "choice",
-    "question": "「人」は、まずどちらを書く？",
+    "question": "「人が くる。」の「人」の よみかたは？",
     "choices": [
-      "横の線",
-      "点",
-      "左のはらい",
-      "右のはらい"
+      "にん",
+      "じん",
+      "いぬ",
+      "ひと"
     ],
-    "answer": "左のはらい",
-    "explanation": "「人」は左のはらいから書くよ。"
+    "answer": "ひと",
+    "explanation": "「ひとが くる」と よむよ。",
+    "hint": "ぼくや わたしの なかまだよ。"
   },
   {
     "id": "g3-round20-japanese-056",
@@ -1785,7 +1789,7 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「はなぢ」の正しい書き方は？",
+    "question": "「はなから ちが でること」を なんと いう？",
     "choices": [
       "はなち",
       "はなに",
@@ -1793,7 +1797,8 @@ const ROUND20_QUESTIONS = [
       "はなぢ"
     ],
     "answer": "はなぢ",
-    "explanation": "「はなぢ」と書くよ。"
+    "explanation": "はなから でる ちは「はなぢ」と かくよ。",
+    "hint": "はなから でる あかい ものの なまえだよ。"
   },
   {
     "id": "g2-round20-japanese-113",
@@ -1801,15 +1806,16 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「つづく」の正しい書き方は？",
+    "question": "「おはなしが つぎへ すすむこと」は どれ？",
     "choices": [
-      "つづく",
-      "つぬく",
+      "つつく",
       "つずく",
-      "つつく"
+      "つぬく",
+      "つづく"
     ],
     "answer": "つづく",
-    "explanation": "「つづく」と書くよ。"
+    "explanation": "おはなしが つぎへ すすむのは「つづく」と かくよ。",
+    "hint": "おはなしの つづきが ある ときの ことばだよ。"
   },
   {
     "id": "g2-round20-japanese-114",
@@ -1817,15 +1823,16 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「てづくり」の正しい書き方は？",
+    "question": "「てで つくったもの」は どれ？",
     "choices": [
-      "てずくり",
       "てづくり",
       "てつくり",
+      "てずくり",
       "てぬくり"
     ],
     "answer": "てづくり",
-    "explanation": "「てづくり」と書くよ。"
+    "explanation": "てで つくるものは「てづくり」と かくよ。",
+    "hint": "てで つくった ものの ことだよ。"
   },
   {
     "id": "g1-round20-japanese-115",
@@ -1901,15 +1908,16 @@ const ROUND20_QUESTIONS = [
     "subject": "国語",
     "cat": "かなづかい",
     "type": "choice",
-    "question": "「せんせい」の正しい書き方は？",
+    "question": "「がっこうで おしえる ひと」は どれ？",
     "choices": [
       "せんせ",
       "せんせえ",
-      "せんせい",
-      "せんせー"
+      "せんせー",
+      "せんせい"
     ],
     "answer": "せんせい",
-    "explanation": "「せんせい」と書くよ。"
+    "explanation": "がっこうで おしえる ひとは「せんせい」と かくよ。",
+    "hint": "がっこうで みんなに おしえる ひとだよ。"
   },
   {
     "id": "g1-round20-japanese-120",
@@ -1949,17 +1957,18 @@ const ROUND20_QUESTIONS = [
     "id": "g2-round20-japanese-122",
     "grade": 2,
     "subject": "国語",
-    "cat": "かなづかい",
+    "cat": "かたかな",
     "type": "choice",
-    "question": "カタカナで書く言葉はどれ？",
+    "question": "カタカナで かく ことばは どれ？",
     "choices": [
       "かわ",
-      "テレビ",
       "さくら",
+      "テレビ",
       "やま"
     ],
     "answer": "テレビ",
-    "explanation": "外国から入ってきた言葉はカタカナで書くことが多いよ。"
+    "explanation": "テレビは カタカナで かく ことばだよ。",
+    "hint": "がいこくから きた ことばを さがそう。"
   },
   {
     "id": "g3-round20-japanese-123",

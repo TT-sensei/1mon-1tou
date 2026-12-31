@@ -380,289 +380,307 @@ const ROUND26_QUESTIONS = [
     "id": "g2-round26-math-023",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "たしざん",
     "type": "choice",
-    "question": "46＋37は いくつ？",
+    "question": "46 ＋ 37 は いくつ？",
     "choices": [
-      "83",
       "73",
+      "83",
       "93",
-      "81"
+      "38"
     ],
     "answer": "83",
-    "explanation": "一の位から順にたすと、46＋37＝83だよ。"
+    "explanation": "1の くらいは 6＋7＝13で、1 くりあがるよ。こたえは 83だよ。",
+    "hint": "37を わけて、46に たしてみよう。"
   },
   {
     "id": "g2-round26-math-024",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "たしざん",
     "type": "choice",
-    "question": "58＋26は いくつ？",
+    "question": "58 ＋ 26 は いくつ？",
     "choices": [
-      "74",
       "84",
+      "74",
       "94",
-      "82"
+      "48"
     ],
     "answer": "84",
-    "explanation": "一の位から順にたすと、58＋26＝84だよ。"
+    "explanation": "1の くらいは 8＋6＝14で、1 くりあがるよ。こたえは 84だよ。",
+    "hint": "26を わけて、58に たしてみよう。"
   },
   {
     "id": "g2-round26-math-025",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "たしざん",
     "type": "choice",
-    "question": "69＋24は いくつ？",
+    "question": "69 ＋ 24 は いくつ？",
     "choices": [
       "83",
       "103",
-      "93",
-      "91"
+      "39",
+      "93"
     ],
     "answer": "93",
-    "explanation": "一の位から順にたすと、69＋24＝93だよ。"
+    "explanation": "1の くらいは 9＋4＝13で、1 くりあがるよ。こたえは 93だよ。",
+    "hint": "24を わけて、69に たしてみよう。"
   },
   {
     "id": "g2-round26-math-026",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "たしざん",
     "type": "choice",
-    "question": "37＋48は いくつ？",
+    "question": "37 ＋ 48 は いくつ？",
     "choices": [
       "75",
       "95",
-      "83",
-      "85"
+      "85",
+      "58"
     ],
     "answer": "85",
-    "explanation": "一の位から順にたすと、37＋48＝85だよ。"
+    "explanation": "1の くらいは 7＋8＝15で、1 くりあがるよ。こたえは 85だよ。",
+    "hint": "48を わけて、37に たしてみよう。"
   },
   {
     "id": "g2-round26-math-027",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "たしざん",
     "type": "choice",
-    "question": "75＋18は いくつ？",
+    "question": "75 ＋ 18 は いくつ？",
     "choices": [
-      "93",
       "83",
+      "93",
       "103",
-      "91"
+      "39"
     ],
     "answer": "93",
-    "explanation": "一の位から順にたすと、75＋18＝93だよ。"
+    "explanation": "1の くらいは 5＋8＝13で、1 くりあがるよ。こたえは 93だよ。",
+    "hint": "18を わけて、75に たしてみよう。"
   },
   {
     "id": "g2-round26-math-028",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "ひきざん",
     "type": "choice",
-    "question": "82－47は いくつ？",
+    "question": "82 － 47 は いくつ？",
     "choices": [
-      "45",
       "35",
+      "45",
       "25",
-      "37"
+      "53"
     ],
     "answer": "35",
-    "explanation": "くり下がりに気をつけて引くと、82－47＝35だよ。"
+    "explanation": "1の くらいが ひけないので、10を かりて ひくよ。こたえは 35だよ。",
+    "hint": "82から 47を ひくよ。くらいに きをつけよう。"
   },
   {
     "id": "g2-round26-math-029",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "ひきざん",
     "type": "choice",
-    "question": "73－38は いくつ？",
+    "question": "73 － 38 は いくつ？",
     "choices": [
       "45",
       "25",
-      "35",
-      "37"
+      "53",
+      "35"
     ],
     "answer": "35",
-    "explanation": "くり下がりに気をつけて引くと、73－38＝35だよ。"
+    "explanation": "1の くらいが ひけないので、10を かりて ひくよ。こたえは 35だよ。",
+    "hint": "73から 38を ひくよ。くらいに きをつけよう。"
   },
   {
     "id": "g2-round26-math-030",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "ひきざん",
     "type": "choice",
-    "question": "91－48は いくつ？",
+    "question": "91 － 48 は いくつ？",
     "choices": [
       "53",
       "33",
-      "45",
-      "43"
+      "43",
+      "34"
     ],
     "answer": "43",
-    "explanation": "くり下がりに気をつけて引くと、91－48＝43だよ。"
+    "explanation": "1の くらいが ひけないので、10を かりて ひくよ。こたえは 43だよ。",
+    "hint": "91から 48を ひくよ。くらいに きをつけよう。"
   },
   {
     "id": "g2-round26-math-031",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "ひきざん",
     "type": "choice",
-    "question": "64－29は いくつ？",
+    "question": "64 － 29 は いくつ？",
     "choices": [
-      "35",
       "45",
+      "35",
       "25",
-      "37"
+      "53"
     ],
     "answer": "35",
-    "explanation": "くり下がりに気をつけて引くと、64－29＝35だよ。"
+    "explanation": "1の くらいが ひけないので、10を かりて ひくよ。こたえは 35だよ。",
+    "hint": "64から 29を ひくよ。くらいに きをつけよう。"
   },
   {
     "id": "g2-round26-math-032",
     "grade": 2,
     "subject": "算数",
-    "cat": "かけ算",
+    "cat": "かけざん",
     "type": "choice",
-    "question": "1ふくろに6こずつ、4ふくろあります。ぜんぶで何こ？",
+    "question": "1ふくろに 6こずつ、4ふくろ ある。ぜんぶで なんこ？",
     "choices": [
-      "10",
-      "24",
-      "18",
-      "30"
+      "24こ",
+      "10こ",
+      "18こ",
+      "30こ"
     ],
-    "answer": "24",
-    "explanation": "6×4＝24で、ぜんぶで24こだよ。"
+    "answer": "24こ",
+    "explanation": "6×4＝24で、24こだよ。",
+    "hint": "6が 4こ あるよ。"
   },
   {
     "id": "g2-round26-math-033",
     "grade": 2,
     "subject": "算数",
-    "cat": "かけ算",
+    "cat": "かけざん",
     "type": "choice",
-    "question": "1ふくろに7こずつ、5ふくろあります。ぜんぶで何こ？",
+    "question": "1ふくろに 7こずつ、5ふくろ ある。ぜんぶで なんこ？",
     "choices": [
-      "12",
-      "28",
-      "35",
-      "42"
+      "12こ",
+      "28こ",
+      "42こ",
+      "35こ"
     ],
-    "answer": "35",
-    "explanation": "7×5＝35で、ぜんぶで35こだよ。"
+    "answer": "35こ",
+    "explanation": "7×5＝35で、35こだよ。",
+    "hint": "7が 5こ あるよ。"
   },
   {
     "id": "g2-round26-math-034",
     "grade": 2,
     "subject": "算数",
-    "cat": "かけ算",
+    "cat": "かけざん",
     "type": "choice",
-    "question": "1ふくろに8こずつ、6ふくろあります。ぜんぶで何こ？",
+    "question": "1ふくろに 8こずつ、6ふくろ ある。ぜんぶで なんこ？",
     "choices": [
-      "14",
-      "40",
-      "56",
-      "48"
+      "14こ",
+      "40こ",
+      "48こ",
+      "56こ"
     ],
-    "answer": "48",
-    "explanation": "8×6＝48で、ぜんぶで48こだよ。"
+    "answer": "48こ",
+    "explanation": "8×6＝48で、48こだよ。",
+    "hint": "8が 6こ あるよ。"
   },
   {
     "id": "g2-round26-math-035",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "けいさん",
     "type": "choice",
-    "question": "□－28＝34。□に入る数は？",
+    "question": "□ － 28 ＝ 34。□に はいる かずは？",
     "choices": [
-      "62",
       "52",
+      "62",
       "72",
-      "60"
+      "6"
     ],
     "answer": "62",
-    "explanation": "34＋28＝62だから、□は62だよ。"
+    "explanation": "34に 28を たすと 62だよ。",
+    "hint": "34＋28を かんがえよう。"
   },
   {
     "id": "g2-round26-math-036",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
+    "cat": "けいさん",
     "type": "choice",
-    "question": "□－35＝47。□に入る数は？",
+    "question": "□ － 35 ＝ 47。□に はいる かずは？",
     "choices": [
-      "72",
       "82",
+      "72",
       "92",
-      "80"
+      "12"
     ],
     "answer": "82",
-    "explanation": "47＋35＝82だから、□は82だよ。"
+    "explanation": "47に 35を たすと 82だよ。",
+    "hint": "47＋35を かんがえよう。"
   },
   {
     "id": "g2-round26-math-037",
     "grade": 2,
     "subject": "算数",
-    "cat": "長さ",
+    "cat": "ながさ",
     "type": "choice",
-    "question": "7cmは 何mm？",
+    "question": "7cmは なんmm？",
     "choices": [
-      "70mm",
       "7mm",
       "700mm",
-      "80mm"
+      "17mm",
+      "70mm"
     ],
     "answer": "70mm",
-    "explanation": "1cm＝10mmだから、7×10＝70mmだよ。"
+    "explanation": "1cmが 10mmだから、7cmは 70mmだよ。",
+    "hint": "10mmが 7こ あるよ。"
   },
   {
     "id": "g2-round26-math-038",
     "grade": 2,
     "subject": "算数",
-    "cat": "長さ",
+    "cat": "ながさ",
     "type": "choice",
-    "question": "9cmは 何mm？",
+    "question": "9cmは なんmm？",
     "choices": [
       "9mm",
-      "90mm",
       "900mm",
-      "100mm"
+      "90mm",
+      "19mm"
     ],
     "answer": "90mm",
-    "explanation": "1cm＝10mmだから、9×10＝90mmだよ。"
+    "explanation": "1cmが 10mmだから、9cmは 90mmだよ。",
+    "hint": "10mmが 9こ あるよ。"
   },
   {
     "id": "g2-round26-math-039",
     "grade": 2,
     "subject": "算数",
-    "cat": "長さ",
+    "cat": "ながさ",
     "type": "choice",
-    "question": "12cmは 何mm？",
+    "question": "12cmは なんmm？",
     "choices": [
       "12mm",
-      "1200mm",
       "120mm",
-      "130mm"
+      "1200mm",
+      "102mm"
     ],
     "answer": "120mm",
-    "explanation": "1cm＝10mmだから、12×10＝120mmだよ。"
+    "explanation": "1cmが 10mmだから、12cmは 120mmだよ。",
+    "hint": "10mmが 12こ あるよ。"
   },
   {
     "id": "g2-round26-math-040",
     "grade": 2,
     "subject": "算数",
-    "cat": "長さ",
+    "cat": "ながさ",
     "type": "choice",
-    "question": "15cmは 何mm？",
+    "question": "15cmは なんmm？",
     "choices": [
+      "150mm",
       "15mm",
       "1500mm",
-      "160mm",
-      "150mm"
+      "105mm"
     ],
     "answer": "150mm",
-    "explanation": "1cm＝10mmだから、15×10＝150mmだよ。"
+    "explanation": "1cmが 10mmだから、15cmは 150mmだよ。",
+    "hint": "10mmが 15こ あるよ。"
   },
   {
     "id": "g2-round26-math-041",
@@ -670,15 +688,16 @@ const ROUND26_QUESTIONS = [
     "subject": "算数",
     "cat": "かさ",
     "type": "choice",
-    "question": "2Lは 何dL？",
+    "question": "2Lは なんdL？",
     "choices": [
-      "20dL",
       "2dL",
+      "12dL",
       "200dL",
-      "30dL"
+      "20dL"
     ],
     "answer": "20dL",
-    "explanation": "1L＝10dLだから、2×10＝20dLだよ。"
+    "explanation": "1Lが 10dLだから、2Lは 20dLだよ。",
+    "hint": "10dLが 2こ あるよ。"
   },
   {
     "id": "g2-round26-math-042",
@@ -686,159 +705,169 @@ const ROUND26_QUESTIONS = [
     "subject": "算数",
     "cat": "かさ",
     "type": "choice",
-    "question": "35dLは 何L何dL？",
+    "question": "35dLは、なんL なんdL？",
     "choices": [
       "35L",
-      "3L5dL",
       "4L5dL",
-      "5L3dL"
+      "5L3dL",
+      "3L5dL"
     ],
     "answer": "3L5dL",
-    "explanation": "10dLで1Lだから、35dLは3L5dLだよ。"
+    "explanation": "10dLが 1Lだから、35dLは 3L5dLだよ。",
+    "hint": "30dLを Lに なおそう。"
   },
   {
     "id": "g2-round26-math-043",
     "grade": 2,
     "subject": "算数",
-    "cat": "時こくと時間",
+    "cat": "とけい",
     "type": "choice",
-    "question": "2時40分の35分後は 何時何分？",
+    "question": "2じ40ぷんの 35ふん あとは？",
     "choices": [
-      "2時75分",
-      "5時15分",
-      "3時15分",
-      "3時25分"
+      "2じ75ふん",
+      "3じ25ふん",
+      "3じ15ふん",
+      "4じ15ふん"
     ],
-    "answer": "3時15分",
-    "explanation": "40分＋35分＝75分で、1時間をこえる分をくり上げると3時15分だよ。"
+    "answer": "3じ15ふん",
+    "explanation": "40ぷんに 35ふん たすと 75ふん、1じかん15ふんだよ。",
+    "hint": "60ぷんで 1じかんに なるよ。"
   },
   {
     "id": "g2-round26-math-044",
     "grade": 2,
     "subject": "算数",
-    "cat": "時こくと時間",
+    "cat": "とけい",
     "type": "choice",
-    "question": "3時25分の50分後は 何時何分？",
+    "question": "3じ25ふんの 50ぷん あとは？",
     "choices": [
-      "3時75分",
-      "6時15分",
-      "4時25分",
-      "4時15分"
+      "3じ75ふん",
+      "4じ15ふん",
+      "4じ25ふん",
+      "5じ15ふん"
     ],
-    "answer": "4時15分",
-    "explanation": "25分＋50分＝75分で、1時間をこえる分をくり上げると4時15分だよ。"
+    "answer": "4じ15ふん",
+    "explanation": "25ふんに 50ぷん たすと 75ふん、1じかん15ふんだよ。",
+    "hint": "60ぷんを こえたら じが すすむよ。"
   },
   {
     "id": "g2-round26-math-045",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
+    "cat": "かたち",
     "type": "choice",
-    "question": "三角形の辺の数は？",
+    "question": "ちょうほうけいの ちょうてんは なんこ？",
     "choices": [
-      "4つ",
-      "5つ",
-      "1つ",
-      "3つ"
+      "4こ",
+      "3こ",
+      "6こ",
+      "8こ"
     ],
-    "answer": "3つ",
-    "explanation": "三角形には辺が3つあるよ。"
+    "answer": "4こ",
+    "explanation": "ちょうほうけいには ちょうてんが 4こ あるよ。",
+    "hint": "かどを かぞえよう。"
   },
   {
     "id": "g2-round26-math-046",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
+    "cat": "かたち",
     "type": "choice",
-    "question": "四角形の頂点の数は？",
+    "question": "しかくけいの ちょうてんは なんこ？",
     "choices": [
-      "4つ",
-      "3つ",
-      "6つ",
-      "2つ"
+      "3こ",
+      "6こ",
+      "2こ",
+      "4こ"
     ],
-    "answer": "4つ",
-    "explanation": "四角形には頂点が4つあるよ。"
+    "answer": "4こ",
+    "explanation": "しかくけいには ちょうてんが 4こ あるよ。",
+    "hint": "へんが であう ところを かぞえよう。"
   },
   {
     "id": "g2-round26-math-047",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
+    "cat": "かたち",
     "type": "choice",
-    "question": "長方形で、向かい合う辺はどうなっている？",
+    "question": "ちょうほうけいで、むかいあう へんは どうなっている？",
     "choices": [
-      "いつもちがう長さ",
-      "同じ長さ",
-      "交わっている",
-      "曲がっている"
+      "いつも ちがう ながさ",
+      "まじわっている",
+      "おなじ ながさ",
+      "まがっている"
     ],
-    "answer": "同じ長さ",
-    "explanation": "長方形では向かい合う辺の長さが同じだよ。"
+    "answer": "おなじ ながさ",
+    "explanation": "ちょうほうけいの むかいあう へんは おなじ ながさだよ。",
+    "hint": "うえと したの へんを くらべよう。"
   },
   {
     "id": "g2-round26-math-048",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
+    "cat": "かたち",
     "type": "choice",
-    "question": "正方形の4つの辺はどうなっている？",
+    "question": "ちょうほうけいと せいほうけいに おなじ ところは？",
     "choices": [
-      "2つだけ同じ長さ",
-      "全部ちがう長さ",
-      "全部同じ長さ",
-      "向かい合う辺だけ同じ長さ"
+      "へんが ぜんぶ おなじ",
+      "かどが ちょっかく",
+      "かどが 3こ",
+      "まるい かたち"
     ],
-    "answer": "全部同じ長さ",
-    "explanation": "正方形は4つの辺が全部同じ長さだよ。"
+    "answer": "かどが ちょっかく",
+    "explanation": "どちらも かどは 4ことも ちょっかくだよ。",
+    "hint": "かどを みてみよう。"
   },
   {
     "id": "g2-round26-math-049",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
+    "cat": "ながさ",
     "type": "choice",
-    "question": "1辺が6cmの正方形のまわりの長さは？",
+    "question": "テープを 6cmと 6cmに きった。もとの ながさは？",
     "choices": [
       "12cm",
-      "36cm",
+      "6cm",
       "18cm",
-      "24cm"
+      "36cm"
     ],
-    "answer": "24cm",
-    "explanation": "6×4＝24で、まわりの長さは24cmだよ。"
+    "answer": "12cm",
+    "explanation": "6＋6＝12で、12cmだよ。",
+    "hint": "2つを たそう。"
   },
   {
     "id": "g2-round26-math-050",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
+    "cat": "ながさ",
     "type": "choice",
-    "question": "たて4cm、よこ7cmの長方形のまわりの長さは？",
+    "question": "4cmの ひもと 7cmの ひもを つなぐと、なんcm？",
     "choices": [
-      "22cm",
-      "11cm",
       "28cm",
-      "18cm"
+      "3cm",
+      "18cm",
+      "11cm"
     ],
-    "answer": "22cm",
-    "explanation": "(4＋7)×2＝22で、22cmだよ。"
+    "answer": "11cm",
+    "explanation": "4＋7＝11で、11cmだよ。",
+    "hint": "ながさを たそう。"
   },
   {
     "id": "g2-round26-math-051",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
+    "cat": "ながさ",
     "type": "choice",
-    "question": "たて5cm、よこ9cmの長方形のまわりの長さは？",
+    "question": "5cmの テープと 9cmの テープを あわせると、なんcm？",
     "choices": [
-      "14cm",
-      "28cm",
       "45cm",
+      "4cm",
+      "14cm",
       "24cm"
     ],
-    "answer": "28cm",
-    "explanation": "(5＋9)×2＝28で、28cmだよ。"
+    "answer": "14cm",
+    "explanation": "5＋9＝14で、14cmだよ。",
+    "hint": "2つの ながさを たそう。"
   },
   {
     "id": "g3-round26-math-052",
