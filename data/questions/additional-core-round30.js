@@ -601,7 +601,7 @@ const ROUND30_QUESTIONS = [
     "id": "g2-round30-life-036",
     "grade": 2,
     "subject": "生活",
-    "cat": "かぞく",
+    "cat": "じぶんのせいちょう",
     "type": "choice",
     "question": "じぶんの なまえの わけを きく ひとは だれ？",
     "choices": [

@@ -1957,7 +1957,7 @@ const ROUND20_QUESTIONS = [
     "id": "g2-round20-japanese-122",
     "grade": 2,
     "subject": "国語",
-    "cat": "かたかな",
+    "cat": "かなづかい",
     "type": "choice",
     "question": "カタカナで かく ことばは どれ？",
     "choices": [

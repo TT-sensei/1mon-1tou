@@ -311,7 +311,7 @@ window.QUESTION_BANK['2-life'] = [
     "id": "g2-life-019",
     "grade": 2,
     "subject": "生活",
-    "cat": "かぞく",
+    "cat": "じぶんのせいちょう",
     "type": "choice",
     "question": "いえの しごとの ひとつは どれ？",
     "choices": [
