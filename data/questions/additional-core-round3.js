@@ -176,101 +176,171 @@ const ROUND3_QUESTIONS = [
     "id": "g2-round3-japanese-011",
     "grade": 2,
     "subject": "国語",
-    "cat": "文のきまり",
-    "type": "text",
-    "question": "文の途中で意味の切れ目を表す「、」を何という？",
-    "answer": "読点",
-    "explanation": "答えは「読点」。文のきまりの基礎として、くり返し確かめよう。"
+    "cat": "ぶん",
+    "type": "choice",
+    "question": "「あした、こうえんへ いく。」で「、」は どこに ある？",
+    "choices": [
+      "ぶんの はじめ",
+      "ぶんの おわり",
+      "ぶんの とちゅう",
+      "ことばの うえ"
+    ],
+    "answer": "ぶんの とちゅう",
+    "explanation": "「、」は ぶんの とちゅうで きるときに つかうよ。",
+    "hint": "ぶんを よんで しるしの ばしょを みよう。"
   },
   {
     "id": "g2-round3-japanese-012",
     "grade": 2,
     "subject": "国語",
-    "cat": "読む",
-    "type": "text",
-    "question": "物語で、出来事が起こる場所や時を何という？",
-    "answer": "場面",
-    "explanation": "答えは「場面」。読むの基礎として、くり返し確かめよう。"
+    "cat": "よみとり",
+    "type": "choice",
+    "question": "「ゆきの ひ、ぼくは そとで あそんだ。」いつ あそんだ？",
+    "choices": [
+      "はれの ひ",
+      "ゆきの ひ",
+      "かぜの ひ",
+      "あめの ひ"
+    ],
+    "answer": "ゆきの ひ",
+    "explanation": "ぶんの はじめに「ゆきの ひ」と あるよ。",
+    "hint": "ぶんの はじめを よんでみよう。"
   },
   {
     "id": "g2-round3-math-013",
     "grade": 2,
     "subject": "算数",
-    "cat": "長さ",
-    "type": "text",
-    "question": "1mは何cm？",
+    "cat": "ながさ",
+    "type": "choice",
+    "question": "1mは なんcm？",
+    "choices": [
+      "10cm",
+      "100cm",
+      "50cm",
+      "1000cm"
+    ],
     "answer": "100cm",
-    "explanation": "答えは「100cm」。長さの基礎として、くり返し確かめよう。"
+    "explanation": "1mは 100cmと おなじ ながさだよ。",
+    "hint": "ものさしの 100cmを おもいだそう。"
   },
   {
     "id": "g2-round3-math-014",
     "grade": 2,
     "subject": "算数",
     "cat": "かさ",
-    "type": "text",
-    "question": "1Lは何dL？",
+    "type": "choice",
+    "question": "1Lは なんdL？",
+    "choices": [
+      "10dL",
+      "100dL",
+      "5dL",
+      "2dL"
+    ],
     "answer": "10dL",
-    "explanation": "答えは「10dL」。かさの基礎として、くり返し確かめよう。"
+    "explanation": "1Lは 10dLと おなじ かさだよ。",
+    "hint": "1dLが なんこで 1Lか おもいだそう。"
   },
   {
     "id": "g2-round3-math-015",
     "grade": 2,
     "subject": "算数",
-    "cat": "時刻と時間",
-    "type": "text",
-    "question": "午前8時から午前9時までは何時間？",
-    "answer": "1時間",
-    "explanation": "答えは「1時間」。時刻と時間の基礎として、くり返し確かめよう。"
+    "cat": "とけい",
+    "type": "choice",
+    "question": "ごぜん8じから ごぜん9じまでは、なんじかん？",
+    "choices": [
+      "1じかん",
+      "2じかん",
+      "30ぷん",
+      "3じかん"
+    ],
+    "answer": "1じかん",
+    "explanation": "8じから 9じまで、みじかい はりが 1つ すすむよ。",
+    "hint": "みじかい はりの うごきを みよう。"
   },
   {
     "id": "g2-round3-math-016",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
-    "type": "text",
-    "question": "2本の直線が交わってできる角を何という？",
-    "answer": "角",
-    "explanation": "答えは「角」。図形の基礎として、くり返し確かめよう。"
+    "cat": "かたち",
+    "type": "choice",
+    "question": "へんが 3ほんの かたちは どれ？",
+    "choices": [
+      "しかくけい",
+      "ちょうほうけい",
+      "せいほうけい",
+      "さんかくけい"
+    ],
+    "answer": "さんかくけい",
+    "explanation": "へんが 3ほんの かたちは さんかくけいだよ。",
+    "hint": "へんの かずで かんがえよう。"
   },
   {
     "id": "g2-round3-life-017",
     "grade": 2,
     "subject": "生活",
-    "cat": "町たんけん",
-    "type": "text",
-    "question": "町の様子を調べるとき、見つけたことを絵や言葉で記録するものは？",
+    "cat": "まちたんけん",
+    "type": "choice",
+    "question": "まちたんけんで みつけた ことを かく ものは？",
+    "choices": [
+      "メモ",
+      "ちず",
+      "てがみ",
+      "きっぷ"
+    ],
     "answer": "メモ",
-    "explanation": "答えは「メモ」。町たんけんの基礎として、くり返し確かめよう。"
+    "explanation": "メモに かくと あとで つたえられるよ。",
+    "hint": "そのばで かく ものだよ。"
   },
   {
     "id": "g2-round3-life-018",
     "grade": 2,
     "subject": "生活",
-    "cat": "自分の成長",
-    "type": "text",
-    "question": "生まれたときから今までの成長を順にまとめたものを何という？",
-    "answer": "成長の記録",
-    "explanation": "答えは「成長の記録」。自分の成長の基礎として、くり返し確かめよう。"
+    "cat": "じぶんのせいちょう",
+    "type": "choice",
+    "question": "ちいさい ときからの しゃしんを ならべると わかる ことは？",
+    "choices": [
+      "まちの ようす",
+      "おおきく なった ようす",
+      "やさいの そだち",
+      "あしたの よてい"
+    ],
+    "answer": "おおきく なった ようす",
+    "explanation": "しゃしんを ならべると おおきく なった ことが わかるよ。",
+    "hint": "ちいさい ときの しゃしんを みよう。"
   },
   {
     "id": "g2-round3-life-019",
     "grade": 2,
     "subject": "生活",
-    "cat": "生き物と植物",
-    "type": "text",
-    "question": "植物を育てるとき、毎日同じように確かめたいことの一つは？",
-    "answer": "水やりや育ち方",
-    "explanation": "答えは「水やりや育ち方」。生き物と植物の基礎として、くり返し確かめよう。"
+    "cat": "しょくぶつ",
+    "type": "choice",
+    "question": "やさいを そだてるとき まいにち たしかめる ことは？",
+    "choices": [
+      "そらの いろ",
+      "ともだちの くつ",
+      "つちが かわいて いないか",
+      "きょうしつの とけい"
+    ],
+    "answer": "つちが かわいて いないか",
+    "explanation": "つちを たしかめると みずやりの ひが わかるよ。",
+    "hint": "つちを さわって みよう。"
   },
   {
     "id": "g2-round3-life-020",
     "grade": 2,
     "subject": "生活",
-    "cat": "安全",
-    "type": "text",
-    "question": "横断歩道のない場所で道路を横切らず、どこを渡る？",
-    "answer": "横断歩道",
-    "explanation": "答えは「横断歩道」。安全の基礎として、くり返し確かめよう。"
+    "cat": "あんぜん",
+    "type": "choice",
+    "question": "みちを わたるとき とおる ばしょは？",
+    "choices": [
+      "みちの まんなか",
+      "くるまの うしろ",
+      "こうえんの なか",
+      "おうだんほどう"
+    ],
+    "answer": "おうだんほどう",
+    "explanation": "おうだんほどうを わたると あんぜんだよ。",
+    "hint": "しろい せんが ある ばしょだよ。"
   },
   {
     "id": "g3-round3-japanese-021",

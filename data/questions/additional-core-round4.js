@@ -176,101 +176,171 @@ const ROUND4_QUESTIONS = [
     "id": "g2-round4-japanese-011",
     "grade": 2,
     "subject": "国語",
-    "cat": "漢字",
-    "type": "text",
-    "question": "「森」という漢字は、木がいくつ集まった形？",
+    "cat": "かんじ",
+    "type": "choice",
+    "question": "「森」は「木」が いくつ あつまった かたち？",
+    "choices": [
+      "3つ",
+      "4つ",
+      "5つ",
+      "2つ"
+    ],
     "answer": "3つ",
-    "explanation": "答えは「3つ」。漢字の基礎として、くり返し確かめよう。"
+    "explanation": "「もり」は きが 3つ あつまった かたちだよ。",
+    "hint": "かたちを よく みて かぞえよう。"
   },
   {
     "id": "g2-round4-japanese-012",
     "grade": 2,
     "subject": "国語",
-    "cat": "文のきまり",
-    "type": "text",
-    "question": "「ぼくは学校へ行く。」の文の終わりにつける記号は？",
+    "cat": "ぶん",
+    "type": "choice",
+    "question": "「ぼくは がっこうへ いく」の おわりに つける しるしは？",
+    "choices": [
+      "。",
+      "？",
+      "、",
+      "！"
+    ],
     "answer": "。",
-    "explanation": "答えは「。」。文のきまりの基礎として、くり返し確かめよう。"
+    "explanation": "ぶんの おわりには「。」を つけるよ。",
+    "hint": "ぶんが おわるときの しるしだよ。"
   },
   {
     "id": "g2-round4-math-013",
     "grade": 2,
     "subject": "算数",
-    "cat": "かけ算",
-    "type": "text",
-    "question": "4×6の答えは？",
-    "answer": "24",
-    "explanation": "答えは「24」。かけ算の基礎として、くり返し確かめよう。"
+    "cat": "かけざん",
+    "type": "choice",
+    "question": "9 × 4 の こたえは？",
+    "choices": [
+      "27",
+      "45",
+      "36",
+      "32"
+    ],
+    "answer": "36",
+    "explanation": "9を 4かい たすと 36に なるよ。",
+    "hint": "くくの ひょうを おもいだそう。"
   },
   {
     "id": "g2-round4-math-014",
     "grade": 2,
     "subject": "算数",
-    "cat": "かけ算",
-    "type": "text",
-    "question": "7×8の答えは？",
+    "cat": "かけざん",
+    "type": "choice",
+    "question": "7 × 8 の こたえは？",
+    "choices": [
+      "49",
+      "56",
+      "63",
+      "48"
+    ],
     "answer": "56",
-    "explanation": "答えは「56」。かけ算の基礎として、くり返し確かめよう。"
+    "explanation": "7の だんの 8ばんめは 56だよ。",
+    "hint": "7の だんで かんがえよう。"
   },
   {
     "id": "g2-round4-math-015",
     "grade": 2,
     "subject": "算数",
-    "cat": "数のしくみ",
-    "type": "text",
-    "question": "100は10がいくつ集まった数？",
-    "answer": "10",
-    "explanation": "答えは「10」。数のしくみの基礎として、くり返し確かめよう。"
+    "cat": "かず",
+    "type": "choice",
+    "question": "300は、10が なんこ あつまった かず？",
+    "choices": [
+      "30こ",
+      "3こ",
+      "13こ",
+      "100こ"
+    ],
+    "answer": "30こ",
+    "explanation": "10が 30こ あつまると 300に なるよ。",
+    "hint": "10が 10こで 100だよ。"
   },
   {
     "id": "g2-round4-math-016",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
-    "type": "text",
-    "question": "三角形の頂点はいくつ？",
-    "answer": "3つ",
-    "explanation": "答えは「3つ」。図形の基礎として、くり返し確かめよう。"
+    "cat": "かたち",
+    "type": "choice",
+    "question": "さんかくけいの ちょうてんは なんこ？",
+    "choices": [
+      "2こ",
+      "5こ",
+      "6こ",
+      "3こ"
+    ],
+    "answer": "3こ",
+    "explanation": "さんかくけいには、へんが であう ちょうてんが 3こ あるよ。",
+    "hint": "とがった ところを かぞえよう。"
   },
   {
     "id": "g2-round4-life-017",
     "grade": 2,
     "subject": "生活",
-    "cat": "町たんけん",
-    "type": "text",
-    "question": "町の人に話を聞いて調べることを何という？",
+    "cat": "まちたんけん",
+    "type": "choice",
+    "question": "まちの ひとに しつもんして はなしを きく ことは？",
+    "choices": [
+      "インタビュー",
+      "メモ",
+      "ちず",
+      "あいさつだけ"
+    ],
     "answer": "インタビュー",
-    "explanation": "答えは「インタビュー」。町たんけんの基礎として、くり返し確かめよう。"
+    "explanation": "しつもんして きくのが インタビューだよ。",
+    "hint": "おみせの ひとに きく ことだよ。"
   },
   {
     "id": "g2-round4-life-018",
     "grade": 2,
     "subject": "生活",
-    "cat": "季節",
-    "type": "text",
-    "question": "冬に見られる、空から降る白い結晶を何という？",
-    "answer": "雪",
-    "explanation": "答えは「雪」。季節の基礎として、くり返し確かめよう。"
+    "cat": "きせつ",
+    "type": "choice",
+    "question": "ふゆに そらから ふる しろい ものは？",
+    "choices": [
+      "あめ",
+      "ゆき",
+      "はなびら",
+      "おちば"
+    ],
+    "answer": "ゆき",
+    "explanation": "ゆきは ふゆに ふる しろい ものだよ。",
+    "hint": "つめたくて とける ものだよ。"
   },
   {
     "id": "g2-round4-life-019",
     "grade": 2,
     "subject": "生活",
-    "cat": "生き物",
-    "type": "text",
-    "question": "虫を観察したあと、自然に返すときに大切にすることは？",
-    "answer": "見つけた場所に返す",
-    "explanation": "答えは「見つけた場所に返す」。生き物の基礎として、くり返し確かめよう。"
+    "cat": "いきもの",
+    "type": "choice",
+    "question": "むしを みた あとは どうする？",
+    "choices": [
+      "いえに もって かえる",
+      "みちに おく",
+      "みつけた ばしょに かえす",
+      "みずに いれる"
+    ],
+    "answer": "みつけた ばしょに かえす",
+    "explanation": "みつけた ばしょに かえすと むしが くらせるよ。",
+    "hint": "もとの ばしょに もどそう。"
   },
   {
     "id": "g2-round4-life-020",
     "grade": 2,
     "subject": "生活",
-    "cat": "安全",
-    "type": "text",
-    "question": "火を使う場所で、子どもだけでしてはいけないことは？",
-    "answer": "火を使うこと",
-    "explanation": "答えは「火を使うこと」。安全の基礎として、くり返し確かめよう。"
+    "cat": "あんぜん",
+    "type": "choice",
+    "question": "ひの ちかくで こどもだけで しては いけない ことは？",
+    "choices": [
+      "てを あらう こと",
+      "ほんを よむ こと",
+      "うたを うたう こと",
+      "ひを つかう こと"
+    ],
+    "answer": "ひを つかう こと",
+    "explanation": "ひは あぶないので おとなと いっしょに つかおう。",
+    "hint": "やけどに きをつけよう。"
   },
   {
     "id": "g3-round4-japanese-021",

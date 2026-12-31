@@ -159,101 +159,171 @@ const ROUND6_QUESTIONS = [
     "id": "g2-round6-math-011",
     "grade": 2,
     "subject": "算数",
-    "cat": "長さ",
-    "type": "text",
-    "question": "1メートルは何センチメートル？",
-    "answer": "100センチメートル",
-    "explanation": "答えは「100センチメートル」。1mは100cmだよ。"
+    "cat": "ながさ",
+    "type": "choice",
+    "question": "5mは なんcm？",
+    "choices": [
+      "50cm",
+      "105cm",
+      "500cm",
+      "5000cm"
+    ],
+    "answer": "500cm",
+    "explanation": "1mが 100cmだから、5mは 500cmだよ。",
+    "hint": "100cmが 5こ あるよ。"
   },
   {
     "id": "g2-round6-math-012",
     "grade": 2,
     "subject": "算数",
     "cat": "かさ",
-    "type": "text",
-    "question": "1リットルは何デシリットル？",
-    "answer": "10デシリットル",
-    "explanation": "答えは「10デシリットル」。1Lは10dLだよ。"
+    "type": "choice",
+    "question": "20dLは なんL？",
+    "choices": [
+      "20L",
+      "2L",
+      "12L",
+      "200L"
+    ],
+    "answer": "2L",
+    "explanation": "10dLが 1Lだから、20dLは 2Lだよ。",
+    "hint": "10dLの まとまりを かぞえよう。"
   },
   {
     "id": "g2-round6-math-013",
     "grade": 2,
     "subject": "算数",
-    "cat": "時刻と時間",
-    "type": "text",
-    "question": "午前9時から午前10時までは何時間？",
-    "answer": "1時間",
-    "explanation": "答えは「1時間」。時計の針が1周の12分の1進むと1時間だよ。"
+    "cat": "とけい",
+    "type": "choice",
+    "question": "ごぜん9じから ごぜん10じまでは、なんじかん？",
+    "choices": [
+      "1じかん",
+      "2じかん",
+      "30ぷん",
+      "9じかん"
+    ],
+    "answer": "1じかん",
+    "explanation": "9じから 10じまで 1じかんだよ。",
+    "hint": "みじかい はりが 1つ すすむよ。"
   },
   {
     "id": "g2-round6-math-014",
     "grade": 2,
     "subject": "算数",
-    "cat": "かけ算",
-    "type": "text",
-    "question": "6×7の答えは？",
+    "cat": "かけざん",
+    "type": "choice",
+    "question": "6 × 7 の こたえは？",
+    "choices": [
+      "36",
+      "48",
+      "35",
+      "42"
+    ],
     "answer": "42",
-    "explanation": "答えは「42」。六七、四十二。九九を声に出して確かめよう。"
+    "explanation": "6を 7かい たすと 42に なるよ。",
+    "hint": "くくの ひょうを おもいだそう。"
   },
   {
     "id": "g2-round6-math-015",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
-    "type": "text",
-    "question": "三つの辺で囲まれた形を何という？",
-    "answer": "三角形",
-    "explanation": "答えは「三角形」。辺が三つある形を三角形というよ。"
+    "cat": "かたち",
+    "type": "choice",
+    "question": "3ほんの へんで かこまれた かたちを なんと いう？",
+    "choices": [
+      "しかくけい",
+      "ちょうほうけい",
+      "さんかくけい",
+      "せいほうけい"
+    ],
+    "answer": "さんかくけい",
+    "explanation": "へんが 3ほんの かたちは さんかくけいだよ。",
+    "hint": "へんを かぞえよう。"
   },
   {
     "id": "g2-round6-math-016",
     "grade": 2,
     "subject": "算数",
-    "cat": "数のしくみ",
-    "type": "text",
-    "question": "百の位が3、十の位が2、一の位が5の数は？",
+    "cat": "かず",
+    "type": "choice",
+    "question": "100の くらいが 3、10の くらいが 2、1の くらいが 5の かずは？",
+    "choices": [
+      "235",
+      "325",
+      "532",
+      "320"
+    ],
     "answer": "325",
-    "explanation": "答えは「325」。位ごとの数字を順番に並べると325だよ。"
+    "explanation": "100が 3こ、10が 2こ、1が 5こで 325だよ。",
+    "hint": "くらいごとに かこう。"
   },
   {
     "id": "g2-round6-life-017",
     "grade": 2,
     "subject": "生活",
-    "cat": "町たんけん",
-    "type": "text",
-    "question": "町の人に質問するとき、相手に聞こえる声で何をして話すとよい？",
-    "answer": "あいさつをして話す",
-    "explanation": "答えは「あいさつをして話す」。あいさつをしてから、相手に分かる声で質問しよう。"
+    "cat": "まちたんけん",
+    "type": "choice",
+    "question": "まちの ひとに しつもんするとき はじめに する ことは？",
+    "choices": [
+      "おおごえで さけぶ",
+      "だまって みる",
+      "はしって いく",
+      "あいさつを して はなす"
+    ],
+    "answer": "あいさつを して はなす",
+    "explanation": "あいさつを してから はなすと よいよ。",
+    "hint": "こんにちはと いおう。"
   },
   {
     "id": "g2-round6-life-018",
     "grade": 2,
     "subject": "生活",
-    "cat": "季節",
-    "type": "text",
-    "question": "アサガオの花がさいたあとにできるものは？",
-    "answer": "種",
-    "explanation": "答えは「種」。花がしぼんだあとに実ができ、その中に種ができるよ。"
+    "cat": "しょくぶつ",
+    "type": "choice",
+    "question": "あさがおの はなが さいた あとに できる ものは？",
+    "choices": [
+      "たね",
+      "め",
+      "ゆき",
+      "おちば"
+    ],
+    "answer": "たね",
+    "explanation": "はなが さいた あとに たねが できるよ。",
+    "hint": "つぎの としに まける ものだよ。"
   },
   {
     "id": "g2-round6-life-019",
     "grade": 2,
     "subject": "生活",
-    "cat": "生きもの",
-    "type": "text",
-    "question": "野菜を育てるとき、雑草が増えすぎないようにする作業を何という？",
-    "answer": "草取り",
-    "explanation": "答えは「草取り」。草取りをして、野菜が育ちやすいようにしよう。"
+    "cat": "しょくぶつ",
+    "type": "choice",
+    "question": "はたけの くさを ぬく ことは？",
+    "choices": [
+      "みずやり",
+      "くさとり",
+      "たねまき",
+      "はなつみ"
+    ],
+    "answer": "くさとり",
+    "explanation": "くさを ぬくのが くさとりだよ。",
+    "hint": "やさいの まわりの くさを とろう。"
   },
   {
     "id": "g2-round6-life-020",
     "grade": 2,
     "subject": "生活",
-    "cat": "自分の成長",
-    "type": "text",
-    "question": "自分が小さいころの様子を知るために、家族に聞いたり見たりするものは？",
-    "answer": "写真や記録",
-    "explanation": "答えは「写真や記録」。写真や記録、家族の話から成長を振り返ることができるよ。"
+    "cat": "じぶんのせいちょう",
+    "type": "choice",
+    "question": "ちいさい ときの ようすを しるには なにを みる？",
+    "choices": [
+      "ちず",
+      "てがみ",
+      "しゃしん",
+      "しんぶん"
+    ],
+    "answer": "しゃしん",
+    "explanation": "しゃしんを みると ちいさい ときの ようすが わかるよ。",
+    "hint": "いえの ひとに みせて もらおう。"
   },
   {
     "id": "g3-round6-math-021",

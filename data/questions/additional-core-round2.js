@@ -244,171 +244,290 @@ const ROUND2_QUESTIONS = [
     "id": "g2-round2-japanese-001",
     "grade": 2,
     "subject": "国語",
-    "cat": "文のきまり",
-    "type": "text",
-    "question": "文の終わりに使う「。」を何という？",
-    "answer": "句点",
-    "explanation": "答えは「句点」。文のきまりの基礎として、くり返し確かめよう。"
+    "cat": "ぶん",
+    "type": "choice",
+    "question": "「たのしかったね！」の おわりの しるしは？",
+    "choices": [
+      "？",
+      "。",
+      "、",
+      "！"
+    ],
+    "answer": "！",
+    "explanation": "おどろきや よろこびの ときは「！」を つかうよ。",
+    "hint": "げんきな こえの かんじが する しるしだよ。"
   },
   {
     "id": "g2-round2-japanese-002",
     "grade": 2,
     "subject": "国語",
-    "cat": "文のきまり",
-    "type": "text",
-    "question": "「大きな犬が走る。」で、犬の様子を表している言葉は？",
-    "answer": "大きな",
-    "explanation": "答えは「大きな」。文のきまりの基礎として、くり返し確かめよう。"
+    "cat": "ことば",
+    "type": "choice",
+    "question": "「おおきな いぬが はしる。」いぬの ようすを いう ことばは？",
+    "choices": [
+      "はしる",
+      "げんきな",
+      "おおきな",
+      "いぬ"
+    ],
+    "answer": "おおきな",
+    "explanation": "いぬの すがたを いっているのは「おおきな」だよ。",
+    "hint": "いぬが どんな すがたかを みよう。"
   },
   {
     "id": "g2-round2-japanese-003",
     "grade": 2,
     "subject": "国語",
-    "cat": "言葉",
-    "type": "text",
-    "question": "「大きい」の反対の意味の言葉は？",
-    "answer": "小さい",
-    "explanation": "答えは「小さい」。言葉の基礎として、くり返し確かめよう。"
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「ちいさい」の はんたいの ことばは？",
+    "choices": [
+      "おそい",
+      "かるい",
+      "ほそい",
+      "おおきい"
+    ],
+    "answer": "おおきい",
+    "explanation": "ちいさいの はんたいは「おおきい」だよ。",
+    "hint": "ものの おおきさを くらべてみよう。"
   },
   {
     "id": "g2-round2-japanese-004",
     "grade": 2,
     "subject": "国語",
-    "cat": "言葉",
-    "type": "text",
-    "question": "「早い」の反対の意味の言葉は？",
+    "cat": "はんたいのことば",
+    "type": "choice",
+    "question": "「はやい」の はんたいの ことばは？",
+    "choices": [
+      "ほそい",
+      "おおい",
+      "おそい",
+      "かなしい"
+    ],
     "answer": "おそい",
-    "explanation": "答えは「おそい」。言葉の基礎として、くり返し確かめよう。"
+    "explanation": "はやいの はんたいは「おそい」だよ。",
+    "hint": "はやさの はんたいだよ。"
   },
   {
     "id": "g2-round2-math-001",
     "grade": 2,
     "subject": "算数",
-    "cat": "数のしくみ",
-    "type": "text",
-    "question": "10が10こ集まるといくつ？",
+    "cat": "かず",
+    "type": "choice",
+    "question": "10が 10こ あつまると いくつ？",
+    "choices": [
+      "200",
+      "50",
+      "100",
+      "110"
+    ],
     "answer": "100",
-    "explanation": "答えは「100」。数のしくみの基礎として、くり返し確かめよう。"
+    "explanation": "10が 10こで 100に なるよ。",
+    "hint": "10ずつ かぞえよう。"
   },
   {
     "id": "g2-round2-math-002",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
-    "type": "text",
-    "question": "46＋28は？",
+    "cat": "たしざん",
+    "type": "choice",
+    "question": "46 ＋ 28 は いくつ？",
+    "choices": [
+      "64",
+      "74",
+      "84",
+      "47"
+    ],
     "answer": "74",
-    "explanation": "答えは「74」。計算の基礎として、くり返し確かめよう。"
+    "explanation": "1の くらいは 6＋8＝14で、1 くりあがるよ。こたえは 74だよ。",
+    "hint": "28を わけて、46に たしてみよう。"
   },
   {
     "id": "g2-round2-math-003",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
-    "type": "text",
-    "question": "83－27は？",
+    "cat": "ひきざん",
+    "type": "choice",
+    "question": "83 － 27 は いくつ？",
+    "choices": [
+      "56",
+      "66",
+      "46",
+      "65"
+    ],
     "answer": "56",
-    "explanation": "答えは「56」。計算の基礎として、くり返し確かめよう。"
+    "explanation": "1の くらいが ひけないので、10を かりて ひくよ。こたえは 56だよ。",
+    "hint": "83から 27を ひくよ。くらいに きをつけよう。"
   },
   {
     "id": "g2-round2-math-004",
     "grade": 2,
     "subject": "算数",
-    "cat": "計算",
-    "type": "text",
-    "question": "□＋35＝70。□に入る数は？",
+    "cat": "けいさん",
+    "type": "choice",
+    "question": "□ ＋ 35 ＝ 70。□に はいる かずは？",
+    "choices": [
+      "45",
+      "25",
+      "105",
+      "35"
+    ],
     "answer": "35",
-    "explanation": "答えは「35」。計算の基礎として、くり返し確かめよう。"
+    "explanation": "70から 35を ひくと 35だよ。",
+    "hint": "70－35を かんがえよう。"
   },
   {
     "id": "g2-round2-math-005",
     "grade": 2,
     "subject": "算数",
-    "cat": "かけ算",
-    "type": "text",
-    "question": "6×8は？",
+    "cat": "くく",
+    "type": "choice",
+    "question": "6 × 8 は いくつ？",
+    "choices": [
+      "42",
+      "54",
+      "48",
+      "40"
+    ],
     "answer": "48",
-    "explanation": "答えは「48」。かけ算の基礎として、くり返し確かめよう。"
+    "explanation": "6の だんの 8ばんめは 48だよ。",
+    "hint": "6の だんで かんがえよう。"
   },
   {
     "id": "g2-round2-math-006",
     "grade": 2,
     "subject": "算数",
-    "cat": "長さ",
-    "type": "text",
-    "question": "2mは何cm？",
-    "answer": "200",
-    "explanation": "答えは「200」。長さの基礎として、くり返し確かめよう。"
+    "cat": "ながさ",
+    "type": "choice",
+    "question": "2mは なんcm？",
+    "choices": [
+      "200cm",
+      "2000cm",
+      "120cm",
+      "20cm"
+    ],
+    "answer": "200cm",
+    "explanation": "1mが 100cmだから、2mは 200cmだよ。",
+    "hint": "100cmが 2こ あるよ。"
   },
   {
     "id": "g2-round2-math-007",
     "grade": 2,
     "subject": "算数",
-    "cat": "時こくと時間",
-    "type": "text",
-    "question": "午前10時から午前11時30分までは何時間何分？",
-    "answer": "1時間30分",
-    "explanation": "答えは「1時間30分」。時こくと時間の基礎として、くり返し確かめよう。"
+    "cat": "とけい",
+    "type": "choice",
+    "question": "ごぜん10じから ごぜん11じ30ぷんまでは、なんじかん なんぷん？",
+    "choices": [
+      "2じかん30ぷん",
+      "30ぷん",
+      "1じかん30ぷん",
+      "1じかん"
+    ],
+    "answer": "1じかん30ぷん",
+    "explanation": "10じから 11じまで 1じかん、そこから 30ぷんだよ。",
+    "hint": "11じまでと、その あとに わけよう。"
   },
   {
     "id": "g2-round2-math-008",
     "grade": 2,
     "subject": "算数",
-    "cat": "図形",
-    "type": "text",
-    "question": "直角は、何度の角？",
-    "answer": "90度",
-    "explanation": "答えは「90度」。図形の基礎として、くり返し確かめよう。"
+    "cat": "かたち",
+    "type": "choice",
+    "question": "ちょっかくは、どんな かど？",
+    "choices": [
+      "とがった かど",
+      "ノートの かどの ような かど",
+      "まるい かど",
+      "へんな かど"
+    ],
+    "answer": "ノートの かどの ような かど",
+    "explanation": "ちょっかくは、ノートや まどの かどの ような かどだよ。",
+    "hint": "きょうしつの まどを みよう。"
   },
   {
     "id": "g2-round2-life-001",
     "grade": 2,
     "subject": "生活",
-    "cat": "町たんけん",
-    "type": "text",
-    "question": "町の様子を調べるとき、道や建物の位置を表すものは？",
-    "answer": "地図",
-    "explanation": "答えは「地図」。町たんけんの基礎として、くり返し確かめよう。"
+    "cat": "まちたんけん",
+    "type": "choice",
+    "question": "まちの みちや たてものの ばしょが わかる ものは？",
+    "choices": [
+      "メモ",
+      "てがみ",
+      "しゃしん",
+      "ちず"
+    ],
+    "answer": "ちず",
+    "explanation": "ちずを みると ばしょが わかるよ。",
+    "hint": "みちが かいてある ものだよ。"
   },
   {
     "id": "g2-round2-life-002",
     "grade": 2,
     "subject": "生活",
-    "cat": "町の人",
-    "type": "text",
-    "question": "町の人に話を聞くとき、相手の話を最後までどうする？",
-    "answer": "聞く",
-    "explanation": "答えは「聞く」。町の人の基礎として、くり返し確かめよう。"
+    "cat": "まちたんけん",
+    "type": "choice",
+    "question": "まちの ひとの はなしを きくとき どうする？",
+    "choices": [
+      "さいごまで きく",
+      "とちゅうで あるきだす",
+      "おおきな こえを だす",
+      "よそを みる"
+    ],
+    "answer": "さいごまで きく",
+    "explanation": "さいごまで きくと よく わかるよ。",
+    "hint": "はなしが おわるまで きこう。"
   },
   {
     "id": "g2-round2-life-003",
     "grade": 2,
     "subject": "生活",
-    "cat": "生きもの",
-    "type": "text",
-    "question": "生きものを育てるとき、えさとともに用意するものは？",
+    "cat": "いきもの",
+    "type": "choice",
+    "question": "いきものを かうとき えさと いっしょに よういする ものは？",
+    "choices": [
+      "はさみ",
+      "すみか",
+      "くつ",
+      "ほん"
+    ],
     "answer": "すみか",
-    "explanation": "答えは「すみか」。生きものの基礎として、くり返し確かめよう。"
+    "explanation": "すみかが あると いきものが あんしんして くらせるよ。",
+    "hint": "ねたり かくれたり する ばしょだよ。"
   },
   {
     "id": "g2-round2-life-004",
     "grade": 2,
     "subject": "生活",
-    "cat": "季節",
-    "type": "text",
-    "question": "夏の暑い日に、外で活動するときに気を付けることは？",
-    "answer": "水分補給",
-    "explanation": "答えは「水分補給」。季節の基礎として、くり返し確かめよう。"
+    "cat": "きせつ",
+    "type": "choice",
+    "question": "なつの あつい ひに そとで あそぶとき する ことは？",
+    "choices": [
+      "あつい コートを きる",
+      "まどを しめる",
+      "みずを のむ",
+      "ふとんに はいる"
+    ],
+    "answer": "みずを のむ",
+    "explanation": "みずを のむと からだが らくに なるよ。",
+    "hint": "のどが かわく まえに のもう。"
   },
   {
     "id": "g2-round2-life-005",
     "grade": 2,
     "subject": "生活",
-    "cat": "自分の成長",
-    "type": "text",
-    "question": "自分の成長を振り返るとき、昔の作品と今の作品を何する？",
-    "answer": "比べる",
-    "explanation": "答えは「比べる」。自分の成長の基礎として、くり返し確かめよう。"
+    "cat": "じぶんのせいちょう",
+    "type": "choice",
+    "question": "むかしの さくひんと いまの さくひんを みると わかる ことは？",
+    "choices": [
+      "あしたの てんき",
+      "まちの みち",
+      "きせつの なまえ",
+      "じょうずに なった こと"
+    ],
+    "answer": "じょうずに なった こと",
+    "explanation": "くらべると じょうずに なった ことが わかるよ。",
+    "hint": "むかしの えと いまの えを みよう。"
   },
   {
     "id": "g3-round2-japanese-001",
